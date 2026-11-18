@@ -181,12 +181,9 @@ python tools/verify_local.py --frontend  # 需先下载 AdaIN 权重；合成输
 
 ## 课程平台接入
 
-本轮更新 `platform/` 适配服务、1.1.0 方法配置与三份有来源摘要的真实音频。
-启动及接口说明见 [课程平台接入说明](docs/10_课程平台接入说明.md) 和
-[小组 README](platform/README-group.md)。平台 Fork 已存在，本地副本的 6 项测试、配置校验和生产构建通过；
-本轮材料未推到平台 Fork；新版 GPU 接口、实际浏览器样例载入/处理/5 段音频预览与下载通过。
-可选参考输入导致样例按钮拒绝执行的问题有补丁 `platform/patches/optional-input-sample.patch`。
-真实组号、成员、云盘链接与正式 PR 仍待补齐。
+课程平台联调使用 1.2.0 方法配置和 [HTTP 适配器](platform/service/adapter.py)。接口校验实际音频和参数，返回可跨域预览和下载的 6 个结果。启动和验证步骤见 [课程平台接入说明](docs/10_课程平台接入说明.md)。
+
+提测材料见 [平台 Fork 联调分支](https://github.com/Abyss-sword/algorithm_research_frontend/tree/group_xx_submission)，根 README 包含成员、分工、固定源码版本和复现命令。2026-11-18 完成真实浏览器上传、CPU 处理、5 段音频预览和 WAV 下载。组号尚未分配，正式 PR 待组号确认后发起。
 
 完整模型分发包位于忽略目录 `outputs/course/resources/VoiceGuard-model-resources-complete.zip`（253,422,166 字节），
 含 AdaIN-VC、ECAPA、MOSNet、Whisper base、来源、逐文件摘要与恢复说明；不含数据、注册库及运行环境。
