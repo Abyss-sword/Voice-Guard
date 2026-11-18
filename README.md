@@ -343,7 +343,7 @@ $env:MPLCONFIGDIR="D:\Voice Guard\.mplcache"
 | L11 | 一键验收自检脚本 | 起服务→冒烟→查交付物→打印 checklist；`tools/acceptance_check.py` 已跑通（必需项全过） | 1h | ✅ 已完成 |
 | L12 | 攻击循环性能剖析 | `tools/profile_pipeline.py` 已备（分阶段耗时：Pipeline/特征/编码器/mask/protect） | 2h | ✅ 工具完成 |
 | L13 | 结构化日志/请求 ID | 适配服务输出 JSON 日志（ts/request_id/method/path/status/elapsed_ms），响应头透传 X-Request-ID | 1h | ✅ 已完成 |
-| L14 | 本地资源清理 | 已清理临时文件/参考仓库副本/cloud_bundle（约 260MB）；保留 `refs/wheels`（2.6GB 离线安装包） | 0.5h | ✅ 已完成 |
+| L14 | 本地资源清理 | ✅ 二次深度清理（2026-11-18）：删除 VCTK 原始 zip（9.95GB，已解压）、`refs/wheels` 离线安装包（2.6GB）、`release/` 权重包副本（0.12GB，GitHub Release+三网盘已有）、160 个临时目录与临时产物 —— 项目 **30.74GB → 18.05GB（释放 12.69GB）**；保留 `data/VCTK22`、`.venv`、`checkpoints`、注册库与实验证据 | 1h | ✅ 已完成 |
 
 #### 新增待办（2026-11-09 晚，按建议顺序）
 

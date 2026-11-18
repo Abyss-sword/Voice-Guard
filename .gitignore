@@ -60,3 +60,12 @@ refs/_their_readme.txt
 release/
 refs/_cloud_section.md
 outputs/listening/
+
+# 运行期临时目录（chromium ffmpeg 声道、pip 临时、测试临时）
+vgch_*/
+tmp*
+pip-unpack-*/
+pip-install-*/
+pip-build-tracker-*/
+pip-ephem-wheel-cache-*/
+pip-download-*/
