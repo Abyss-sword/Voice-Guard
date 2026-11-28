@@ -1,0 +1,22 @@
+{
+  "selected": null,
+  "checks": {
+    "conversion_domain": {
+      "joint_improved": false,
+      "strict_not_worse": true,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "mos_within_0_05": true,
+      "wer_within_0_005": true
+    },
+    "appendix_constants": {
+      "joint_improved": false,
+      "strict_not_worse": true,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "mos_within_0_05": true,
+      "wer_within_0_005": true
+    }
+  },
+  "development_sha256": "c1788b8155a0bad1d096a187cc24eb652c9512730d0ff232209b8fa137d658d1"
+}

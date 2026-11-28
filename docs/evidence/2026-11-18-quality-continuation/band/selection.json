@@ -1,0 +1,38 @@
+{
+  "selected": null,
+  "checks": {
+    "upper_reduced": {
+      "joint_improved": false,
+      "strict_not_worse": false,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "mos_within_0_05": true,
+      "wer_within_0_005": true
+    },
+    "mid_reduced": {
+      "joint_improved": false,
+      "strict_not_worse": false,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "mos_within_0_05": true,
+      "wer_within_0_005": true
+    },
+    "upper_headroom": {
+      "joint_improved": false,
+      "strict_not_worse": false,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "mos_within_0_05": true,
+      "wer_within_0_005": true
+    },
+    "local_headroom": {
+      "joint_improved": false,
+      "strict_not_worse": true,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "mos_within_0_05": true,
+      "wer_within_0_005": true
+    }
+  },
+  "development_sha256": "4573afe56206d56c9c4853ec44b338ecf461cec4d71b92323d51a8baadce4fec"
+}

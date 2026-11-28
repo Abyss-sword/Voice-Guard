@@ -1,0 +1,16 @@
+{
+  "state": "stopped_by_verified_identity_counterexample",
+  "candidate": "trajectory_22db",
+  "failing_references": [
+    "p230_071"
+  ],
+  "upper_identity_numerator": 39,
+  "total_references": 40,
+  "complete_prefix": [
+    "p225_059"
+  ],
+  "selection_sha256": "80a0c5d814d89da460ec0881d5549119665f85d34a8c383ce9cdabe520913047",
+  "main_protocol_sha256": "ca4af0ee1d1ba7b88081beaf122c4c68e8e65b0c2fe33aae38fe70ee2a8d7ad2",
+  "counterexample_receipt_sha256": "be3f6e13f70252f2b28b6710989118a6eee8481b7f7eff9ccfdd5256896d76e5",
+  "full_joint_rate": null
+}

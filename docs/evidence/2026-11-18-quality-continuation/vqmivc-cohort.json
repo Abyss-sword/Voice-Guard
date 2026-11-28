@@ -1,0 +1,15 @@
+{
+  "design": "Clean VQMIVC only; 20 unused target utterances from five enrolled speakers, after discarding the first 30 and any target mentioned in the previous evidence JSON; take the last four remaining for each speaker. Content bank fixed before conversion; the first four reproduce the previous study and the other four broaden source diversity. No audio quality screening during selection.",
+  "references": [
+    "p230_075", "p230_081", "p230_085", "p230_086",
+    "p231_072", "p231_080", "p231_083", "p231_085",
+    "p232_070", "p232_076", "p232_079", "p232_080",
+    "p233_076", "p233_083", "p233_086", "p233_087",
+    "p234_071", "p234_077", "p234_081", "p234_082"
+  ],
+  "contents": [
+    "p226_002", "p226_004", "p231_003", "p232_004",
+    "p225_003", "p227_002", "p228_002", "p229_002"
+  ],
+  "paths": ["native"]
+}

@@ -1,0 +1,14 @@
+{
+  "selected": null,
+  "checks": {
+    "conversion_domain": {
+      "joint_improved": false,
+      "strict_not_worse": true,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "mos_within_0_05": true,
+      "wer_within_0_005": true
+    }
+  },
+  "development_sha256": "2de9d3f4bd356c3175a16e0318fa96cc3d7473b14f3e95f2e1e774b813df7a91"
+}

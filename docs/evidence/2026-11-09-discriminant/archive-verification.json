@@ -1,0 +1,12 @@
+{
+  "archive": "discriminant-evidence.tar.gz",
+  "bytes": 284522807,
+  "sha256": "c99084dfe119cb6e19c243183849ebb6dbfffa1b3148f7f174b4e0702d6a097d",
+  "measured_wavs_verified_against_scores": 240,
+  "wav_files": 885,
+  "development_only": true,
+  "validation_allowed": false,
+  "note": "Model weights excluded. Existing model/evaluator packages plus the exact CTC checkpoint are required. Includes new inputs, prototypes, WAVs, transcript scores, main protocol, decisions and executed code.",
+  "all_files_verified": 1341,
+  "local_archive_verified": true
+}

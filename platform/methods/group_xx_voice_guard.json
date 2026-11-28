@@ -119,6 +119,6 @@
   ],
   "adapter": {
     "type": "http",
-    "endpoint": "http://127.0.0.1:8020/process"
+    "endpoint": "https://121.36.97.231/api/process"
   }
 }

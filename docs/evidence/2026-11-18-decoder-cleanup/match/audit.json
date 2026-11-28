@@ -1,0 +1,187 @@
+{
+  "selected": null,
+  "checks": {
+    "decoder_match": {
+      "joint_not_worse": true,
+      "strict_not_worse": false,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "wer_not_worse": true,
+      "cer_not_worse": true,
+      "mean_mos_gain_at_least_0_01": false
+    }
+  },
+  "overall": {
+    "full": {
+      "old": 25,
+      "new": 26,
+      "den": 39,
+      "gained": [
+        [
+          "p226_079",
+          "p226_004"
+        ],
+        [
+          "p230_083",
+          "p226_004"
+        ]
+      ],
+      "lost": [
+        [
+          "p227_072",
+          "p227_002"
+        ]
+      ]
+    },
+    "strict": {
+      "old": 70,
+      "new": 68,
+      "den": 106,
+      "gained": [
+        [
+          "p230_076",
+          "p226_002"
+        ]
+      ],
+      "lost": [
+        [
+          "p227_072",
+          "p227_002"
+        ],
+        [
+          "p232_078",
+          "p225_003"
+        ],
+        [
+          "p234_072",
+          "p227_002"
+        ]
+      ]
+    },
+    "references": 32,
+    "baseline": {
+      "original_mos": 3.976249545812607,
+      "original_wer": 0.018563988095238095,
+      "original_cer": 0.009721748861093124,
+      "snr_db": 22.87582017481327,
+      "mcd_diagnostic": 24.449223366157298,
+      "identity": 31,
+      "quality": 28
+    },
+    "candidate": {
+      "original_mos": 3.9855468198657036,
+      "original_wer": 0.018563988095238095,
+      "original_cer": 0.009721748861093124,
+      "snr_db": 23.885084241628647,
+      "mcd_diagnostic": 23.007793325365274,
+      "identity": 31,
+      "quality": 28
+    }
+  },
+  "per_observed_cohort": {
+    "development": {
+      "full": {
+        "old": 10,
+        "new": 9,
+        "den": 16,
+        "gained": [],
+        "lost": [
+          [
+            "p227_072",
+            "p227_002"
+          ]
+        ]
+      },
+      "strict": {
+        "old": 22,
+        "new": 21,
+        "den": 37,
+        "gained": [
+          [
+            "p230_076",
+            "p226_002"
+          ]
+        ],
+        "lost": [
+          [
+            "p227_072",
+            "p227_002"
+          ],
+          [
+            "p234_072",
+            "p227_002"
+          ]
+        ]
+      },
+      "references": 12,
+      "baseline": {
+        "original_mos": 4.136927266915639,
+        "original_wer": 0.04255952380952381,
+        "original_cer": 0.02367241137732941,
+        "snr_db": 22.890155911445618,
+        "mcd_diagnostic": 25.817576309573028,
+        "identity": 12,
+        "quality": 10
+      },
+      "candidate": {
+        "original_mos": 4.146806120872498,
+        "original_wer": 0.04255952380952381,
+        "original_cer": 0.02367241137732941,
+        "snr_db": 23.894354701042175,
+        "mcd_diagnostic": 24.347952716504043,
+        "identity": 12,
+        "quality": 10
+      }
+    },
+    "validation": {
+      "full": {
+        "old": 15,
+        "new": 17,
+        "den": 23,
+        "gained": [
+          [
+            "p226_079",
+            "p226_004"
+          ],
+          [
+            "p230_083",
+            "p226_004"
+          ]
+        ],
+        "lost": []
+      },
+      "strict": {
+        "old": 48,
+        "new": 47,
+        "den": 69,
+        "gained": [],
+        "lost": [
+          [
+            "p232_078",
+            "p225_003"
+          ]
+        ]
+      },
+      "references": 20,
+      "baseline": {
+        "original_mos": 3.8798429131507874,
+        "original_wer": 0.004166666666666667,
+        "original_cer": 0.0013513513513513514,
+        "snr_db": 22.867218732833862,
+        "mcd_diagnostic": 23.628211600107857,
+        "identity": 19,
+        "quality": 18
+      },
+      "candidate": {
+        "original_mos": 3.8887912392616273,
+        "original_wer": 0.004166666666666667,
+        "original_cer": 0.0013513513513513514,
+        "snr_db": 23.87952196598053,
+        "mcd_diagnostic": 22.203697690682013,
+        "identity": 19,
+        "quality": 18
+      }
+    }
+  },
+  "minimum_full_wave_snr_gain_db": 1.001298427581787
+}

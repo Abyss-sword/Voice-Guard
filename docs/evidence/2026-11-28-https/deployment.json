@@ -1,0 +1,55 @@
+{
+  "checked_utc": "2026-11-28T10:45:37.976722+00:00",
+  "origin": "https://121.36.97.231",
+  "method_url": "https://121.36.97.231/#/methods/group_xx_voice_guard",
+  "public_verified": true,
+  "browser_certificate_trusted": true,
+  "automatic_renewal_configured": true,
+  "renewal_observed": false,
+  "cloud": {
+    "tls_automation": {
+      "automation": {
+        "policies": [
+          {
+            "subjects": [
+              "121.36.97.231"
+            ],
+            "issuers": [
+              {
+                "ca": "https://acme-v02.api.letsencrypt.org/directory",
+                "challenges": {
+                  "tls-alpn": {
+                    "disabled": true
+                  }
+                },
+                "module": "acme",
+                "profile": "shortlived"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "renewal_schedule": {
+      "window_start": 1796143017,
+      "window_end": 1796154466,
+      "selected_time": 1796153473,
+      "recheck_after": 1795880997.477137
+    },
+    "caddyfile_sha256": "ce4bada804aa87bd807ed25412cee2b442c0b9eec9f58be664b5103b17c5d6ee",
+    "services_enabled": [
+      "enabled",
+      "enabled"
+    ],
+    "web_release": "/var/www/voiceguard/releases/20261128T104352Z-9970"
+  },
+  "bundle_sha256": "33e244022a5649b40d7be931156dc77006ef94951f192517db3ca221095b4fcd",
+  "evidence_files": {
+    "api-verification.json": "73494c8c20afb0ddeee5f2b5c3c99e80fe0b82df2a10c9f992427e2db5cff933",
+    "browser-verification.json": "e13e4cc5395f017d6f792e9ae2290a5c48c37cd1866ecb3224b68fc49f5f6a7a",
+    "tls-verification.json": "ee64ec4b936e1bd4fd77987886deac9b196eda6fb48d99df0feb0b32555f88c6",
+    "bundle-manifest.json": "9fc54e498c1196c4014fe50345baf732cf654aad5cc63cdd0da14dd0c269ca30",
+    "method-page.png": "e4c7148949364b97bf75e4ac7b56ffafd98be5108bab2bee2598f07c4e3364c0",
+    "results.png": "eaa8bdb71474b28cb6fdf480e4e2ec23ceb4f7ea14991e465e8bec5c6e12c365"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "checked_utc": "2026-11-28T10:44:58.457252+00:00",
+  "origin": "https://121.36.97.231",
+  "tls": {
+    "trusted": true,
+    "version": "TLSv1.3",
+    "cipher": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLSv1.3",
+      128
+    ],
+    "certificate": {
+      "subject": [],
+      "issuer": [
+        [
+          [
+            "countryName",
+            "US"
+          ]
+        ],
+        [
+          [
+            "organizationName",
+            "Let's Encrypt"
+          ]
+        ],
+        [
+          [
+            "commonName",
+            "YE1"
+          ]
+        ]
+      ],
+      "version": 3,
+      "serialNumber": "0654292E3FB54FBF839F36614360F4B8EA03",
+      "notBefore": "Nov 28 09:43:08 2026 GMT",
+      "notAfter": "Dec  5 01:43:07 2026 GMT",
+      "subjectAltName": [
+        [
+          "IP Address",
+          "121.36.97.231"
+        ]
+      ],
+      "caIssuers": [
+        "http://ye1.i.lencr.org/"
+      ],
+      "crlDistributionPoints": [
+        "http://ye1.c.lencr.org/4.crl"
+      ]
+    },
+    "http_redirect": {
+      "status": 308,
+      "location": "https://121.36.97.231/"
+    }
+  },
+  "cloud": {
+    "tls_automation": {
+      "automation": {
+        "policies": [
+          {
+            "subjects": [
+              "121.36.97.231"
+            ],
+            "issuers": [
+              {
+                "ca": "https://acme-v02.api.letsencrypt.org/directory",
+                "challenges": {
+                  "tls-alpn": {
+                    "disabled": true
+                  }
+                },
+                "module": "acme",
+                "profile": "shortlived"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "renewal_schedule": {
+      "window_start": 1796143017,
+      "window_end": 1796154466,
+      "selected_time": 1796153473,
+      "recheck_after": 1795880997.477137
+    },
+    "caddyfile_sha256": "ce4bada804aa87bd807ed25412cee2b442c0b9eec9f58be664b5103b17c5d6ee",
+    "services_enabled": [
+      "enabled",
+      "enabled"
+    ],
+    "web_release": "/var/www/voiceguard/releases/20261128T104352Z-9970"
+  }
+}

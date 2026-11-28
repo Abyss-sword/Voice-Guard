@@ -1,0 +1,19 @@
+{
+  "selected": null,
+  "checks": {
+    "constrained_cleanup_blend": {
+      "joint_not_worse": true,
+      "strict_not_worse": true,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "wer_not_worse": true,
+      "cer_not_worse": true,
+      "mean_mos_gain_at_least_0_01": false
+    }
+  },
+  "results_sha256": "00dfe796cd9406a438e5a02d1680338ba9db7e5a14e352d528715963252db73c",
+  "mean_snr_db": {
+    "trajectory_22db": 22.87582017481327,
+    "constrained_cleanup_blend": 22.87582017481327
+  }
+}

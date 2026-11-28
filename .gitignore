@@ -15,6 +15,7 @@ env/
 *.npy
 *.npz
 *.zip
+!deliverables/final-2026-11-28/Voice_Guard_LaTeX源码.zip
 *.tar.gz
 data/
 checkpoints/
@@ -55,3 +56,16 @@ refs/ar_fork/
 *.key
 .env
 *.part
+
+# Tiny pinned upstream inference statistics, required by the VQMIVC adapter.
+!third_party/vqmivc/mel_stats/stats.npy
+
+# Generated LaTeX intermediates; keep the editable source and final PDF.
+deliverables/**/latex/*.aux
+deliverables/**/latex/*.log
+deliverables/**/latex/*.out
+deliverables/**/latex/*.toc
+deliverables/**/latex/*.blg
+deliverables/**/latex/*.bbl
+deliverables/**/latex/*.fls
+deliverables/**/latex/*.fdb_latexmk

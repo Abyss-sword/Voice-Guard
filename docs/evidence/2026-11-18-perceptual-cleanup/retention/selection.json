@@ -1,0 +1,19 @@
+{
+  "selected": null,
+  "checks": {
+    "embedding_retention": {
+      "joint_not_worse": false,
+      "strict_not_worse": false,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "wer_not_worse": true,
+      "cer_not_worse": true,
+      "mean_mos_gain_at_least_0_01": true
+    }
+  },
+  "results_sha256": "2eedeb4b6b8cabadbc503232c6882c001e146077f68276ee1dfcf33dd7f2f80e",
+  "mean_snr_db": {
+    "trajectory_22db": 22.87582017481327,
+    "embedding_retention": 25.67338690161705
+  }
+}

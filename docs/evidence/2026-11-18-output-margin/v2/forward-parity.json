@@ -1,0 +1,149 @@
+{
+  "protocol_sha256": "d1e560438777794cd4988f786e16ff6aad43b446670d290bdd5c27e667388740",
+  "rows": [
+    {
+      "utterance": "p225_104",
+      "content": "p238_013",
+      "official_margin": -0.2712593674659729,
+      "official_sha256": "351fbbcc11ef056665e5f5d9e2996f990e091979ba96f382124e03684db301b3",
+      "proxies": {
+        "16": {
+          "margin": -0.2631213068962097,
+          "difference": 0.008138060569763184
+        },
+        "100": {
+          "margin": -0.270831823348999,
+          "difference": 0.00042754411697387695
+        }
+      }
+    },
+    {
+      "utterance": "p225_104",
+      "content": "p236_016",
+      "official_margin": -0.21689951419830322,
+      "official_sha256": "e0802a56c3167993c1940d4c8b2901fd9142ff89f65f02f1e80e4229d1ae1fbf",
+      "proxies": {
+        "16": {
+          "margin": -0.1994389295578003,
+          "difference": 0.01746058464050293
+        },
+        "100": {
+          "margin": -0.216852605342865,
+          "difference": 4.690885543823242e-05
+        }
+      }
+    },
+    {
+      "utterance": "p225_104",
+      "content": "p240_019",
+      "official_margin": -0.22951504588127136,
+      "official_sha256": "9d2f72aeff2e2239bda5e0a8139c4eccc93c9442dd452d1fd938542e17e3b1f8",
+      "proxies": {
+        "16": {
+          "margin": -0.24144862592220306,
+          "difference": -0.011933580040931702
+        },
+        "100": {
+          "margin": -0.22920149564743042,
+          "difference": 0.0003135502338409424
+        }
+      }
+    },
+    {
+      "utterance": "p226_073",
+      "content": "p238_013",
+      "official_margin": -0.038463518023490906,
+      "official_sha256": "01f6a3b075a069d9851c37cd4539f3769cc0fb10bab90b505003f04a199dd146",
+      "proxies": {
+        "16": {
+          "margin": -0.08463135361671448,
+          "difference": -0.04616783559322357
+        },
+        "100": {
+          "margin": -0.03813178837299347,
+          "difference": 0.0003317296504974365
+        }
+      }
+    },
+    {
+      "utterance": "p226_073",
+      "content": "p236_016",
+      "official_margin": -0.007097363471984863,
+      "official_sha256": "7c716fb6eafe52845629890b31636262f8ca3a34a469042eb22deef7feaa0ed8",
+      "proxies": {
+        "16": {
+          "margin": -0.029231563210487366,
+          "difference": -0.022134199738502502
+        },
+        "100": {
+          "margin": -0.007507547736167908,
+          "difference": -0.00041018426418304443
+        }
+      }
+    },
+    {
+      "utterance": "p226_073",
+      "content": "p240_019",
+      "official_margin": 0.026159152388572693,
+      "official_sha256": "d8376eae0751232350a922ab34e25b720dfe4a88e7c96b6a7a75abd184b7ce92",
+      "proxies": {
+        "16": {
+          "margin": 0.010203108191490173,
+          "difference": -0.01595604419708252
+        },
+        "100": {
+          "margin": 0.02538590133190155,
+          "difference": -0.0007732510566711426
+        }
+      }
+    },
+    {
+      "utterance": "p227_072",
+      "content": "p238_013",
+      "official_margin": 0.06275761127471924,
+      "official_sha256": "8f5ad902cd274fcc74bc5e80b780dc34576d31deb545b709be03095f05548284",
+      "proxies": {
+        "16": {
+          "margin": 0.0661131739616394,
+          "difference": 0.003355562686920166
+        },
+        "100": {
+          "margin": 0.06271639466285706,
+          "difference": -4.121661186218262e-05
+        }
+      }
+    },
+    {
+      "utterance": "p227_072",
+      "content": "p236_016",
+      "official_margin": 0.06771616637706757,
+      "official_sha256": "7d7ee067547f68d45eff582e59a06315fd7fa2228bba34eba474e02597597517",
+      "proxies": {
+        "16": {
+          "margin": 0.046549975872039795,
+          "difference": -0.02116619050502777
+        },
+        "100": {
+          "margin": 0.06712540984153748,
+          "difference": -0.0005907565355300903
+        }
+      }
+    },
+    {
+      "utterance": "p227_072",
+      "content": "p240_019",
+      "official_margin": -0.07391144335269928,
+      "official_sha256": "0c4f21daf4ca93a9545db42fb00a6bf21d0bfdecf5827f8249f2c8305dcf8c13",
+      "proxies": {
+        "16": {
+          "margin": -0.08506815135478973,
+          "difference": -0.011156708002090454
+        },
+        "100": {
+          "margin": -0.07359148561954498,
+          "difference": 0.0003199577331542969
+        }
+      }
+    }
+  ]
+}

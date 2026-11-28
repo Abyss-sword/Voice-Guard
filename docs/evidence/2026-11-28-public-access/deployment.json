@@ -1,0 +1,37 @@
+{
+  "checked_utc": "2026-11-28T10:31:47.341419+00:00",
+  "origin": "http://121.36.97.231",
+  "method_url": "http://121.36.97.231/#/methods/group_xx_voice_guard",
+  "public_verified": true,
+  "cloud": {
+    "hostname": "voiceguard-gpu",
+    "gpu": "Tesla T4, 15360 MiB",
+    "caddy_version": "v2.11.9 h1:bhZtcRKQOq0fuLvEgCdPYvUxXyGn9kzjG4lh2332DTE=",
+    "services_active": [
+      "active",
+      "active"
+    ],
+    "services_enabled": [
+      "enabled",
+      "enabled"
+    ],
+    "web_release": "/var/www/voiceguard/releases/20261128T102900Z-4282",
+    "adapter_sha256": "218883d1a2741235c2eeb3591d1bbb5891d79b8234abdb627952022d4cf2266a",
+    "caddyfile_sha256": "7d76cee5b2c59c127b21a25a059f593908ad4916f6e74a5c629091bb6c5c45cc",
+    "backend_bind": "127.0.0.1:8020",
+    "backend_tests": {
+      "test_platform_contract.py": {
+        "passed": 4,
+        "failed": 0
+      }
+    }
+  },
+  "bundle_sha256": "af1f55cf02f549feba11322103cdad0c897527c2ddcb6ab947daa7e84060ef23",
+  "evidence_files": {
+    "api-verification.json": "df600ab005ac56dea9857aa1a4d64aebad81ca6191f39ab2d9f15a88d4b0508d",
+    "browser-verification.json": "d2bcf657dc856da597f7169ed437741579a14f0f2c8ad843240139edc16d0ba8",
+    "bundle-manifest.json": "e95d69f4bf22bd12b486c182349f0daa2a88c997f72005c6ac2c2b4a007b1391",
+    "method-page.png": "e4c7148949364b97bf75e4ac7b56ffafd98be5108bab2bee2598f07c4e3364c0",
+    "results.png": "15c50548d4109cbfe7e8aac8a10937a01508f3a2fe24b502093d4b09edb1f673"
+  }
+}

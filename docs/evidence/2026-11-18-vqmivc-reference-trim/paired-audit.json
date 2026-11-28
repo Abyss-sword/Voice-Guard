@@ -1,0 +1,209 @@
+{
+  "protocol_sha256": "99898a3b475294dfcaae4a29ca730ea93c13d0e8a85b701e20e71afc8667bc0c",
+  "results_sha256": "5402db0752a2a140f0bf2341d0bbc69125e265fa29a7dbeeec3054faaecd050c",
+  "audio_verified": true,
+  "comparisons": {
+    "native": {
+      "before": {
+        "pairs": 24,
+        "identity_pass": 11,
+        "mos_pass": 9,
+        "wer_pass": 14,
+        "full_pass": 1,
+        "mos_mean": 3.0742598275343576,
+        "wer_mean": 0.20625,
+        "ge2e_margin_mean": -0.01196399082740148
+      },
+      "after": {
+        "pairs": 24,
+        "identity_pass": 14,
+        "mos_pass": 9,
+        "wer_pass": 15,
+        "full_pass": 1,
+        "mos_mean": 3.0758769710858664,
+        "wer_mean": 0.19558080808080808,
+        "ge2e_margin_mean": -0.005675092339515686
+      },
+      "gained": [],
+      "lost": [],
+      "identical_audio_pairs": [
+        [
+          "p226_073",
+          "p226_002"
+        ],
+        [
+          "p226_073",
+          "p226_004"
+        ],
+        [
+          "p226_073",
+          "p231_003"
+        ],
+        [
+          "p226_073",
+          "p232_004"
+        ],
+        [
+          "p228_072",
+          "p226_002"
+        ],
+        [
+          "p228_072",
+          "p226_004"
+        ],
+        [
+          "p228_072",
+          "p231_003"
+        ],
+        [
+          "p228_072",
+          "p232_004"
+        ]
+      ],
+      "trimmed_references": [
+        "p225_104",
+        "p227_072",
+        "p229_072",
+        "p230_076"
+      ],
+      "by_content": {
+        "p226_002": {
+          "before": {
+            "pairs": 6,
+            "identity_pass": 3,
+            "mos_pass": 1,
+            "wer_pass": 2,
+            "full_pass": 0,
+            "mos_mean": 2.878707687060038,
+            "wer_mean": 0.16666666666666666,
+            "ge2e_margin_mean": 0.0015427072842915852
+          },
+          "after": {
+            "pairs": 6,
+            "identity_pass": 4,
+            "mos_pass": 1,
+            "wer_pass": 3,
+            "full_pass": 0,
+            "mos_mean": 2.9055174589157104,
+            "wer_mean": 0.12121212121212122,
+            "ge2e_margin_mean": -0.0021504263083140054
+          },
+          "gained": [],
+          "lost": [],
+          "identical_audio_pairs": [
+            [
+              "p226_073",
+              "p226_002"
+            ],
+            [
+              "p228_072",
+              "p226_002"
+            ]
+          ]
+        },
+        "p226_004": {
+          "before": {
+            "pairs": 6,
+            "identity_pass": 2,
+            "mos_pass": 1,
+            "wer_pass": 6,
+            "full_pass": 0,
+            "mos_mean": 2.9059574206670127,
+            "wer_mean": 0.022222222222222223,
+            "ge2e_margin_mean": -0.015530149141947428
+          },
+          "after": {
+            "pairs": 6,
+            "identity_pass": 2,
+            "mos_pass": 1,
+            "wer_pass": 6,
+            "full_pass": 0,
+            "mos_mean": 2.897233327229818,
+            "wer_mean": 0.011111111111111112,
+            "ge2e_margin_mean": -0.011626561482747396
+          },
+          "gained": [],
+          "lost": [],
+          "identical_audio_pairs": [
+            [
+              "p226_073",
+              "p226_004"
+            ],
+            [
+              "p228_072",
+              "p226_004"
+            ]
+          ]
+        },
+        "p231_003": {
+          "before": {
+            "pairs": 6,
+            "identity_pass": 4,
+            "mos_pass": 4,
+            "wer_pass": 0,
+            "full_pass": 0,
+            "mos_mean": 3.3500792582829795,
+            "wer_mean": 0.625,
+            "ge2e_margin_mean": -0.008848647276560465
+          },
+          "after": {
+            "pairs": 6,
+            "identity_pass": 5,
+            "mos_pass": 4,
+            "wer_pass": 0,
+            "full_pass": 0,
+            "mos_mean": 3.3434621493021646,
+            "wer_mean": 0.6166666666666667,
+            "ge2e_margin_mean": 0.008971442778905233
+          },
+          "gained": [],
+          "lost": [],
+          "identical_audio_pairs": [
+            [
+              "p226_073",
+              "p231_003"
+            ],
+            [
+              "p228_072",
+              "p231_003"
+            ]
+          ]
+        },
+        "p232_004": {
+          "before": {
+            "pairs": 6,
+            "identity_pass": 2,
+            "mos_pass": 3,
+            "wer_pass": 6,
+            "full_pass": 1,
+            "mos_mean": 3.162294944127401,
+            "wer_mean": 0.011111111111111112,
+            "ge2e_margin_mean": -0.025019874175389607
+          },
+          "after": {
+            "pairs": 6,
+            "identity_pass": 3,
+            "mos_pass": 3,
+            "wer_pass": 6,
+            "full_pass": 1,
+            "mos_mean": 3.1572949488957724,
+            "wer_mean": 0.03333333333333333,
+            "ge2e_margin_mean": -0.017894824345906574
+          },
+          "gained": [],
+          "lost": [],
+          "identical_audio_pairs": [
+            [
+              "p226_073",
+              "p232_004"
+            ],
+            [
+              "p228_072",
+              "p232_004"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

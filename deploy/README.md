@@ -1,5 +1,7 @@
 # 华为云部署入口
 
+教师公网访问使用 [公网部署手册](../docs/28_公网访问部署.md)：生产前端和 `/api/` 代理由 Caddy 提供，后端继续绑定回环地址。`deploy/prepare_public.py` 生成部署包，`tools/verify_public.py` 从外部验证真实上传和六份产物下载。
+
 本轮以 **GPU ECS + Python venv** 为首选：同一台机器用于完整攻击实验和 Gradio 演示，
 避免把长时攻击当作在线推理请求。逐步操作见 [部署操作手册](../docs/07_部署操作手册.md)。
 

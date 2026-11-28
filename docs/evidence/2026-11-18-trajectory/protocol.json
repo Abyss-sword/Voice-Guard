@@ -1,0 +1,58 @@
+{
+  "design": "Both previously examined cohorts are development only; paired endpoints, no exclusions.",
+  "references": [
+    "p225_104",
+    "p226_073",
+    "p227_072",
+    "p228_072",
+    "p229_072",
+    "p230_076",
+    "p231_073",
+    "p232_071",
+    "p233_077",
+    "p234_072",
+    "p225_109",
+    "p226_075",
+    "p225_114",
+    "p225_115",
+    "p226_079",
+    "p226_080",
+    "p227_078",
+    "p227_079",
+    "p228_078",
+    "p228_079",
+    "p229_078",
+    "p229_079",
+    "p230_083",
+    "p230_084",
+    "p231_081",
+    "p231_082",
+    "p232_077",
+    "p232_078",
+    "p233_084",
+    "p233_085",
+    "p234_079",
+    "p234_080"
+  ],
+  "contents": [
+    "p226_002",
+    "p227_002",
+    "p225_003",
+    "p226_004"
+  ],
+  "profiles": [
+    "lda_blend50",
+    "trajectory_22db"
+  ],
+  "selection": "Existing joint, strict, identity, original-quality, MOS and WER gates",
+  "assets": {
+    "docs/evidence/2026-11-09-discriminant-blend/protocol.json": "6b24200c1517addea6d864ffc87eb8da06efaffbb1eaa76650215438e8bbb922",
+    "outputs/adain-fresh-cohort.json": "fbf788b85d28c915d7888edead7a5d1381525cfccac49bae7d3b9be05947a8b8",
+    "outputs/discriminant_blend/2026-11-09/development-results.json": "0b63bd13713277c59f46f2ece9c2d9d8a1371441c5d597b29d110740dd6bf198",
+    "outputs/discriminant_blend/2026-11-09/validation-results.json": "9b110f4040a3afb3fa8e5333bd0bbed31c98ec7685891bfd8436cba61ded1e69",
+    "/root/voiceguard/scripts/run_trajectory_study.py": "29fd408339e6bf107cd98066ed40a728896ae8209c11799c38bf9523982688bd",
+    "vguard/trajectory_recovery.py": "f7f5cb5893188b96f165f4c44056a4747e50caf0a62d93ca7a60a1e28067983a",
+    "vguard/metrics/staged.py": "c6bd268b68645fcf769861c1c3fa4c044462a053d54227d1839f56a72eb5764e",
+    "scripts/run_quality_band_study.py": "0e3dc63549cc769235ea4076beeccd0bca03868ac76ea92d283503452ee035ab"
+  }
+}
