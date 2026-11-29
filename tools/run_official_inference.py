@@ -66,20 +66,20 @@ def _stft_shim(y, *a, **k):
 
 librosa.stft = _stft_shim
 
-sys.path.insert(0, r"D:\Voice Guard\third_party\ada_in_vc")
-sys.path.insert(0, r"D:\Voice Guard\third_party\ada_in_vc\preprocess")
+sys.path.insert(0, r"E:\Programs\Voice Guard\third_party\ada_in_vc")
+sys.path.insert(0, r"E:\Programs\Voice Guard\third_party\ada_in_vc\preprocess")
 
 from preprocess.tacotron.utils import get_spectrograms, melspectrogram2wav  # noqa: E402
 import pickle  # noqa: E402
 import torch  # noqa: E402
 from model import AE  # noqa: E402
 
-cfg_path = r"D:\Voice Guard\third_party\ada_in_vc\config.yaml"
-ckpt = r"D:\Voice Guard\checkpoints\adain-vc-official\vctk_model.ckpt"
-attr_p = r"D:\Voice Guard\checkpoints\adain-vc-official\attr.pkl"
-src = r"D:\Voice Guard\data\VCTK22\p226\p226_002.wav"
-tgt = r"D:\Voice Guard\outputs\tmp_long_tgt.wav"
-out = r"D:\Voice Guard\outputs\conv_official.wav"
+cfg_path = r"E:\Programs\Voice Guard\third_party\ada_in_vc\config.yaml"
+ckpt = r"E:\Programs\Voice Guard\checkpoints\adain-vc-official\vctk_model.ckpt"
+attr_p = r"E:\Programs\Voice Guard\checkpoints\adain-vc-official\attr.pkl"
+src = r"E:\Programs\Voice Guard\data\VCTK22\p226\p226_002.wav"
+tgt = r"E:\Programs\Voice Guard\outputs\tmp_long_tgt.wav"
+out = r"E:\Programs\Voice Guard\outputs\conv_official.wav"
 
 import yaml
 config = yaml.safe_load(open(cfg_path, encoding="utf-8"))

@@ -265,8 +265,8 @@ python scripts/run_experiment.py --model-dir checkpoints\adain-vc-official --vct
 ### 🚀 本地启动交互界面（Gradio）
 
 ```powershell
-cd "D:\Voice Guard"
-$env:MPLCONFIGDIR="D:\Voice Guard\.mplcache"
+cd "E:\Programs\Voice Guard"
+$env:MPLCONFIGDIR="E:\Programs\Voice Guard\.mplcache"
 .\.venv\Scripts\python.exe frontend\app.py `
   --model-dir checkpoints\adain-vc-official `
   --registry outputs\registry.npz --attack-registry outputs\registry_vc.npz `

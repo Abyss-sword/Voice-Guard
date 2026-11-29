@@ -7,9 +7,9 @@ from pptx.enum.shapes import MSO_SHAPE
 from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 from pptx.util import Inches, Pt
 
-OUT = r"D:\Voice Guard\docs\验收PPT_v2.pptx"
-CURVE = r"D:\Voice Guard\docs\fig_eps_curve.png"
-CURVE_DARK = r"D:\Voice Guard\docs\fig_eps_curve_dark.png"
+OUT = r"E:\Programs\Voice Guard\docs\验收PPT_v2.pptx"
+CURVE = r"E:\Programs\Voice Guard\docs\fig_eps_curve.png"
+CURVE_DARK = r"E:\Programs\Voice Guard\docs\fig_eps_curve_dark.png"
 
 BG = RGBColor(0x0B, 0x12, 0x20)
 PANEL = RGBColor(0x12, 0x1B, 0x31)

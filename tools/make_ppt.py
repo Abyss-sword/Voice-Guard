@@ -3,7 +3,7 @@
 from pptx import Presentation
 from pptx.util import Inches, Pt
 
-OUT = r"D:\Voice Guard\docs\验收PPT_草稿.pptx"
+OUT = r"E:\Programs\Voice Guard\docs\验收PPT_草稿.pptx"
 
 prs = Presentation()
 prs.slide_width = Inches(13.333)
