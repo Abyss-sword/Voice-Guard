@@ -30,10 +30,17 @@ Windows PowerShell 将激活命令换成 `.\.venv\Scripts\Activate.ps1`。华为
 python tools/verify_platform_api.py --audio platform/samples/group_a036_voice_guard/input.wav --method vg --native-upload --out outputs/demo-check
 ```
 
-## 实验结果
+## 实验结果与复核
 
-离线快速方案使用 20 位说话人的 200 条新录音。保护后有 197 条保留本人声纹，平均词错误率为 1.97%。800 组转换中，未保护时声纹、音质和转写都合格的有 213 组，保护后其中 132 组模仿失败（62.0%）。
+我们先用谱投影控制噪声，再用合成音的声纹反馈细化扰动。试合成后，只有模仿更难且保护音仍匹配本人时，才替换原方案。[试听同一句话的三次合成](deliverables/audio/p228-三段合成音.wav)：未保护、快速谱投影、加入反馈。
 
-[逐项结果与复算](docs/35_扩样验证.md) · [模型与数据来源](docs/32_资源索引与恢复.md) · [接口说明](platform/README-group.md) · [部署说明](deploy/README.md)
+| 离线配对实验 | 快速谱投影 | 加入合成反馈与筛选 |
+|---|---:|---:|
+| 200 条录音，800 组转换（含 40 条开发录音） | 132/213（62.0%） | **157/213（73.7%）** |
+| 同一批说话人另测 40 条录音，160 组转换 | 25/40（62.5%） | **30/40（75.0%）** |
 
-网页提供原始 VG 和谱投影两种方法。在线身份判断只比较 20 位注册说话人；上面的统计使用独立的离线评估器。
+分母只计未保护时声纹、音质和转写都合格的转换。成功要求保护音仍合格，模仿至少一项失格。200 条回测中，197 条保留本人声纹，平均词错误率为 1.66%。网页可体验原始 VG 和谱投影；反馈筛选在华为云离线运行。
+
+在仓库根目录运行 `python tools/spectrum_report.py docs/evidence/spectrum-trial`，无需 GPU 或权重。`feedback-replay` 对应原 800 组回测，`feedback-confirm` 对应新录音。
+
+[实验分析与逐组结果](docs/37_稀疏谱投影与试合成筛选.md) · [答辩材料](deliverables/) · [模型与数据来源](docs/32_资源索引与恢复.md) · [接口说明](platform/README-group.md) · [部署说明](deploy/README.md)

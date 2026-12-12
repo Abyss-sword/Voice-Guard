@@ -1,5 +1,7 @@
 # 华为云部署
 
+本页说明原始 VG 和谱投影的网页服务。T4 上另行运行的[合成反馈实验](../docs/37_稀疏谱投影与试合成筛选.md)使用独立的评分数据与运行目录。
+
 Ubuntu 22.04、Tesla T4、PyTorch 2.5.1。按[首页](../README.md)准备 GPU 环境，运行 `python scripts/demo.py --device cuda`，检查 `http://127.0.0.1:8020/health`。后台服务名为 `voiceguard-platform`。
 
 将课程前端检出到同级 `algorithm_research_frontend`，安装 Node 依赖后，在算法目录运行：

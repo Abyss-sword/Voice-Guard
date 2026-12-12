@@ -1,5 +1,7 @@
 # A036 接口
 
+网页接口提供原始 VG 和谱投影。[合成反馈与筛选](../docs/37_稀疏谱投影与试合成筛选.md)在离线实验中运行，可直接[试听三种合成结果](../deliverables/audio/p228-三段合成音.wav)。
+
 启动见[项目首页](../README.md)。本机服务为 `http://127.0.0.1:8020`，公网服务为 `https://121.36.97.231/api`。`GET /health` 返回 `status: ok` 后可调用 `POST /process`。
 
 以 multipart 表单发送 `method_id=group_a036_voice_guard`、音频文件 `defend_audio` 和 JSON 字符串 `parameters`。可选的 `adv_audio` 提供参考；留空时从注册库选取。支持 WAV、MP3、FLAC、Ogg，8–96 kHz，单声道或双声道。每段 0.25–8 秒，最多 30 MiB。

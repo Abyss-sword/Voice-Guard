@@ -9,6 +9,7 @@ from matplotlib.colors import LinearSegmentedColormap
 root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root))
 from tools.summarize_expanded import verify,report,intervals
+from tools.spectrum_report import exact_fallback,report as compare
 base=root/'docs/evidence'; expanded=base/'2026-12-12-expanded'
 old=base/'2026-11-09/cloud/course/2026-11-09'
 out=root/'deliverables/latex/figures';out.mkdir(parents=True,exist_ok=True)
@@ -36,16 +37,27 @@ for j,(key,label,factor,lim) in enumerate([('mask_exceed_fraction','(a) 超限�
     print(key,a.mean(),v.mean(),'decrease/tied/increase',sum(v<a),sum(v==a),sum(v>a))
     ax.hlines(range(10),a,v,color='#a9b4bc',lw=1.2);ax.plot(a,range(10),'o',ms=4.3,color=rust,label='原始 VG');ax.plot(v,range(10),'D',mec=teal,mfc='white',ms=3.6,label='谱投影细化');ax.set_xlim(lim[0]-.04*lim[1],lim[1]*1.04);ax.set_yticks(range(10),u,fontsize=8);ax.set_ylim(9.6,-.6)
 fig.subplots_adjust(wspace=.14);fig.legend(*axs[0].get_legend_handles_labels(),ncol=2,loc='lower center',bbox_to_anchor=(.5,-.165),frameon=False,handletextpad=.2);save(fig,'paired')
-fig,ax=plt.subplots(figsize=(7.1,1.94));x=np.arange(len(people));labels=list(people)
+trial=base/'spectrum-trial'
+def batch(which):
+    return exact_fallback(load(trial/f'feedback-{which}.json'),load(trial/f'feedback-{which}-audit.json')['choices'])
+replay=batch('dev')+batch('extension');confirm=batch('confirm')
+assert compare(replay)['after']['success']==157 and compare(confirm)['after']['success']==30
+fig,ax=plt.subplots(figsize=(7.1,2.15));x=np.arange(len(people));labels=list(people)
 win,total=np.array([people[s]['full'] for s in labels]).T
-ax.bar(x,total,color='#d8e1e7',width=.73,label='合格对照总数');ax.bar(x,win,color=teal,width=.73,label='其中防护成功')
-for i,(k,n) in enumerate(zip(win,total)):ax.text(i,n+.42,f'{k}/{n}',ha='center',va='bottom',fontsize=7.7)
+new=[sum(p['new']['paper_full_screen'] for r in replay if r['utterance'][:4]==s for p in r['pairs']) for s in labels]
+ax.bar(x-.18,win,color='#8796a4',width=.34,label='快速谱投影');ax.bar(x+.18,new,color=teal,width=.34,label='加入合成反馈与筛选')
+for i,(k,n) in enumerate(zip(new,total)):ax.text(i,max(win[i],k)+.42,f'{k}/{n}',ha='center',va='bottom',fontsize=7.7)
 ax.set_xticks(x,[s[1:] for s in labels],fontsize=8);ax.set(xlim=(-.67,19.67),ylim=(0,21),ylabel='转换组数',xlabel='VCTK 说话人编号');ax.set_yticks(range(0,21,5));ax.legend(ncol=2,loc='upper right',frameon=False,bbox_to_anchor=(1,1.22),fontsize=8.5);save(fig,'speakers')
-refs={r['utterance']:r for r in rows};fig,ax=plt.subplots(figsize=(3.32,2.03))
+refs={r['utterance']:r for r in replay};fig,ax=plt.subplots(figsize=(3.32,2.03))
 for flag,col,marker,lab in [(True,teal,'o','保护音合格'),(False,rust,'x','未通过')]:
-    selected=[r['defended'] for r in refs.values() if r['gates']['protected_quality_ok']==flag];ax.scatter([r['mos_original'] for r in selected],[100*r['wer_small_en'] for r in selected],s=10,c=col,marker=marker,lw=.8,alpha=.78,label=lab)
+    selected=[r['after'] for r in refs.values() if (r['after']['asv_ge2e']==r['utterance'][:4] and r['after']['mos_original']>=3 and r['after']['wer_small_en']<=.1)==flag];ax.scatter([r['mos_original'] for r in selected],[100*r['wer_small_en'] for r in selected],s=10,c=col,marker=marker,lw=.8,alpha=.78,label=lab)
 ax.axvline(3,c=ink,lw=.8,ls='--');ax.axhline(10,c=ink,lw=.8,ls='--');ax.set_xlabel('保护音预测 MOS');ax.set_ylabel('词错误率 (%)');ax.legend(loc='upper left',frameon=False,fontsize=7.8,handletextpad=.12);save(fig,'quality')
-print('WER0',sum(i['defended']['wer_small_en']==0 for i in refs.values()),'quality',sum(i['defended']['mos_original']>=3 for i in refs.values()))
+print('WER0',sum(i['after']['wer_small_en']==0 for i in refs.values()),'quality',sum(i['after']['mos_original']>=3 for i in refs.values()))
+fig,ax=plt.subplots(figsize=(3.32,1.9))
+for i,(subset,label) in enumerate([(confirm,'新录音'),(batch('extension'),'后 160 条'),(batch('dev'),'开发样本')]):
+    z=compare(subset);a,b=z['interval_pp'];v=100*len(z['gains'])/z['after']['eligible']-100*len(z['losses'])/z['after']['eligible']
+    ax.plot([a,b],[i,i],lw=1.5,color=ink);ax.plot(v,i,'o',ms=5,color=teal);ax.text(v,i+.16,f'+{v:.2f}',ha='center',fontsize=8)
+ax.axvline(0,color=grey,ls='--',lw=.8);ax.set_yticks([0,1,2],['新录音','后 160 条','开发样本']);ax.set(xlim=(-1,31),ylim=(-.35,2.6),xlabel='防护率差值（百分点）');ax.grid(axis='x',alpha=.15);save(fig,'gain')
 from collections import defaultdict
 channels=defaultdict(list)
 for folder in old.glob('channels*'):

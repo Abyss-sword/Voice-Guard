@@ -5,7 +5,7 @@
 \IfFontExistsTF{SimSun}{\setCJKmainfont[BoldFont=SimHei]{SimSun}}{\setCJKmainfont[BoldFont=FandolHei-Regular]{FandolSong-Regular}}
 \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{}
 \definecolor{accent}{HTML}{006D66}\definecolor{ink}{HTML}{17384B}
-\hypersetup{colorlinks,urlcolor=accent,linkcolor=ink,citecolor=accent,pdftitle={Voice Guard 复现与改进：基于掩蔽谱投影的语音隐私保护},pdfauthor={石锐杰，张书瑞}}
+\hypersetup{colorlinks,urlcolor=accent,linkcolor=ink,citecolor=accent,pdftitle={Voice Guard 复现与改进：掩蔽谱投影与合成反馈筛选},pdfauthor={石锐杰，张书瑞}}
 \pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small 语音识别与合成课程实验报告\quad A036}\fancyhead[R]{\small 石锐杰，张书瑞\quad 2026 年 12 月 12 日}\fancyfoot[C]{\small\thepage}
 \ctexset{section={format=\large\bfseries\color{ink},beforeskip=8pt,afterskip=5pt},subsection={format=\normalsize\bfseries,beforeskip=6pt,afterskip=3pt}}
 \setlength{\parindent}{0pt}\setlength{\emergencystretch}{1.6em}
@@ -17,13 +17,13 @@
 \newcommand{\eqn}[1]{式（\ref{eq:#1}）}
 \begin{document}
 \begin{center}
-{\fontsize{17.5}{23}\selectfont\bfseries Voice Guard 复现与改进：基于掩蔽谱投影的语音隐私保护\par}
+{\fontsize{17.5}{23}\selectfont\bfseries Voice Guard 复现与改进：掩蔽谱投影与合成反馈筛选\par}
 \vspace{5pt}{\large\bfseries 石锐杰\quad 张书瑞}\par
 \vspace{2pt}语音识别与合成课程大作业\quad 第 A036 组\quad 石锐杰（2665，组长）\quad 张书瑞（1984）
 \end{center}
 \begin{minipage}{\linewidth}
-\textbf{摘要}\quad 语音隐私保护需要兼顾本人录音的可懂度和对音色模仿的抵抗能力。我们复现 Voice Guard 的两阶段波形优化，并针对平均掩蔽损失仍允许局部噪声超限的问题，在每次细化更新后，对扰动的复频谱逐点限幅。在 10 条固定测试录音上，超出掩蔽阈值的时频点占比平均从 75.96\% 降至 0.33\%，保护音平均词错误率从 44.60\% 降至 14.69\%。在另一组实验中，我们将谱投影、原生音色特征和首尾保留结合，用 20 人的 200 条新录音生成 800 组配对转换。未保护时有 213 组同时通过声纹、音质与转写检查，其中 132 组在保护音合格的同时使模仿失败，完整防护率为 62.0\%。不同内容源的合格对照数介于 0 至 120 组之间。\par
-\vspace{5pt}\textbf{关键词}\quad 语音隐私保护；语音转换；心理声学掩蔽；谱投影；配对评估
+\textbf{摘要}\quad 语音隐私保护需要同时保住原音的可懂度并降低音色被模仿的风险。我们复现 Voice Guard，在扰动更新后逐点限制频谱幅度，再用试合成的声纹反馈决定是否替换原方案。在 10 句对照中，谱投影细化使保护音平均词错误率从 44.60\% 降至 14.69\%。在 20 人、200 条录音的 800 组转换中，213 组未保护对照符合完整评估条件。加入合成反馈与筛选后，完整防护从 132/213（62.0\%）提高到 157/213（73.7\%），其中 156 组合成声纹改变。该回测含 40 条开发录音。另取同一批说话人的 40 条新录音，160 组转换中有 40 组合格，完整防护由 25/40 提高到 30/40。\par
+\vspace{5pt}\textbf{关键词}\quad 语音隐私保护；语音转换；心理声学掩蔽；谱投影；合成反馈
 \end{minipage}\par\vspace{10pt}
 \fig{model.png}{model}{语音转换的两路编码与保护位置。上路提取参考音色，下路提取待合成内容。图片引自 Li 等\cite{vg}图 2。}
 \begin{col}
@@ -32,7 +32,7 @@
 
 Voice Guard\cite{vg}把干预提前到波形输入端。与直接修改梅尔特征相比，处理后的波形能够直接保存为音频。其难点在于，改变说话人特征需要足够强的扰动，听觉掩蔽又限制了可用的扰动强度。我们关心两个问题：超限噪声集中在哪里？当保护音变清楚时，模仿是否也更困难？
 
-为分别回答这两个问题，我们先对同一批录音逐句比较频谱和转写，再对新录音按说话人和转换内容分组，检查合成音的身份变化。
+我们逐句比较频谱和转写，再将合成结果送入辅助声纹模型，检验听起来仍像本人的录音能否得到进一步保护。最终评测由另一套声纹模型完成。
 \end{col}\hfill
 \begin{col}
 \section{语音转换与防护目标}
@@ -196,59 +196,108 @@ MP3 32k & 1/6 & 8 kHz 重采样 & 0/2\\
 \end{col}
 \clearpage
 \endgroup
-\fig{figures/speakers.png}{speakers}{柱顶标注完整防护成功数与合格对照数。每人原有 40 组转换，筛选后各保留 2 至 18 组。}
 \begin{col}
-\subsection{优化预算与独立扩样}
-开发集上，将最终信噪比预算从 20 dB 放宽到 17 dB，完整成功数仍为 3/7。把迭代步数提高到 $1500+750$，预测 MOS 从 4.220 升至 4.234，但身份防护由 9/20 降至 7/20。因此我们保留 $300+200$ 步、20 dB 的快速方案。
+\section{从合成结果反推保护扰动}
+\subsection{为何引入合成反馈}
+在 200 条参考录音中，有 68 条对应至少两个合格的内容源。固定参考音，换一句话后，19 条的完整防护判定发生变化。单看编码器提取的参考音色，难以判断解码器最终会合成怎样的声音。
 
-在 200 条新录音中，197 条保留本人声纹，198 条预测音质达标，182 条转写无误。三项同时合格的有 179 条（89.5\%）。预测 MOS 均值为 3.958，平均词错误率为 1.97\%，平均字符错误率为 0.83\%。
-\fig{figures/quality.png}{quality}{每点代表一条保护音，虚线为音质与转写门槛。右下方仍需通过声纹检查。零错误样本有重叠。}
-\tab{rates}{不同对照条件下的结果与说话人重采样区间。}
+我们以快速谱投影结果 $x_0$ 为起点。设 $h_a$ 为辅助模型 ECAPA 的归一化声纹，$\mu_j$ 为注册中心，定义本人相对于其他注册人的匹配分差
+\begin{equation}\label{eq:margin}
+g(z)=h_a(z)^\top\mu_s-\max_{j\ne s}h_a(z)^\top\mu_j .
+\end{equation}
+正分差表示本人仍为最相似者。用两条额外内容 $c_1,c_2$ 试合成，记 $g_i(z)=g(V(c_i,z))$。我们对两句中模仿得更像的那句赋予较大权重：
+\begin{equation}\label{eq:rank}
+S(z)=0.6\max_i g_i(z)+0.2\sum_{i=1}^2 g_i(z).
+\end{equation}
+\subsection{反馈优化与回退条件}
+若试合成的两个分差都不超过 $-0.035$，直接保留 $x_0$。否则用另外三条内容轮流优化 60 步，近似重建用 8 步 Griffin--Lim，只通过最后一步传播相位梯度。对当前合成音 $v$，声纹目标为
+\begin{equation}\label{eq:loss2}
+\begin{aligned}
+L_{\rm out}={}&0.1\,\operatorname{softplus}\big((g(v)+0.15)/0.1\big)\\
+&+0.45\,h_a(v)^\top\mu_s .
+\end{aligned}
+\end{equation}
+优化还约束编码偏移方向及保护音与本人的相似度。每次更新后执行谱投影与 20 dB 预算约束，最终用 100 步重建重新试合成。候选 $z$ 仅在以下条件同时满足时替换基线：
+\begin{equation}
+\begin{aligned}
+S(z)&<S(x_0)-0.02,\\
+g(z)&>\max\{0,g(x_0)-0.12\}.
+\end{aligned}
+\end{equation}
+这两条约束分别要求合成音远离本人、保护音仍匹配本人。未通过时沿用原方案的录音和评分。
+\end{col}\hfill
+\begin{col}
+\subsection{方法选择}
+我们将首批 40 条录音用于方法选择，160 组转换中有 43 组通过完整对照筛选。各方法均从相同的快速谱投影基线出发。优化用三句、试合成筛选用两句、最终测试用四句，三个集合互不重叠。最终评分由 GE2E、MOSNet 和 Whisper 完成。
+\tab{dev}{开发集对照。后两列分别为新增和丢失的成功组数。}
 \begin{tbl}{lrrr}
-口径 & 成功/对照 & 比率 & 95\% 区间\\\midrule
-身份防护 & 358/616 & 58.1\% & 42.6--72.8\%\\
-仅筛身份 & 454/616 & 73.7\% & 65.3--82.0\%\\
-完整防护 & 132/213 & 62.0\% & 46.8--76.9\%\\
+方法 & 完整成功 & 新增 & 丢失\\\midrule
+快速谱投影 & 27/43 & --- & ---\\
+敏感度稀疏化 & 22/43 & 1 & 6\\
+多内容解码特征 & 24/43 & 0 & 3\\
+增大编码偏移 & 23/43 & 0 & 4\\
+多目标试合成筛选 & 29/43 & 2 & 0\\
+\textbf{合成反馈与筛选} & \textbf{32/43} & 6 & 1\\
+\end{tbl}
+保留对原编码偏移贡献最大的 20\% 时频点，再投影重建，丢失了 6 组原有的成功样本。多目标筛选在开发集增加 2 组，但在另一批 40 条录音上从 29/48 降到 28/48。我们据此改用合成波形提供反馈，随后另取新录音验证。
+\fig{figures/gain.png}{gain}{相对快速谱投影的完整防护率增量。横线表示按说话人重采样的描述性 95\% 区间。}
+在第二批新录音上，算法为 17 条选择细化候选，另 23 条沿用原方案。40 组有效对照中新增 5 组成功，没有丢失。其中 3 组来自同一条 p228\_106，差值区间下界为零，需结合更大样本判断。
+\end{col}
+\clearpage
+\fig{figures/speakers.png}{speakers}{灰柱为快速谱投影，绿柱为合成反馈与筛选。柱顶标注改进后成功数与合格对照数。}
+\begin{col}
+\subsection{同批回测与新录音验证}
+原有 200 条录音中有 40 条参与方法选择，其余 160 条用于固定参数后的回测。后者的 170 组有效对照中新增 23 组成功、丢失 3 组，净增 20 组。按说话人重采样的增量区间为 5.16 至 19.74 个百分点。
+
+合计 200 条中，92 条采用候选，108 条保留基线。本人身份保留数同为 197 条，三项合格由 179 条升至 180 条。平均预测 MOS 从 3.958 降至 3.948，平均词错误率从 1.97\% 降至 1.66\%。
+\fig{figures/quality.png}{quality}{每点代表一条保护音，虚线为音质与转写门槛。右下方仍需通过声纹检查。零错误样本有重叠。}
+\tab{rates}{同一组对照上的完整防护。新录音单列。}
+\begin{tbl}{lrrr}
+参考录音 & 基线 & 加反馈 & 增量（百分点）\\\midrule
+开发 40 条 & 27/43 & 32/43 & +11.63\\
+后 160 条 & 105/170 & 125/170 & +11.76\\
+合计 200 条 & 132/213 & 157/213 & +11.74\\\midrule
+另测 40 条 & 25/40 & 30/40 & +12.50\\
 \end{tbl}
 \end{col}\hfill
 \begin{col}
 \subsection{为什么要检查未保护的合成音}
-表\ref{tab:rates}的前两行都以未保护时声纹匹配的 616 组为分母，且要求保护音合格。第一行要求合成音声纹改变；第二行接受声纹、音质或转写任一项失败。因此增加的 96 组并不代表新增了 96 次声纹改变。
+未保护时，616 组声纹匹配本人。若只检查身份，合成音原有的转写错误也可能计入防护成功。表\ref{tab:rates}两种方案都使用相同的三项筛选标准。
 
 在全部 800 组未保护对照中，708 组预测音质合格，只有 302 组转写合格。再与身份条件取交集，得到 213 组。表\ref{tab:bycontent}显示内容源 p225\_003 无一通过转写检查；p226\_004 则占全部合格对照的 56.3\%。
 \tab{bycontent}{不同内容源的对照筛选与防护结果。每行 200 组。}
 \begin{tbl}{lrrrr}
-内容源 & 身份 & 转写 & 三项合格 & 成功率\\\midrule
-p226\_002 & 139 & 41 & 22 & 13/22\\
-p227\_002 & 162 & 98 & 71 & 41/71\\
-p225\_003 & 154 & 0 & 0 & 不适用\\
-p226\_004 & 161 & 163 & 120 & 78/120\\\midrule
-合计 & 616 & 302 & 213 & 132/213\\
+内容源 & 转写 & 三项合格 & 基线 & 加反馈\\\midrule
+p226\_002 & 41 & 22 & 13/22 & 19/22\\
+p227\_002 & 98 & 71 & 41/71 & 46/71\\
+p225\_003 & 0 & 0 & --- & ---\\
+p226\_004 & 163 & 120 & 78/120 & 92/120\\\midrule
+合计 & 302 & 213 & 132/213 & 157/213\\
 \end{tbl}
 \subsection{成功与失败的具体原因}
-按\eqn{dsr}，132 组成功中有 127 组合成音身份改变，另 5 组仅音质或转写失格。其余 81 组中，60 组仍能成功模仿，21 组保护音本身未通过检查。后者按配对计数，同一参考音可能出现多次。
+按\eqn{dsr}，完整防护率从 62.0\% 提高到 73.7\%，新增 29 组、丢失 4 组。157 组成功中，156 组合成声纹改变，另 1 组仅音质或转写不合格。其余 56 组中，37 组仍能模仿本人，19 组保护音本身未通过检查。
 
-图\ref{fig:speakers}中，p225 的 16 组合格对照里成功 15 组，p226 的 18 组中只成功 3 组。p239 虽然两组都成功，但样本量很小。总体比率按有效对照数加权，无法直接外推到未注册的新说话人。
+另测同一批说话人的 40 条新录音，160 组中恰有 40 组有效，完整防护率从 62.5\% 提高到 75.0\%。保护音合格数由 37 增至 38，预测 MOS 从 3.975 变为 3.963，词错误率从 2.25\% 降到 1.00\%。
 \end{col}
 \clearpage
 \begin{col}
 \subsection{案例：内容正确而声纹改变}
-在开发样例 p229\_072 中，说话人念出 ``She died in hospital two hours later.''。以另一段 p226\_004 为内容，分别用原音和保护音提供音色，得到两段相同文本的合成语音。
-\tab{p229}{两套模型与 p229 的余弦相似度及最近匹配。}
+在新录音 p228\_106 上，分别以未保护录音、快速谱投影结果及反馈细化结果提供音色。三次转换都使用相同的内容源 p226\_004。
+\tab{p228}{参考录音与合成语音的 GE2E 匹配及预测音质。}
 \begin{tbl}{lrrrr}
-录音 & GE2E & ECAPA & MOS & 匹配\\\midrule
-本人原音 & 0.878 & 0.740 & 4.32 & p229\\
-保护音 & 0.839 & 0.607 & 4.39 & p229\\
-原音合成 & 0.840 & 0.316 & 3.42 & p229\\
-保护音合成 & 0.655 & 0.060 & 4.25 & p245\\
+ & \multicolumn{2}{c}{参考录音} & \multicolumn{2}{c}{合成语音}\\
+配置 & 匹配 & MOS & 匹配 & MOS\\\midrule
+未保护 & p228 & 4.08 & p228 & 4.25\\
+快速谱投影 & p228 & 3.52 & p228 & 4.35\\
+加入反馈 & p228 & 3.48 & p230 & 4.21\\
 \end{tbl}
-四段语音的 WER 均为 0。两套模型都把前两段判为本人；在最后一段中，最相似的注册人都变为 p245。两列分数的尺度不同，应在各自列内比较。该例来自开发阶段的掩蔽参数试验，不计入 800 组扩样结果。
+六段语音转写均正确。前两次合成仍匹配 p228；加入合成反馈后，参考录音仍匹配本人，合成音最相似的注册人变为 p230。该例来自新录音验证，不计入原 800 组。
 \section{系统实现与复现}
-我们将算法部署在华为云 Ubuntu 22.04 实例上，使用 Tesla T4 和 PyTorch 2.5.1。FastAPI 适配器接收音频与参数，返回 5 个 WAV 文件和一份 JSON 报告。一次原始 VG 快速模式样例的 GPU 处理时间为 26.2 秒。
+华为云 Ubuntu 22.04 实例使用 Tesla T4 和 PyTorch 2.5.1。网页提供原始 VG 和谱投影，合成反馈在云端离线运行。一次网页原始 VG 快速样例的 GPU 耗时为 26.2 秒。
 \fig{results.png}{ui}{课程平台实测结果。上排为原音、保护音与差值，下排为两段合成音及处理报告。}
 \noindent\href{https://121.36.97.231/\#/methods/group_a036_voice_guard}{在线演示}\quad
 \href{https://github.com/Abyss-sword/Voice-Guard/tree/codex/huawei-ecs-reproduction}{算法与环境}\quad
-\href{https://github.com/Abyss-sword/Voice-Guard/tree/codex/huawei-ecs-reproduction/docs/evidence/2026-12-12-expanded}{逐组数据与复核}
+\href{https://github.com/Abyss-sword/Voice-Guard/tree/codex/huawei-ecs-reproduction/docs/evidence/spectrum-trial}{逐组数据与复核}
 \end{col}\hfill
 \begin{col}
 \section{讨论与结论}
@@ -259,7 +308,7 @@ Li 等\cite{vg}在原文表 2 报告的白盒防护率为 80.06\%。本文使用
 \subsection{适用范围与后续工作}
 本组在 20 人注册库内评估身份，MOSNet 给出模型预测，尚未进行人工双盲听测。四个内容源的有效对照数差异很大，对其他说话人、语言或转换模型的效果仍需独立验证。
 
-从应用角度看，谱投影约束的是用户发布的录音；完整防护率还取决于转换器和内容源。后续实验应增加内容源，并针对保护后仍能模仿本人的 60 组，检查不同音色特征对约束强度的敏感性。
+谱投影减少了原音失真，合成反馈使同批对照中多 25 组防护成功。代价是增加了试合成与梯度计算。后续应在未注册说话人和其他转换器上验证，并单独测量额外耗时。
 \par\smallskip\noindent\textbf{作者分工}\quad 石锐杰负责算法复现、实验验证、平台接入和云端部署；张书瑞负责论文分析、算法复现、实验设计与结果分析。
 \begingroup\small\renewcommand{\refname}{参考文献}
 \begin{thebibliography}{9}\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}

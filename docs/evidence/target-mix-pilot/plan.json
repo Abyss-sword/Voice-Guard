@@ -1,0 +1,94 @@
+{
+  "refs": [
+    "p226_115",
+    "p227_113",
+    "p232_094",
+    "p245_112",
+    "p246_105"
+  ],
+  "targets": {
+    "p226": {
+      "baseline": [
+        "p232"
+      ],
+      "mix": [
+        "p236",
+        "p229",
+        "p230"
+      ]
+    },
+    "p227": {
+      "baseline": [
+        "p243"
+      ],
+      "mix": [
+        "p236",
+        "p229",
+        "p230"
+      ]
+    },
+    "p232": {
+      "baseline": [
+        "p243"
+      ],
+      "mix": [
+        "p236",
+        "p229",
+        "p225"
+      ]
+    },
+    "p245": {
+      "baseline": [
+        "p246"
+      ],
+      "mix": [
+        "p236",
+        "p231",
+        "p238"
+      ]
+    },
+    "p246": {
+      "baseline": [
+        "p245"
+      ],
+      "mix": [
+        "p236",
+        "p229",
+        "p225"
+      ]
+    }
+  },
+  "contents": [
+    "p226_004",
+    "p227_002"
+  ],
+  "device": "cpu",
+  "threads": 3,
+  "seed": 20261212,
+  "steps": [
+    300,
+    200
+  ],
+  "snr_db": 20,
+  "rule": "Require more full wins, no loss in strict count or reference passes, mean MOS loss <=0.05.",
+  "hashes": {
+    "scripts\\target_mix_pilot.py": "eae00048d793c97acf7744a17e516bf1d4c634624f591b8dd54eeb2e4e7dbc8b",
+    "docs\\evidence\\2026-11-09-discriminant-blend\\protocol.json": "6b24200c1517addea6d864ffc87eb8da06efaffbb1eaa76650215438e8bbb922",
+    "vguard\\target_mix.py": "1c61f8d529797cfc8291d26d6598a58915b274a38bc73ac099a45d0d05029aba",
+    "vguard\\staged_recovery.py": "2f149f2c8f823c38067621292c0e1058773351f536e8fb4c0d07b99fe9296495",
+    "outputs\\expanded_20261212\\VCTK22\\p226\\p226_115.wav": "8943fbc02ca551a992d9d266fe3bb2609e3cb6bbfbf65ce452f5482f4926ddf9",
+    "outputs\\expanded_20261212\\VCTK22\\p226\\p226_115.txt": "2fd5223bf04770cab05a3eda0c14f8c8081993f4d07ba3a0de30d7c4b56228a8",
+    "outputs\\expanded_20261212\\VCTK22\\p227\\p227_113.wav": "dff7253130348c4bdd77896bf163721ac54b718a79fe8e5890e0ecf14bd204b2",
+    "outputs\\expanded_20261212\\VCTK22\\p227\\p227_113.txt": "9bffe71c83d87ed8bd853147cbd70c9e88e68f1e1867666230278493c0409835",
+    "outputs\\expanded_20261212\\VCTK22\\p232\\p232_094.wav": "87decddf84f96b17ebeb52896f33628a3c5c0c37ed69760fc6730842ab5b497f",
+    "outputs\\expanded_20261212\\VCTK22\\p232\\p232_094.txt": "3a81f0eac8fb12d6e526b10ad9ce97eac8fee05557d07ef31f7a725d7e5c5554",
+    "outputs\\expanded_20261212\\VCTK22\\p245\\p245_112.wav": "659dc851939c287aa5f25d87fc573e83c9a0688e425f850b206a23bbf31ab706",
+    "outputs\\expanded_20261212\\VCTK22\\p245\\p245_112.txt": "ce32b5b88d79d278426631f723f455cf616c1a2688f29f17ee2d0f03b898def1",
+    "outputs\\expanded_20261212\\VCTK22\\p246\\p246_105.wav": "f15edd785ac5c320162e3f6e889c85db9973442256fe22f4f597d1dd10213643",
+    "outputs\\expanded_20261212\\VCTK22\\p246\\p246_105.txt": "c24f3f9c2d9114593642019ea32c56b100898f52a14fab5acdb16a63d84dfee9",
+    "outputs\\expanded_20261212\\VCTK22\\p226\\p226_004.wav": "f07ac37505d9a97513c291531f47acc03a055da159fbf6c119e1ae329f3234eb",
+    "outputs\\expanded_20261212\\VCTK22\\p226\\p226_004.txt": "8327d56c1034275ff816a5095aeb0049aca0fc24294b87a62a6ccc48526b5471",
+    "outputs\\expanded_20261212\\VCTK22\\p227\\p227_002.wav": "f108e0bef0b2665a47f6c63906c952bbb4cb5ce218c085ad526a8717c20492ad",
+    "outputs\\expanded_20261212\\VCTK22\\p227\\p227_002.txt": "cc089050d61d57f3e806b6cf2ffa31aee29b8d749aa3067ade1f45ec3773ca73"
+  }
+}
