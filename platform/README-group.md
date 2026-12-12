@@ -12,4 +12,6 @@
 | `target_speaker` | 空 | 自动匹配，或指定注册编号如 p225 |
 | `preserve_context` | false | 保留裁剪区间外的原音 |
 
-响应的 `artifacts` 包含原音、保护音、扰动、两份转换音和处理报告。下载地址相对于请求地址解析。[配置文件](methods/group_a036_voice_guard.json) · [试听样例](samples/group_a036_voice_guard/)
+`adv_audio` 同时提供扰动方向和两次语音转换的内容。响应的 `artifacts` 包含原音、保护音、扰动、两份转换音和处理报告。下载地址相对于请求地址解析。[配置文件](methods/group_a036_voice_guard.json) · [试听样例](samples/group_a036_voice_guard/)
+
+服务一次计算一个任务。取消请求只会结束浏览器的等待，已开始的计算可能继续。处理结束后删除上传临时文件，失败时清理任务目录。成功结果保存在 `outputs/platform_jobs/<任务编号>/`，没有自动过期时间。下载完成后，服务管理员可按返回的 `meta.job_id` 删除对应目录；删除后原链接失效。
