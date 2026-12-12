@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 
 const repo = path.resolve(process.argv[2] || fileURLToPath(new URL('../../algorithm_research_frontend/', import.meta.url)));
 const output = path.resolve(process.argv[3] || 'outputs/course/platform-contract.json');
-const methodId = process.argv[4] || 'group_xx_voice_guard';
+const methodId = process.argv[4] || 'group_a036_voice_guard';
 const source = fileURLToPath(new URL('../platform/', import.meta.url));
 const {validateManifest,validateParameters,defaultsFor} = await import(pathToFileURL(path.join(repo,'src/lib/contract.js')).href);
 const configPath = path.join(repo,'public/methods',methodId+'.json');

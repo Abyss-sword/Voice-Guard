@@ -53,7 +53,13 @@ def verify(origin, output):
             media = []
             for index in range(audio.count()):
                 player = audio.nth(index)
-                player.evaluate("async audio => { await audio.play(); await new Promise(resolve => setTimeout(resolve, 300)); audio.pause(); }")
+                player.evaluate('''async audio => {
+                    await audio.play();
+                    const deadline = performance.now() + 10000;
+                    while (audio.currentTime === 0 && !audio.error && performance.now() < deadline)
+                        await new Promise(resolve => setTimeout(resolve, 100));
+                    audio.pause();
+                }''')
                 record = player.evaluate("audio => ({src: audio.currentSrc, duration: audio.duration, error: audio.error?.code ?? null, currentTime: audio.currentTime})")
                 assert record["error"] is None and record["duration"] > 0 and record["currentTime"] > 0, record
                 media.append(record)

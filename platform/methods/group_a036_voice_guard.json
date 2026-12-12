@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "id": "group_a036_voice_guard",
+  "title": "Voice Guard 语音隐私主动防御",
+  "english": "Voice Guard: Proactive Voice Privacy Defense",
+  "category": "主动防御",
+  "summary": "给公开录音添加扰动，比较处理前后的音质和语音转换效果。",
+  "description": "复现 IJCAI 2023 的 Voice Guard，提供原始方法和谱投影改进。上传一段 0.25 至 8 秒的单人语音，文件不超过 30 MiB。页面返回原音、保护音、扰动和两段转换音。声纹结果仅表示与 20 位注册说话人的相似程度。",
+  "team": "A036 组（石锐杰、张书瑞）",
+  "version": "1.2.0",
+  "runtime": "算法服务 · GPU（CPU 可用但较慢）",
+  "inputs": [
+    {
+      "name": "defend_audio",
+      "label": "要保护的音频（说话人 X）",
+      "kind": "audio",
+      "accept": [
+        "audio/wav",
+        "audio/x-wav",
+        "audio/mpeg",
+        "audio/flac",
+        "audio/ogg"
+      ],
+      "required": true,
+      "max_mb": 30
+    },
+    {
+      "name": "adv_audio",
+      "label": "扰动方向音频（可选：least-likely 说话人 Y，留空自动选取）",
+      "kind": "audio",
+      "accept": [
+        "audio/wav",
+        "audio/x-wav",
+        "audio/mpeg",
+        "audio/flac",
+        "audio/ogg"
+      ],
+      "required": false,
+      "max_mb": 30
+    }
+  ],
+  "parameters": [
+    {
+      "name": "eps",
+      "label": "扰动强度 ε",
+      "type": "number",
+      "default": 0.05,
+      "min": 0.02,
+      "max": 0.3,
+      "step": 0.01,
+      "required": true,
+      "help": "0.05 是已测起点；增大不保证更好，可能损害音质和原始身份。"
+    },
+    {
+      "name": "fast_mode",
+      "label": "快速模式（300/200 步）",
+      "type": "boolean",
+      "default": true,
+      "required": false,
+      "help": "开启 300/200 步；关闭时默认 3000/1500 步。时长取决于片段与设备，快速模式不保证质量。"
+    },
+    {
+      "name": "target_speaker",
+      "label": "被保护说话人（留空自动识别）",
+      "type": "text",
+      "default": "",
+      "required": false,
+      "max_length": 16,
+      "help": "注册库说话人编号；留空按输入实际采样率重采样后做 ECAPA 闭集最近身份匹配，不能验证库外真实身份。"
+    },
+    {
+      "name": "method",
+      "label": "保护方法",
+      "type": "select",
+      "default": "vg",
+      "required": true,
+      "options": [
+        {
+          "value": "vg",
+          "label": "原始 VG"
+        },
+        {
+          "value": "vg-projected",
+          "label": "VG 加谱投影优化（实验性）"
+        }
+      ],
+      "help": "改进方法额外优化 1000 步，不保证每句成功。"
+    },
+    {
+      "name": "preserve_context",
+      "label": "保留完整音频",
+      "type": "boolean",
+      "default": false,
+      "help": "保留裁剪区间以外的原样本，避免静音附近的轻声词丢失；这会改变评估协议。"
+    }
+  ],
+  "examples": [
+    {
+      "title": "p225 质量改进的云端实测样例",
+      "description": "试听 p225_040 的原音与保护后语音。该 PCM16 产物的预测 MOSNet=3.275、Whisper WER=0，闭集身份为 p225、转换后为 p246。离线实验使用 p226_002 作转换内容源；在线参考音频留空时自动选取，结果可能不同。首次联调可切换到原始 VG 和快速模式。",
+      "input": {
+        "src": "samples/group_a036_voice_guard/input.wav",
+        "kind": "audio",
+        "label": "原始裁剪音频 p225_040"
+      },
+      "output": {
+        "src": "samples/group_a036_voice_guard/output_defended.wav",
+        "kind": "audio",
+        "label": "谱投影优化后音频（PCM16）"
+      },
+      "parameters": {
+        "eps": 0.05,
+        "fast_mode": false,
+        "target_speaker": "p225",
+        "method": "vg-projected",
+        "preserve_context": false
+      }
+    }
+  ],
+  "adapter": {
+    "type": "http",
+    "endpoint": "https://121.36.97.231/api/process"
+  }
+}

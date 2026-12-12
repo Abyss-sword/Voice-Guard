@@ -48,6 +48,9 @@ web_root=/var/www/voiceguard
 release_dir="$web_root/releases/$release"
 mkdir -p "$release_dir" /etc/caddy
 cp -a "$bundle_dir/site/." "$release_dir/"
+if [[ -d "$web_root/current/downloads" ]]; then
+    cp -al "$web_root/current/downloads" "$release_dir/downloads"
+fi
 chmod -R a+rX "$release_dir"
 if [[ -f /etc/caddy/Caddyfile ]]; then
     cp -a /etc/caddy/Caddyfile "/etc/caddy/Caddyfile.before-$release"

@@ -1,0 +1,39 @@
+{
+  "summary": {
+    "20": {
+      "utterances": 6,
+      "speakers": 6,
+      "pairs": 24,
+      "full_outcomes": {
+        "original_failed": 1,
+        "mimic_still_works": 3,
+        "identity_changed": 3
+      },
+      "clean_mos_pass": 24,
+      "clean_wer_pass": 8,
+      "english_normalized_clean_wer_pass": 8,
+      "identity": 6,
+      "quality": 5,
+      "mos": 4.1715034643809,
+      "wer": 0.020833333333333332,
+      "cer": 0.008547008547008546,
+      "strict": [
+        11,
+        20
+      ],
+      "paper_identity": [
+        11,
+        20
+      ],
+      "full": [
+        3,
+        7
+      ]
+    }
+  },
+  "sources": {
+    "paperdev/results.json": "cdd9519edcd36ef78c2d177619a0951ac88f2d05ef429676e86c600ca35bd374"
+  },
+  "same_controls": 24,
+  "paired_gate_agreement": 24
+}

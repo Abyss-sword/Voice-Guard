@@ -1,11 +1,15 @@
-# 课程平台小组 README
+# A036 接口
 
-提测说明以平台 Fork 提交分支的根 `README.md` 为准，包含 A036 选题、成员分工、环境、启动命令、样例和验证限制。当前组号尚未分配，暂用 `group_xx_voice_guard` 联调。
+启动见[项目首页](../README.md)。本机服务为 `http://127.0.0.1:8020`，公网服务为 `https://121.36.97.231/api`。`GET /health` 返回 `status: ok` 后可调用 `POST /process`。
 
-教师可直接打开 [华为云公网方法页面](https://121.36.97.231/#/methods/group_xx_voice_guard) 上传音频测试，无需本地安装或 SSH 隧道。2026-11-28 已验证 HTTPS 公网 GPU 请求、五份音频播放和结果下载，详见[部署记录](../docs/28_公网访问部署.md)。
+以 multipart 表单发送 `method_id=group_a036_voice_guard`、音频文件 `defend_audio` 和 JSON 字符串 `parameters`。可选的 `adv_audio` 提供参考；留空时从注册库选取。支持 WAV、MP3、FLAC、Ogg，8–96 kHz，单声道或双声道。每段 0.25–8 秒，最多 30 MiB。
 
-- [平台 Fork 提交分支](https://github.com/Abyss-sword/algorithm_research_frontend/tree/group_xx_submission)
-- [算法仓库的接入与验证说明](../docs/10_课程平台接入说明.md)
-- [HTTP 适配器](service/adapter.py) · [方法配置](methods/group_xx_voice_guard.json) · [样例来源与摘要](samples/group_xx_voice_guard/sample-provenance.json)
+| 参数 | 默认值 | 含义 |
+|---|---|---|
+| `method` | `vg` | `vg-projected` 额外做谱投影 |
+| `eps` | 0.05 | 扰动强度，范围 0.02–0.30 |
+| `fast_mode` | true | 300/200 步，关闭后为 3000/1500 步 |
+| `target_speaker` | 空 | 自动匹配，或指定注册编号如 p225 |
+| `preserve_context` | false | 保留裁剪区间外的原音 |
 
-本地平台检出位于本算法仓库的同级 `algorithm_research_frontend/`。正式 PR 待组号分配后发起。
+响应的 `artifacts` 包含原音、保护音、扰动、两份转换音和处理报告。下载地址相对于请求地址解析。[配置文件](methods/group_a036_voice_guard.json) · [试听样例](samples/group_a036_voice_guard/)

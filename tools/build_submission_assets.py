@@ -19,12 +19,12 @@ def main():
     assert baseline["paper_full_screen"]["denominator"] == candidate["paper_full_screen"]["denominator"] == 23
     assert baseline["strict_joint"]["denominator"] == candidate["strict_joint"]["denominator"] == 69
     assert (baseline["paper_full_screen"]["successes"], candidate["paper_full_screen"]["successes"]) == (14, 15)
-    facts = {"date": "2026-11-28", "group": "尚未分配", "method_id": "group_xx_voice_guard",
+    facts = {"date": "2026-11-28", "group": "尚未分配", "method_id": "group_a036_voice_guard",
              "members": [{"name": "石锐杰", "student_last4": "2665", "leader": True,
                           "contribution": "负责华为云部署与系统接入，参与算法复现和实验验证。"},
                          {"name": "张书瑞", "student_last4": "1984", "leader": False,
                           "contribution": "负责论文阅读与方法理解，参与算法复现和实验分析。"}],
-             "url": "https://121.36.97.231/#/methods/group_xx_voice_guard",
+             "url": "https://121.36.97.231/#/methods/group_a036_voice_guard",
              "baseline": baseline, "candidate": candidate, "paired": paired,
              "source_sha256": file_sha256(source),
              "online_methods": ["vg", "vg-projected"],

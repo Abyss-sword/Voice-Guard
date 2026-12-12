@@ -56,7 +56,7 @@ PIPE = None
 SPEAKER_FIRST: dict[str, str] = {}
 GPU_LOCK = asyncio.Lock()
 LOG = logging.getLogger(__name__)
-DEFAULT_METHOD_ID = "group_xx_voice_guard"
+DEFAULT_METHOD_ID = "group_a036_voice_guard"
 MAX_UPLOAD = 30 * 1024**2
 AUDIO_FORMATS = {"WAV", "WAVEX", "RF64", "FLAC", "OGG", "MP3", "MPEG"}
 AUDIO_RESULTS = {
@@ -177,7 +177,7 @@ async def process(
     parameters: str = Form(default="{}"),
 ):
     expected = ARGS.method_id if ARGS else DEFAULT_METHOD_ID
-    if method_id != expected:
+    if method_id != expected and not (expected == DEFAULT_METHOD_ID and method_id == 'group_xx_voice_guard'):
         return JSONResponse(status_code=400, content={"error": f"method_id 必须为 {expected}"})
     try:
         params = json.loads(parameters or "{}")

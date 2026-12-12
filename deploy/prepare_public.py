@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from vguard.run_state import file_sha256, write_json
 
-METHOD = "group_xx_voice_guard"
+METHOD = "group_a036_voice_guard"
 
 
 def public_origin(value):
@@ -97,6 +97,11 @@ def stage(dist, output, origin):
     output.mkdir(parents=True, exist_ok=False)
     site = output / "site"
     shutil.copytree(dist, site)
+    # Existing course links use the old hash route. Redirect only the deployed site.
+    index = site / 'index.html'
+    html = index.read_text(encoding='utf-8')
+    redirect = "<script>if(location.hash==='#/methods/group_xx_voice_guard')location.replace('#/methods/group_a036_voice_guard')</script>"
+    index.write_text(html.replace('</head>', redirect + '</head>'), encoding='utf-8')
     manifest = site / "methods" / (METHOD + ".json")
     method = json.loads(manifest.read_text(encoding="utf-8"))
     method["adapter"]["endpoint"] = origin + "/api/process"
