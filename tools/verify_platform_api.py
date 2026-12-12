@@ -44,7 +44,7 @@ def main():
     parameters={'eps':.05,'fast_mode':not args.full,'target_speaker':'','method':args.method,'preserve_context':False}
     def send():
         with upload.open('rb') as stream:
-            return requests.post(args.base+'/process',data={'parameters':json.dumps(parameters),'method_id':'group_xx_voice_guard'},
+            return requests.post(args.base+'/process',data={'parameters':json.dumps(parameters),'method_id':'group_a036_voice_guard'},
                                  files={'defend_audio':(upload.name,stream,'audio/wav')},timeout=2400)
     started=time.monotonic()
     with ThreadPoolExecutor(max_workers=1) as pool:

@@ -1,0 +1,13 @@
+{
+  "selection": "All clean reference identity errors; not representative of full cohort",
+  "tested": [
+    "p230_071"
+  ],
+  "failed": [
+    "p230_071"
+  ],
+  "upper_identity_numerator": 39,
+  "denominator": 40,
+  "selection_sha256": "80a0c5d814d89da460ec0881d5549119665f85d34a8c383ce9cdabe520913047",
+  "protocol_sha256": "2ac7d3801ddfe6ebd1564e37ae1b4fd6c31650d21d5382620f2bedad3bc08ead"
+}

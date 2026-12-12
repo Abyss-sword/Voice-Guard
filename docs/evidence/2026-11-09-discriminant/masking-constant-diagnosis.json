@@ -1,0 +1,110 @@
+{
+  "diagnostic_only": true,
+  "rows": [
+    {
+      "utterance": "p225_104",
+      "input_sha256": "b8a16fd5a5ac70b05fafd3d3875a73ef59a32e4290c06206a3100caba7c1e8a2",
+      "delta_min_db": 5.422499999999992,
+      "delta_mean_db": 6.238522881028202,
+      "delta_max_db": 11.999759504928846,
+      "median_amplitude_cap_ratio": 1.8671924373131155
+    },
+    {
+      "utterance": "p226_073",
+      "input_sha256": "e3c0aa8fd5d0f42d2519f93aaeb5fec1d6cb7c075e9fb58f03e23e001db390f7",
+      "delta_min_db": 5.422499999999985,
+      "delta_mean_db": 5.887509659653809,
+      "delta_max_db": 11.994460171733172,
+      "median_amplitude_cap_ratio": 1.8671666588640636
+    },
+    {
+      "utterance": "p227_072",
+      "input_sha256": "fe532cf096940c3e160d9e32f560478e48124e38bb59f1a88db267216d7a338d",
+      "delta_min_db": 5.422499999999985,
+      "delta_mean_db": 6.0879651714414385,
+      "delta_max_db": 11.999612110848911,
+      "median_amplitude_cap_ratio": 1.8678446453465825
+    },
+    {
+      "utterance": "p228_072",
+      "input_sha256": "fddb672c9d26fd9123f160017bc7f57a57ad0a5cf92a0bd484b6fa14352baafa",
+      "delta_min_db": 5.422499999999992,
+      "delta_mean_db": 5.641808697858966,
+      "delta_max_db": 11.987382093856036,
+      "median_amplitude_cap_ratio": 1.867153920857422
+    },
+    {
+      "utterance": "p229_072",
+      "input_sha256": "33ea08c88ac23f05329b0dffb0bbb75d9cba0565e40fb7948eba4a5d56905dcd",
+      "delta_min_db": 5.422499999999992,
+      "delta_mean_db": 5.867583286874749,
+      "delta_max_db": 11.99503452439447,
+      "median_amplitude_cap_ratio": 1.867135147120425
+    },
+    {
+      "utterance": "p230_076",
+      "input_sha256": "ac39d3f9cd81a467df82dbe5cedfbbb5bb6e74a389b686b347b6f0b672d30698",
+      "delta_min_db": 5.422499999999985,
+      "delta_mean_db": 5.778859122083169,
+      "delta_max_db": 11.990736346489088,
+      "median_amplitude_cap_ratio": 1.8671945467407993
+    },
+    {
+      "utterance": "p231_073",
+      "input_sha256": "1f726c75b006725e95eb5a7b279b430d711bfb357751e01474234db23659ce0c",
+      "delta_min_db": 5.422499999999992,
+      "delta_mean_db": 6.095888048108553,
+      "delta_max_db": 11.998522225424237,
+      "median_amplitude_cap_ratio": 1.8677380313195735
+    },
+    {
+      "utterance": "p232_071",
+      "input_sha256": "7495ef0f0a4ad8c5035b09df6324df659491a3b9bb40893468848bb21f604be8",
+      "delta_min_db": 5.422499999999985,
+      "delta_mean_db": 6.30066959296681,
+      "delta_max_db": 11.99942015861109,
+      "median_amplitude_cap_ratio": 1.8696973502796266
+    },
+    {
+      "utterance": "p233_077",
+      "input_sha256": "0d0aeceaeb4dc62d0e833a7abbb84cae4b2f0d665aef49a611f5d72728fc195c",
+      "delta_min_db": 5.422499999999992,
+      "delta_mean_db": 6.005909679781247,
+      "delta_max_db": 11.999746884786134,
+      "median_amplitude_cap_ratio": 1.8688690535253498
+    },
+    {
+      "utterance": "p234_072",
+      "input_sha256": "b5c3551a9fcf0eeeb3127a1d1585d3a0ed5dc7541b40e9f7ca6a5ae8b2a8e85b",
+      "delta_min_db": 5.422499999999992,
+      "delta_mean_db": 5.790778838524162,
+      "delta_max_db": 11.999529194916517,
+      "median_amplitude_cap_ratio": 1.8674160859655775
+    },
+    {
+      "utterance": "p225_109",
+      "input_sha256": "28ec90911d6d238c5b17f823b0c5ff3b91bfe933bd23ddb9e9758ee7e5090abe",
+      "delta_min_db": 5.422499999999992,
+      "delta_mean_db": 6.072073594074503,
+      "delta_max_db": 11.999158124147545,
+      "median_amplitude_cap_ratio": 1.8678234476613154
+    },
+    {
+      "utterance": "p226_075",
+      "input_sha256": "5dd9de7bc60dfd4490c002ef515d461b0ed62989920cf268fc115efcb37fb6f8",
+      "delta_min_db": 5.422499999999985,
+      "delta_mean_db": 6.158230635229627,
+      "delta_max_db": 11.999032319149736,
+      "median_amplitude_cap_ratio": 1.8687371311083563
+    }
+  ],
+  "paper_eq17_tonal_constant": -0.6025,
+  "upstream_tonal_constant": -6.025,
+  "paper_eq13_quiet_offset_db": 0,
+  "upstream_quiet_offset_db": -12,
+  "paper_pdf_sha256": "a3e2acb71055621c7130e9ea8d64cf09a6e4dd26e639d874420fde99d27a8599",
+  "upstream_source_sha256": "0ff9f3e3b5690265bd685aaed529f224e343b6b8b12237970ff04a22cabd672c",
+  "project_masking_source_sha256": "c44bd63e9df70bd8525cff04759bda1cd5af46072f807c746a606e86dfb2d830",
+  "analysis_source_sha256": "969fea2d91fb5b5a58fa04db96a9cab8f04e58c4e0b1e472ee4071eeb9f821f4",
+  "interpretation": "Formula constants conflict with released source. Isolates the two constants using identical original masker selection and Bark cutoff; not a full alternate appendix implementation, audibility validation, or evidence identifying which convention generated the paper results."
+}

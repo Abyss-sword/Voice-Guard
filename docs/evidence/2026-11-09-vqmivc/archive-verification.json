@@ -1,0 +1,10 @@
+{
+  "archive": "transfer-evidence.tar.gz",
+  "bytes": 15774735,
+  "sha256": "8154f9d15d747cb281bc0fd3eb72e3bd435825c45a6e29d04a4376430e05ee6b",
+  "wav_files": 84,
+  "limited_observed_sentence_transfer": true,
+  "rows": 36,
+  "all_files_verified": 442,
+  "local_archive_verified": true
+}

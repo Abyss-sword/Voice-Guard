@@ -1,0 +1,58 @@
+{
+  "source_results_sha256": "0b63bd13713277c59f46f2ece9c2d9d8a1371441c5d597b29d110740dd6bf198",
+  "code_sha256": "ddbeb2b1e9b395db77daf6f86110a6bbc8a4780f821171b8b99fd7647894d9e6",
+  "parent_protocol_sha256": "6b24200c1517addea6d864ffc87eb8da06efaffbb1eaa76650215438e8bbb922",
+  "references": [
+    "p225_104",
+    "p226_073",
+    "p227_072",
+    "p228_072",
+    "p229_072",
+    "p230_076",
+    "p231_073",
+    "p232_071",
+    "p233_077",
+    "p234_072",
+    "p225_109",
+    "p226_075"
+  ],
+  "contents": [
+    "p226_002",
+    "p227_002",
+    "p225_003",
+    "p226_004"
+  ],
+  "profiles": [
+    "lda_blend50",
+    "upper_reduced",
+    "mid_reduced",
+    "upper_headroom",
+    "local_headroom"
+  ],
+  "shape_profiles": {
+    "upper_reduced": [
+      1.0,
+      0.5,
+      4000.0
+    ],
+    "mid_reduced": [
+      0.5,
+      1.0,
+      1800.0
+    ],
+    "upper_headroom": [
+      1.0,
+      1.5,
+      4000.0
+    ],
+    "local_headroom": [
+      1.35,
+      1.35,
+      4000.0
+    ]
+  },
+  "full_clean_gates": "GE2E / MOS >= 3 / small.en WER <= 0.10",
+  "replay_known_data": false,
+  "snr_floor_db": 20.0,
+  "plan": "Single global profile; fresh validation requires separate data."
+}

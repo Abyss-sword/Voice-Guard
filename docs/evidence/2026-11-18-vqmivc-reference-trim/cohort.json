@@ -1,0 +1,6 @@
+{
+  "design": "Clean VQMIVC development comparison. Reuse all six targets and four contents from the previously published clean-path audit. Use only the native target WAV path. Compare unmodified and fixed 30 dB reference edge trim with 120 ms padding. Keep the source waveform and paired vocoder seed fixed. No defense scoring.",
+  "references": ["p225_104", "p226_073", "p227_072", "p228_072", "p229_072", "p230_076"],
+  "contents": ["p226_002", "p226_004", "p231_003", "p232_004"],
+  "paths": ["native"]
+}

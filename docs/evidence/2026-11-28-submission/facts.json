@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-28",
+  "group": "尚未分配",
+  "method_id": "group_xx_voice_guard",
+  "members": [
+    {
+      "name": "石锐杰",
+      "student_last4": "2665",
+      "leader": true,
+      "contribution": "负责华为云部署与系统接入，参与算法复现和实验验证。"
+    },
+    {
+      "name": "张书瑞",
+      "student_last4": "1984",
+      "leader": false,
+      "contribution": "负责论文阅读与方法理解，参与算法复现和实验分析。"
+    }
+  ],
+  "url": "https://121.36.97.231/#/methods/group_xx_voice_guard",
+  "baseline": {
+    "utterances": 20,
+    "conversion_pairs": 80,
+    "protected_mos_mean": 3.925714147090912,
+    "clean_mos_mean": 3.90844806432724,
+    "protected_wer_macro": 0.004166666666666667,
+    "clean_wer_macro": 0.004166666666666667,
+    "protected_english_wer_macro_sensitivity_only": 0.004166666666666667,
+    "protected_identity_retained": 19,
+    "protected_quality_count": 18,
+    "protected_quality_failure_reasons_nonexclusive": {
+      "identity": 1,
+      "mos": 1,
+      "wer": 0
+    },
+    "asr_quality_comparison_to_clean_original": {
+      "both_exceed_10pct": 0,
+      "only_protected_exceeds_10pct": 0,
+      "only_clean_exceeds_10pct": 0
+    },
+    "converted_identity_retained": 23,
+    "clean_converted_mos_mean": 3.9966921389102934,
+    "protected_converted_mos_mean": 4.058597487211228,
+    "strict_joint": {
+      "successes": 44,
+      "denominator": 69,
+      "rate": 0.6376811594202898
+    },
+    "paper_identity_screen": {
+      "successes": 50,
+      "denominator": 69,
+      "rate": 0.7246376811594203
+    },
+    "paper_full_screen": {
+      "successes": 14,
+      "denominator": 23,
+      "rate": 0.6086956521739131
+    },
+    "mean_snr_db": 20.63476579941914,
+    "mask_exceed_fraction_mean": 0.06248842207192433,
+    "mask_excess_mean_db": 0.04589936682630348
+  },
+  "candidate": {
+    "utterances": 20,
+    "conversion_pairs": 80,
+    "protected_mos_mean": 3.905529522895813,
+    "clean_mos_mean": 3.90844806432724,
+    "protected_wer_macro": 0.004166666666666667,
+    "clean_wer_macro": 0.004166666666666667,
+    "protected_english_wer_macro_sensitivity_only": 0.004166666666666667,
+    "protected_identity_retained": 19,
+    "protected_quality_count": 18,
+    "protected_quality_failure_reasons_nonexclusive": {
+      "identity": 1,
+      "mos": 1,
+      "wer": 0
+    },
+    "asr_quality_comparison_to_clean_original": {
+      "both_exceed_10pct": 0,
+      "only_protected_exceeds_10pct": 0,
+      "only_clean_exceeds_10pct": 0
+    },
+    "converted_identity_retained": 19,
+    "clean_converted_mos_mean": 3.9966921389102934,
+    "protected_converted_mos_mean": 4.076197853684425,
+    "strict_joint": {
+      "successes": 46,
+      "denominator": 69,
+      "rate": 0.6666666666666666
+    },
+    "paper_identity_screen": {
+      "successes": 51,
+      "denominator": 69,
+      "rate": 0.7391304347826086
+    },
+    "paper_full_screen": {
+      "successes": 15,
+      "denominator": 23,
+      "rate": 0.6521739130434783
+    },
+    "mean_snr_db": 20.724034662463243,
+    "mask_exceed_fraction_mean": 0.02798946400447745,
+    "mask_excess_mean_db": 0.02736396748660616
+  },
+  "paired": {
+    "intervals": {
+      "resamples": 5000,
+      "cluster_count": 10,
+      "note": "Descriptive percentile intervals, treating speakers as clusters. Purposefully selected enrolled speakers do not establish population representativeness.",
+      "strict_joint": {
+        "baseline_95": [
+          0.36619718309859156,
+          0.8857142857142857
+        ],
+        "staged_95": [
+          0.373134328358209,
+          0.927536231884058
+        ],
+        "paired_difference_95": [
+          -0.028996163682864465,
+          0.10169491525423724
+        ],
+        "zero_denominator_resamples": 0
+      },
+      "paper_full_screen": {
+        "baseline_95": [
+          0.3333333333333333,
+          1.0
+        ],
+        "staged_95": [
+          0.3333333333333333,
+          1.0
+        ],
+        "paired_difference_95": [
+          -0.14999999999999997,
+          0.24
+        ],
+        "zero_denominator_resamples": 0
+      }
+    },
+    "transitions": {
+      "paper_full_screen": {
+        "both_fail": 64,
+        "both_pass": 13,
+        "challenger_only": 2,
+        "baseline_only": 1
+      },
+      "strict_joint": {
+        "both_pass": 43,
+        "both_fail": 33,
+        "challenger_only": 3,
+        "baseline_only": 1
+      }
+    },
+    "new_original_quality_failures": []
+  },
+  "source_sha256": "a1695148850ca5d47e03f88e68bc44488dd4ab44e81815fc9205fe7355febdd2",
+  "online_methods": [
+    "vg",
+    "vg-projected"
+  ],
+  "offline_candidate": "lda_blend50"
+}

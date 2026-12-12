@@ -1,0 +1,31 @@
+{
+  "summary": {
+    "20": {
+      "utterances": 6,
+      "speakers": 6,
+      "pairs": 24,
+      "identity": 6,
+      "quality": 5,
+      "mos": 4.234417041142781,
+      "wer": 0.020833333333333332,
+      "cer": 0.008547008547008546,
+      "strict": [
+        7,
+        20
+      ],
+      "paper_identity": [
+        11,
+        20
+      ],
+      "full": [
+        3,
+        7
+      ]
+    }
+  },
+  "sources": {
+    "longdev\\results.json": "bd54a939311ff28be5fd0825f04c8c0afc8c214e4338bcbf138cf32d02818e1c"
+  },
+  "same_controls": 24,
+  "paired_gate_agreement": 24
+}

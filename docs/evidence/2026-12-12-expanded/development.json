@@ -1,0 +1,51 @@
+{
+  "summary": {
+    "17": {
+      "utterances": 6,
+      "speakers": 6,
+      "pairs": 24,
+      "identity": 6,
+      "quality": 5,
+      "mos": 4.219536463419597,
+      "wer": 0.020833333333333332,
+      "cer": 0.008547008547008546,
+      "strict": [
+        9,
+        20
+      ],
+      "paper_identity": [
+        11,
+        20
+      ],
+      "full": [
+        3,
+        7
+      ]
+    },
+    "20": {
+      "utterances": 6,
+      "speakers": 6,
+      "pairs": 24,
+      "identity": 6,
+      "quality": 5,
+      "mos": 4.219887574513753,
+      "wer": 0.020833333333333332,
+      "cer": 0.008547008547008546,
+      "strict": [
+        9,
+        20
+      ],
+      "paper_identity": [
+        11,
+        20
+      ],
+      "full": [
+        3,
+        7
+      ]
+    }
+  },
+  "sources": {
+    "results.json": "6315340d92ffa1a2747b9d32d6a36cb55d6575168ca266bdf2887c58b19bc09e"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "design": "Known development audio only. Quality selection against trajectory, fixed GE2E/MOSNet/Whisper.",
+  "references": [
+    "p225_104",
+    "p226_073",
+    "p227_072",
+    "p228_072",
+    "p229_072",
+    "p230_076",
+    "p231_073",
+    "p232_071",
+    "p233_077",
+    "p234_072",
+    "p225_109",
+    "p226_075",
+    "p225_114",
+    "p225_115",
+    "p226_079",
+    "p226_080",
+    "p227_078",
+    "p227_079",
+    "p228_078",
+    "p228_079",
+    "p229_078",
+    "p229_079",
+    "p230_083",
+    "p230_084",
+    "p231_081",
+    "p231_082",
+    "p232_077",
+    "p232_078",
+    "p233_084",
+    "p233_085",
+    "p234_079",
+    "p234_080"
+  ],
+  "contents": [
+    "p226_002",
+    "p227_002",
+    "p225_003",
+    "p226_004"
+  ],
+  "profiles": [
+    "trajectory_22db",
+    "local_power_cleanup"
+  ],
+  "assets": {
+    "outputs/quality_trajectory/expanded32-v1/results.json": "eae75ed2aa212c509e60f101c567fa74854d2604eb9973a8dfe67931c5b3c580",
+    "outputs/quality_trajectory/expanded32-v1/protocol.json": "504f42e42bd9dfc9abeab0cf4b9a5efc583e02fa506e68656190b4c27f45633d",
+    "docs/evidence/2026-11-09-discriminant-blend/protocol.json": "6b24200c1517addea6d864ffc87eb8da06efaffbb1eaa76650215438e8bbb922",
+    "outputs/discriminant_blend/2026-11-09/development-results.json": "0b63bd13713277c59f46f2ece9c2d9d8a1371441c5d597b29d110740dd6bf198",
+    "outputs/discriminant_blend/2026-11-09/validation-results.json": "9b110f4040a3afb3fa8e5333bd0bbed31c98ec7685891bfd8436cba61ded1e69",
+    "/root/voiceguard/scripts/run_perturbation_cleanup.py": "a359bc8fc3e3cccaae66b4a3677446783bd7bf8df53a6dec334ded2004b40360",
+    "vguard/perturbation_cleanup.py": "cb9cc15275079e2542990d203b8ccd217442bd7c0e198c700855dfcfc93eda93"
+  },
+  "selection": "MOS gain >=0.01; no net joint, strict, identity, WER or CER regression; preserve prior passing originals."
+}

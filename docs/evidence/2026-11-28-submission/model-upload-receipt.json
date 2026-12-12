@@ -1,0 +1,33 @@
+{
+  "archive": "VoiceGuard-resources-20261128.zip",
+  "bytes": 1460251167,
+  "sha256": "56382880f155e40dbb76661eb992c31fd050f6c46aa0278224b6553176ece430",
+  "crc_verified": true,
+  "inner_packages": [
+    {
+      "filename": "VoiceGuard-model-resources-complete.zip",
+      "bytes": 253422166,
+      "sha256": "bf2254d9413028820bba5ddb7e8170cf02abe1d820d287d0e049847f00d9e208",
+      "purpose": "基础在线模型与初始实验资源"
+    },
+    {
+      "filename": "VoiceGuard-quality-evaluator-resources.zip",
+      "bytes": 515068559,
+      "sha256": "634e697f10622559d704e2f6111a6618bf7b239507001be7883e1aab40dbd2e5",
+      "purpose": "GE2E、原版 MOSNet、Whisper small.en 等独立评估资源"
+    },
+    {
+      "filename": "VoiceGuard-content-ctc-resources.zip",
+      "bytes": 377665434,
+      "sha256": "6ab8449d3f7b49d6c6875e8559c44c57440e6e00690d6ad2ab0a5ad66d2bd65d",
+      "purpose": "内容监督与判别混合实验需要的 CTC 权重"
+    },
+    {
+      "filename": "vqmivc-official-resources.tar.gz",
+      "bytes": 314091423,
+      "sha256": "18ab52c0f01acdb0ddbc42c9e6d8aa9a14382d66871b8418d370f54db10e39b6",
+      "purpose": "可选 VQMIVC 与声码器迁移诊断权重"
+    }
+  ],
+  "share_url": null
+}

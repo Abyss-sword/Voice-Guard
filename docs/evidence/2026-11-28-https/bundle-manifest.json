@@ -1,0 +1,28 @@
+{
+  "origin": "https://121.36.97.231",
+  "method_id": "group_xx_voice_guard",
+  "method_url": "https://121.36.97.231/#/methods/group_xx_voice_guard",
+  "health_url": "https://121.36.97.231/api/health",
+  "public_verified": false,
+  "files": {
+    "Caddyfile": "ce4bada804aa87bd807ed25412cee2b442c0b9eec9f58be664b5103b17c5d6ee",
+    "install.sh": "fbd2bc74c632e12c4179747e703b42b264297fb0a9b0cbe283d0adfbffc4db5b",
+    "site/assets/index-BLul4Y2B.css": "cc25b6658fdf9fce5e2847a331964c0da29e845a7381911b69c1fb27479e365b",
+    "site/assets/index-CfWH8K3C.js": "b6ad4651b1bb49e2e11f215320c15659a50b07dab1ff931486f1e63e4f53b8ee",
+    "site/favicon.svg": "b141afa158e72a9770dcf352145418358d5d1542d7feca40e77e7147d33b369c",
+    "site/index.html": "ddd83487b6c389c9e29fe12cfc01fc3f72187d9aef8e50f406e7f3001718a6d4",
+    "site/methods/audio_marker.json": "2d86bc7fe6a748bfbfd8edad29ad65c5797313623f05cc4bd4d0c84a9fc6fcbd",
+    "site/methods/group_xx_voice_guard.json": "c0c3f00dc037693ec78511cccc7c990da5d10bfaa83bcf50cc2b3d1e0282dc9c",
+    "site/methods/image_watermark.json": "0660d41693a291454737795d54b0f505d59753b02fdad31c36ee398efeabce29",
+    "site/methods/index.json": "341e8cd3b2f4cfae275d29ac1e5e8626e2359e54c820226d594f99d9ffd2894a",
+    "site/samples/audio_marked.wav": "3f096a9b025cc7ce446bb4a25601f1bc540a518b0857e71a8e00ae15c95a1567",
+    "site/samples/audio_original.wav": "b3f1722d34203628e4d58f867ce517f82c83e5c160b2e99dce71d5035fd45781",
+    "site/samples/group_xx_voice_guard/input.wav": "2cd414a49fe9ac6e8b7b65ef47c508045c1703c86f4cad5c7773ff055ef5ee6d",
+    "site/samples/group_xx_voice_guard/output_converted.wav": "c840fc3697d2ac28409578b7201d129a3153650f7e148f491d9ef3fb93c37421",
+    "site/samples/group_xx_voice_guard/output_defended.wav": "3eefad037999abb88f7d37553ca1d5adef1b7cdc932c02e65ed1bfa4ab024ec6",
+    "site/samples/group_xx_voice_guard/sample-provenance.json": "f313b62e55ee4e91863c904cffedcb7be4299b2236c2ac3a9f12d6056f9f79a2",
+    "site/samples/image_marked.svg": "f69e141d93c5b9b47f596159cbb4ca93a476df53e2451964d49859d106f6feed",
+    "site/samples/image_original.svg": "bbe39ed2a8e6de9c3338d10b94814d6d9787820393da1133b0d12e3a765dd399",
+    "site/templates/video_defense.json": "96c29c552c22e3f628914095e4418449cc533ff2d05b6791901181c570dd2e1d"
+  }
+}

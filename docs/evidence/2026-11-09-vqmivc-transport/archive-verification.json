@@ -1,0 +1,10 @@
+{
+  "archive": "transport-evidence.tar.gz",
+  "bytes": 17985754,
+  "sha256": "588e3d1ef88385dac410345b8de72046d1b07390bb4253748c5ea971795f0ecf",
+  "wav_files": 112,
+  "limited_observed_sentence_transfer": true,
+  "rows": 36,
+  "all_files_verified": 485,
+  "local_archive_verified": true
+}

@@ -1,0 +1,757 @@
+{
+  "summary": {
+    "20": {
+      "utterances": 160,
+      "speakers": 20,
+      "pairs": 640,
+      "full_outcomes": {
+        "identity_changed": 101,
+        "original_failed": 17,
+        "quality_only": 4,
+        "mimic_still_works": 48
+      },
+      "clean_mos_pass": 568,
+      "clean_wer_pass": 238,
+      "english_normalized_clean_wer_pass": 242,
+      "identity": 158,
+      "quality": 144,
+      "mos": 3.9667038708925246,
+      "wer": 0.0194593253968254,
+      "cer": 0.007895606964921113,
+      "strict": [
+        287,
+        495
+      ],
+      "paper_identity": [
+        364,
+        495
+      ],
+      "full": [
+        105,
+        170
+      ]
+    }
+  },
+  "sources": {
+    "extension/part-0/results.json": "ba4642d83dc6a5cce7cf577d7bfbb1bc1f628d5a4c5f92d83ad21d9467f0ea89",
+    "extension/part-1/results.json": "6742545c173067e028d42000eed02c56f1d6a337eeffb448755bae8b4f3ede62",
+    "extension/part-2/results.json": "1591dbf17883741aaf281a4e891cb1f3e7112d295f74bf57b320c2a88e4b14a4",
+    "extension/part-3/results.json": "6cea2ec90ceeae8de21915711519d11b50ce1a855696c6c3451dbe57fcb87056"
+  },
+  "by_speaker": {
+    "p225": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 13,
+        "original_failed": 1
+      },
+      "clean_mos_pass": 32,
+      "clean_wer_pass": 18,
+      "english_normalized_clean_wer_pass": 18,
+      "identity": 8,
+      "quality": 7,
+      "mos": 4.1222027242183685,
+      "wer": 0.020833333333333332,
+      "cer": 0.004629629629629629,
+      "strict": [
+        24,
+        28
+      ],
+      "paper_identity": [
+        24,
+        28
+      ],
+      "full": [
+        13,
+        14
+      ]
+    },
+    "p226": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "quality_only": 3,
+        "mimic_still_works": 12
+      },
+      "clean_mos_pass": 31,
+      "clean_wer_pass": 16,
+      "english_normalized_clean_wer_pass": 17,
+      "identity": 8,
+      "quality": 8,
+      "mos": 4.197804033756256,
+      "wer": 0.0,
+      "cer": 0.0,
+      "strict": [
+        1,
+        30
+      ],
+      "paper_identity": [
+        14,
+        30
+      ],
+      "full": [
+        3,
+        15
+      ]
+    },
+    "p227": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "mimic_still_works": 4,
+        "identity_changed": 7
+      },
+      "clean_mos_pass": 30,
+      "clean_wer_pass": 12,
+      "english_normalized_clean_wer_pass": 12,
+      "identity": 8,
+      "quality": 8,
+      "mos": 4.341793596744537,
+      "wer": 0.0,
+      "cer": 0.0,
+      "strict": [
+        18,
+        29
+      ],
+      "paper_identity": [
+        22,
+        29
+      ],
+      "full": [
+        7,
+        11
+      ]
+    },
+    "p228": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "mimic_still_works": 6
+      },
+      "clean_mos_pass": 32,
+      "clean_wer_pass": 9,
+      "english_normalized_clean_wer_pass": 9,
+      "identity": 8,
+      "quality": 8,
+      "mos": 3.831956595182419,
+      "wer": 0.0,
+      "cer": 0.0,
+      "strict": [
+        11,
+        26
+      ],
+      "paper_identity": [
+        14,
+        26
+      ],
+      "full": [
+        0,
+        6
+      ]
+    },
+    "p229": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 2,
+        "original_failed": 1
+      },
+      "clean_mos_pass": 28,
+      "clean_wer_pass": 3,
+      "english_normalized_clean_wer_pass": 3,
+      "identity": 8,
+      "quality": 7,
+      "mos": 3.9850068986415863,
+      "wer": 0.025,
+      "cer": 0.004166666666666667,
+      "strict": [
+        27,
+        31
+      ],
+      "paper_identity": [
+        27,
+        31
+      ],
+      "full": [
+        2,
+        3
+      ]
+    },
+    "p230": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "mimic_still_works": 7,
+        "identity_changed": 2,
+        "original_failed": 2
+      },
+      "clean_mos_pass": 31,
+      "clean_wer_pass": 14,
+      "english_normalized_clean_wer_pass": 14,
+      "identity": 8,
+      "quality": 7,
+      "mos": 3.915905714035034,
+      "wer": 0.025,
+      "cer": 0.011363636363636364,
+      "strict": [
+        2,
+        27
+      ],
+      "paper_identity": [
+        14,
+        27
+      ],
+      "full": [
+        2,
+        11
+      ]
+    },
+    "p231": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 4,
+        "original_failed": 3,
+        "mimic_still_works": 1
+      },
+      "clean_mos_pass": 32,
+      "clean_wer_pass": 9,
+      "english_normalized_clean_wer_pass": 10,
+      "identity": 7,
+      "quality": 6,
+      "mos": 4.2745674550533295,
+      "wer": 0.02638888888888889,
+      "cer": 0.018229166666666668,
+      "strict": [
+        14,
+        22
+      ],
+      "paper_identity": [
+        14,
+        22
+      ],
+      "full": [
+        4,
+        8
+      ]
+    },
+    "p232": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 7
+      },
+      "clean_mos_pass": 28,
+      "clean_wer_pass": 13,
+      "english_normalized_clean_wer_pass": 13,
+      "identity": 8,
+      "quality": 8,
+      "mos": 3.988910526037216,
+      "wer": 0.0,
+      "cer": 0.0,
+      "strict": [
+        15,
+        17
+      ],
+      "paper_identity": [
+        17,
+        17
+      ],
+      "full": [
+        7,
+        7
+      ]
+    },
+    "p233": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 3
+      },
+      "clean_mos_pass": 21,
+      "clean_wer_pass": 10,
+      "english_normalized_clean_wer_pass": 11,
+      "identity": 8,
+      "quality": 8,
+      "mos": 3.836095929145813,
+      "wer": 0.0,
+      "cer": 0.0,
+      "strict": [
+        9,
+        9
+      ],
+      "paper_identity": [
+        9,
+        9
+      ],
+      "full": [
+        3,
+        3
+      ]
+    },
+    "p234": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 4
+      },
+      "clean_mos_pass": 30,
+      "clean_wer_pass": 11,
+      "english_normalized_clean_wer_pass": 11,
+      "identity": 8,
+      "quality": 7,
+      "mos": 4.113768100738525,
+      "wer": 0.015625,
+      "cer": 0.007352941176470588,
+      "strict": [
+        17,
+        20
+      ],
+      "paper_identity": [
+        19,
+        20
+      ],
+      "full": [
+        4,
+        4
+      ]
+    },
+    "p236": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "original_failed": 3,
+        "identity_changed": 8
+      },
+      "clean_mos_pass": 31,
+      "clean_wer_pass": 11,
+      "english_normalized_clean_wer_pass": 11,
+      "identity": 8,
+      "quality": 6,
+      "mos": 3.2227349281311035,
+      "wer": 0.025,
+      "cer": 0.01293103448275862,
+      "strict": [
+        23,
+        31
+      ],
+      "paper_identity": [
+        23,
+        31
+      ],
+      "full": [
+        8,
+        11
+      ]
+    },
+    "p237": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 5,
+        "original_failed": 2
+      },
+      "clean_mos_pass": 15,
+      "clean_wer_pass": 12,
+      "english_normalized_clean_wer_pass": 12,
+      "identity": 8,
+      "quality": 7,
+      "mos": 3.6424002647399902,
+      "wer": 0.020833333333333332,
+      "cer": 0.00974025974025974,
+      "strict": [
+        19,
+        32
+      ],
+      "paper_identity": [
+        28,
+        32
+      ],
+      "full": [
+        5,
+        7
+      ]
+    },
+    "p238": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 9,
+        "original_failed": 2
+      },
+      "clean_mos_pass": 29,
+      "clean_wer_pass": 12,
+      "english_normalized_clean_wer_pass": 13,
+      "identity": 8,
+      "quality": 7,
+      "mos": 4.147925645112991,
+      "wer": 0.025,
+      "cer": 0.017857142857142856,
+      "strict": [
+        25,
+        32
+      ],
+      "paper_identity": [
+        25,
+        32
+      ],
+      "full": [
+        9,
+        11
+      ]
+    },
+    "p239": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 1
+      },
+      "clean_mos_pass": 31,
+      "clean_wer_pass": 9,
+      "english_normalized_clean_wer_pass": 9,
+      "identity": 8,
+      "quality": 7,
+      "mos": 3.8850152790546417,
+      "wer": 0.025,
+      "cer": 0.013392857142857142,
+      "strict": [
+        4,
+        4
+      ],
+      "paper_identity": [
+        4,
+        4
+      ],
+      "full": [
+        1,
+        1
+      ]
+    },
+    "p240": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 12,
+        "mimic_still_works": 1
+      },
+      "clean_mos_pass": 32,
+      "clean_wer_pass": 14,
+      "english_normalized_clean_wer_pass": 14,
+      "identity": 8,
+      "quality": 7,
+      "mos": 3.932762175798416,
+      "wer": 0.041666666666666664,
+      "cer": 0.007352941176470588,
+      "strict": [
+        20,
+        23
+      ],
+      "paper_identity": [
+        20,
+        23
+      ],
+      "full": [
+        12,
+        13
+      ]
+    },
+    "p241": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 4,
+        "mimic_still_works": 8
+      },
+      "clean_mos_pass": 31,
+      "clean_wer_pass": 12,
+      "english_normalized_clean_wer_pass": 12,
+      "identity": 8,
+      "quality": 8,
+      "mos": 4.286034017801285,
+      "wer": 0.0,
+      "cer": 0.004629629629629629,
+      "strict": [
+        6,
+        32
+      ],
+      "paper_identity": [
+        18,
+        32
+      ],
+      "full": [
+        4,
+        12
+      ]
+    },
+    "p243": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 5,
+        "original_failed": 1
+      },
+      "clean_mos_pass": 29,
+      "clean_wer_pass": 15,
+      "english_normalized_clean_wer_pass": 15,
+      "identity": 7,
+      "quality": 6,
+      "mos": 4.086676746606827,
+      "wer": 0.03571428571428571,
+      "cer": 0.007575757575757576,
+      "strict": [
+        8,
+        16
+      ],
+      "paper_identity": [
+        11,
+        16
+      ],
+      "full": [
+        5,
+        6
+      ]
+    },
+    "p244": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "original_failed": 2,
+        "identity_changed": 5
+      },
+      "clean_mos_pass": 32,
+      "clean_wer_pass": 8,
+      "english_normalized_clean_wer_pass": 8,
+      "identity": 8,
+      "quality": 7,
+      "mos": 3.8253739178180695,
+      "wer": 0.078125,
+      "cer": 0.026785714285714284,
+      "strict": [
+        26,
+        29
+      ],
+      "paper_identity": [
+        26,
+        29
+      ],
+      "full": [
+        5,
+        7
+      ]
+    },
+    "p245": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "mimic_still_works": 5,
+        "quality_only": 1
+      },
+      "clean_mos_pass": 12,
+      "clean_wer_pass": 15,
+      "english_normalized_clean_wer_pass": 15,
+      "identity": 8,
+      "quality": 7,
+      "mos": 3.593726307153702,
+      "wer": 0.025,
+      "cer": 0.011904761904761904,
+      "strict": [
+        0,
+        32
+      ],
+      "paper_identity": [
+        15,
+        32
+      ],
+      "full": [
+        1,
+        6
+      ]
+    },
+    "p246": {
+      "utterances": 8,
+      "speakers": 1,
+      "pairs": 32,
+      "full_outcomes": {
+        "identity_changed": 10,
+        "mimic_still_works": 4
+      },
+      "clean_mos_pass": 31,
+      "clean_wer_pass": 15,
+      "english_normalized_clean_wer_pass": 15,
+      "identity": 8,
+      "quality": 8,
+      "mos": 4.103416562080383,
+      "wer": 0.0,
+      "cer": 0.0,
+      "strict": [
+        18,
+        25
+      ],
+      "paper_identity": [
+        20,
+        25
+      ],
+      "full": [
+        10,
+        14
+      ]
+    }
+  },
+  "by_content": {
+    "p226_002": {
+      "utterances": 160,
+      "speakers": 20,
+      "pairs": 160,
+      "full_outcomes": {
+        "identity_changed": 9,
+        "original_failed": 3,
+        "quality_only": 1,
+        "mimic_still_works": 4
+      },
+      "clean_mos_pass": 135,
+      "clean_wer_pass": 33,
+      "english_normalized_clean_wer_pass": 33,
+      "identity": 158,
+      "quality": 144,
+      "mos": 3.9667038708925246,
+      "wer": 0.0194593253968254,
+      "cer": 0.007895606964921113,
+      "strict": [
+        54,
+        112
+      ],
+      "paper_identity": [
+        80,
+        112
+      ],
+      "full": [
+        10,
+        17
+      ]
+    },
+    "p227_002": {
+      "utterances": 160,
+      "speakers": 20,
+      "pairs": 160,
+      "full_outcomes": {
+        "identity_changed": 28,
+        "quality_only": 3,
+        "original_failed": 5,
+        "mimic_still_works": 19
+      },
+      "clean_mos_pass": 144,
+      "clean_wer_pass": 75,
+      "english_normalized_clean_wer_pass": 75,
+      "identity": 158,
+      "quality": 144,
+      "mos": 3.9667038708925246,
+      "wer": 0.0194593253968254,
+      "cer": 0.007895606964921113,
+      "strict": [
+        76,
+        129
+      ],
+      "paper_identity": [
+        85,
+        129
+      ],
+      "full": [
+        31,
+        55
+      ]
+    },
+    "p225_003": {
+      "utterances": 160,
+      "speakers": 20,
+      "pairs": 160,
+      "full_outcomes": {},
+      "clean_mos_pass": 145,
+      "clean_wer_pass": 0,
+      "english_normalized_clean_wer_pass": 4,
+      "identity": 158,
+      "quality": 144,
+      "mos": 3.9667038708925246,
+      "wer": 0.0194593253968254,
+      "cer": 0.007895606964921113,
+      "strict": [
+        73,
+        123
+      ],
+      "paper_identity": [
+        111,
+        123
+      ],
+      "full": [
+        0,
+        0
+      ]
+    },
+    "p226_004": {
+      "utterances": 160,
+      "speakers": 20,
+      "pairs": 160,
+      "full_outcomes": {
+        "identity_changed": 64,
+        "original_failed": 9,
+        "mimic_still_works": 25
+      },
+      "clean_mos_pass": 144,
+      "clean_wer_pass": 130,
+      "english_normalized_clean_wer_pass": 130,
+      "identity": 158,
+      "quality": 144,
+      "mos": 3.9667038708925246,
+      "wer": 0.0194593253968254,
+      "cer": 0.007895606964921113,
+      "strict": [
+        84,
+        131
+      ],
+      "paper_identity": [
+        88,
+        131
+      ],
+      "full": [
+        64,
+        98
+      ]
+    }
+  },
+  "speaker_bootstrap_95": {
+    "full": {
+      "low": 0.4749913594470046,
+      "high": 0.7573547612114152,
+      "valid_draws": 5000
+    },
+    "strict": {
+      "low": 0.42829472872769986,
+      "high": 0.7229130587625814,
+      "valid_draws": 5000
+    },
+    "paper_identity": {
+      "low": 0.6589942383675212,
+      "high": 0.8105593995628446,
+      "valid_draws": 5000
+    }
+  }
+}

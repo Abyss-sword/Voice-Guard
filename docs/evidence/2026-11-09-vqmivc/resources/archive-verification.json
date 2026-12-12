@@ -1,0 +1,10 @@
+{
+  "archive": "vqmivc-official-resources.tar.gz",
+  "bytes": 314091423,
+  "sha256": "18ab52c0f01acdb0ddbc42c9e6d8aa9a14382d66871b8418d370f54db10e39b6",
+  "wav_files": 0,
+  "upstream_release": "https://github.com/Wendison/VQMIVC/releases/tag/v0.0",
+  "note": "Locally recorded digests; no independent upstream digest established.",
+  "all_files_verified": 5,
+  "local_archive_verified": true
+}

@@ -1,0 +1,29 @@
+{
+  "selected": null,
+  "checks": {
+    "trajectory_22db": {
+      "joint_not_worse": false,
+      "strict_not_worse": false,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "wer_not_worse": true,
+      "cer_not_worse": true,
+      "mean_mos_gain_at_least_0_01": false
+    },
+    "decoder_extend": {
+      "joint_not_worse": false,
+      "strict_not_worse": false,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "wer_not_worse": true,
+      "cer_not_worse": true,
+      "mean_mos_gain_at_least_0_01": false
+    }
+  },
+  "results_sha256": "60bdb5bdcb483af78616ec4e720a550f3259bdad0705a06c227d17ee84a5ad2e",
+  "mean_snr_db": {
+    "trajectory_22db": 22.87582017481327,
+    "decoder_extend": 23.890533074736595,
+    "output_margin": 24.023366421461105
+  }
+}

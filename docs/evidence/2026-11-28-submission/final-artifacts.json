@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-28",
+  "group": "尚未分配",
+  "artifacts": [
+    {
+      "path": "deliverables/final-2026-11-28/石锐杰2665_张书瑞1984_Voice_Guard_实验报告_LaTeX.pdf",
+      "bytes": 558794,
+      "sha256": "1f24032fadb3276896b80aa38e2b8ad0d0cec4fef10599c6a05e028f94338b0e"
+    },
+    {
+      "path": "deliverables/final-2026-11-28/Voice_Guard_LaTeX源码.zip",
+      "bytes": 367499,
+      "sha256": "86603375c9cfab49819381a2dc5c76eca63502a4c920ff135b63a1d2616a9ae5"
+    },
+    {
+      "path": "deliverables/final-2026-11-28/Voice_Guard_9分钟最终汇报.pptx",
+      "bytes": 347598,
+      "sha256": "fabdf80c86830821f447d7f0b39be617a4d8fb897941feff52da0164b60ada74"
+    },
+    {
+      "path": "deliverables/final-2026-11-28/石锐杰2665_张书瑞1984_Voice_Guard_课程报告.pdf",
+      "bytes": 536064,
+      "sha256": "413e1b13e3832c9d46e5aecb465c4f8549ae1828a3eb252034f404d6a38011fc"
+    },
+    {
+      "path": "outputs/submission/VoiceGuard-final-submission-20261128.zip",
+      "bytes": 1234246,
+      "sha256": "547940d8cbe9e29607aa2d54d926a1d05fc8b264c3fe48caa9302106aedbc0e3"
+    }
+  ],
+  "validation": {
+    "latex_pdf_pages": 11,
+    "standard_pdf_pages": 8,
+    "slides": 14,
+    "all_pages_visually_reviewed": true,
+    "backend_tests_passed": 65,
+    "frontend_tests_passed": 6,
+    "frontend_build_passed": true,
+    "platform_contract_passed": true,
+    "zip_crc_passed": true
+  },
+  "model_upload_receipt": "docs/evidence/2026-11-28-submission/model-upload-receipt.json",
+  "cloud_share_uploaded": false,
+  "formal_course_pr_submitted": false,
+  "remaining": [
+    "组号分配后更新",
+    "上传模型并填写云盘链接",
+    "正式课程PR",
+    "演练与互评",
+    "验收后的邮件提交"
+  ]
+}

@@ -1,0 +1,86 @@
+\documentclass[UTF8,zihao=-4,fontset=none]{ctexart}
+\usepackage[a4paper,margin=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,graphicx,booktabs,fancyhdr,xcolor,hyperref}
+\IfFontExistsTF{SimSun}{\setCJKmainfont[BoldFont=SimHei]{SimSun}}{\setCJKmainfont{FandolSong-Regular}}
+\definecolor{accent}{HTML}{006D66}
+\hypersetup{colorlinks,urlcolor=accent,linkcolor=black,pdftitle={A036 Voice Guard 语音隐私保护}}
+\pagestyle{fancy}\fancyhf{}\lhead{语音识别与合成课程大作业}\rhead{A036\quad Voice Guard}\cfoot{\thepage}
+\ctexset{section={format=\large\bfseries\color{accent},beforeskip=15pt,afterskip=7pt}}
+\linespread{1.2}\renewcommand{\arraystretch}{1.26}\setlength{\parskip}{4pt}
+\newcommand{\captext}[1]{\par{\centering\small #1\par}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Voice Guard：语音隐私保护的复现与改进}\\[8pt]
+石锐杰（2665，组长）\qquad 张书瑞（1984）\\[4pt]
+2026 年 12 月 12 日
+\end{center}
+\section{问题与结果}
+一段公开的录音可以成为语音转换模型的音色参考。模型从另一段语音中提取内容，再用参考录音的音色说出新的句子。我们的目标是让录音仍然清楚、保留本人的声音，同时让模型难以模仿本人。
+
+我们在 VCTK 上选取 20 位已注册说话人的 200 条新录音，分别搭配 4 个内容源。保护后的录音中，197 条保留本人声纹，179 条同时通过声纹、音质和转写检查。原本可以成功模仿且音质、内容均合格的 213 组中，保护后有 132 组不再满足模仿条件，完整防护率为 62.0\%。
+\section{论文方法与本组实现}
+\centerline{\includegraphics[width=.98\linewidth]{model.png}}
+\captext{图 1\quad Voice Guard 的两路编码及干预位置。来源：Li 等，IJCAI 2023，图 2。}
+
+如图 1，内容编码器提取“说什么”，说话人编码器提取“谁在说”。我们在参考波形 $x$ 上加入扰动 $\delta$，通过可微的预加重、短时傅里叶变换和梅尔滤波，把模型误差传回波形。设 $e(x)$ 为说话人特征，$y$ 为音色差异较大的另一位说话人的录音，$d$ 为均方误差。第一阶段最小化
+\[ L_{\rm vc}=d(e(x+\delta),e(y))-0.1d(e(x+\delta),e(x)).\]
+第二阶段利用听觉掩蔽：较强的声音能遮住附近较弱的声音。根据原音计算每个时频位置的阈值 $\theta_x$，只惩罚扰动功率谱超过阈值的部分：
+\[L=L_{\rm vc}+\alpha\,\operatorname{mean}\big[\max(0,P_\delta-\theta_x)\big].\]
+原始复现使用 AdaIN-VC，第一阶段 3,000 步，第二阶段每轮 1,500 步，搜索掩蔽权重。网页另提供快速模式。下文分别列出原法对照和改进后的扩样实验。
+\clearpage
+\section{复现结果与音质改进}
+首轮固定 5 条参考录音和同一内容源。未保护时 4 组能模仿出本人声纹。我们先检查保护音能否保留身份、音质和文本，再看合成音是否改变身份。换用相同样本、去掉掩蔽项后，预测音质从 1.397 降至 0.756。掩蔽起了作用，但原音失真仍然明显。
+\begin{center}\begin{tabular}{lrrrr}\toprule
+方法 & 预测 MOS & 词错误率 & 合成音身份改变 & 联合成功 \\ \midrule
+原始 VG &1.397&62.76\%&2/4&0/4\\
+去掉掩蔽 &0.756&69.43\%&2/4&0/4\\
+嵌入法 &3.208&5.71\%&1/4&1/4\\
+反馈法 &3.243&5.71\%&0/4&0/4\\
+端到端法 &3.209&5.71\%&1/4&1/4\\
+\bottomrule
+\end{tabular}\end{center}
+我们对超出掩蔽阈值的频谱成分直接限幅，再继续优化。另取 10 条未参与调参的录音，平均词错误率从 44.60\% 降到 14.69\%，预测 MOS 从 1.936 升到 3.055。两种方法在 8 个有效对照中的联合成功数都为零，说明恢复转写和干扰模仿需要分别检验。
+\section{案例：句首的两个词为什么消失了}
+录音 p227\_033 的原文是 ``It is not for any other purpose.''。即使不加扰动，转写也会漏掉 ``It is''。图 2 中，自动裁剪把音量较低的句首当成了静音。
+\par\centerline{\includegraphics[width=\linewidth]{crop.png}}
+\captext{图 2\quad 原始波形。粉色为自动裁剪移除的区间，横轴单位为秒。}
+保留同一段扰动，只恢复裁剪区间外的原音，这句话的词错误率从 28.57\% 降到 0。对同一批 10 个新句做相同检查，保护音的平均词错误率从 14.69\% 降到 3.10\%。网页的“保留上下文”选项即来自这次排查。
+
+在 8 种信道条件的 80 次配对试验中，原本成功的两组样例通过 AAC 64 kbps 编码后均保留效果，MP3 两种码率各保留一组。重采样至 8 kHz 再恢复时，两组未保护对照也失败了。因此每次改变信道，都要重测未保护的合成音。
+\clearpage
+\section{独立验证：200 条新录音与 800 组转换}
+我们把声纹注册和实际转换的静音裁剪方式统一，保留原录音的首尾，用原生说话人编码器的嵌入距离指导优化。6 条开发录音上，17 dB 和 20 dB 两档的完整防护结果均为 3/7，因此保留 20 dB。快速版先做 300 步波形优化，再做 200 步掩蔽约束和投影。身份、音质和转写分别由 GE2E、MOSNet 和 Whisper small.en 评估。这套评估器与首轮不同，只在同一批样本内比较方法。
+
+每位说话人用前 30 条录音注册。排除以往实验用过的编号后，按固定散列顺序从每人余下的录音中选 10 条。每条参考分别搭配 4 个内容源。第一批 40 条和第二批 160 条使用相同参数，结果按实际样本数合并。
+\begin{center}\begin{tabular}{lrrr}\toprule
+指标 & 首批 40 句 & 后续 160 句 & 合计 \\ \midrule
+原音保留本人声纹 &39/40&158/160&197/200（98.5\%）\\
+原音三项合格 &35/40&144/160&179/200（89.5\%）\\
+原音预测 MOS &3.921&3.967&3.958\\
+原音词错误率 &2.09\%&1.95\%&1.97\%\\
+身份防护 &71/121&287/495&358/616（58.1\%）\\
+完整防护 &27/43&105/170&132/213（62.0\%）\\\bottomrule
+\end{tabular}\end{center}
+\textbf{如何判断防护成功。} 保护后的原音必须保留本人身份，预测 MOS 至少为 3，词错误率不超过 10\%。先用未保护的录音做转换，有 616 组能识别出本人，其中 213 组的音质和转写也合格。身份防护只看前者中有多少在保护后改变了声纹。完整防护看后者中有多少在保护后出现身份、音质或转写任一项失格。
+
+\textbf{为什么需要对照。} 仅筛选声纹，再用论文式 10 的三项条件判断模仿是否失败，得到 454/616（73.7\%）。但其中一条长句在未保护时就有 200 次转写超过错误率上限。我们因此把 132/213 作为主要结果，避免把模型本来的转写错误算成防护效果。
+\section{结果分析与局限}
+132 组成功中，127 组的声纹改变，5 组只在音质或内容上失格。81 组失败中，60 组仍能模仿本人，21 组没有保住原音质量。按说话人整组重采样 5,000 次，完整防护率的描述性 95\% 区间为 46.8\% 至 76.9\%。同一人的重复录音提高了句子覆盖面，仍需在新说话人上检验。
+
+原论文表 2 的白盒防护率为 80.06\%。本组使用的权重、样本规模、快速优化预算和对照筛选方式不同。下一步应增加内容源，先提升未保护合成音的转写质量，再针对仍能模仿本人的样本检验新的声纹目标。
+\clearpage
+\section{华为云部署与样例}
+我们在华为云 Ubuntu 22.04、Tesla T4 上运行语音转换和保护模型，通过 FastAPI 接入课程前端。用户可上传 0.25 至 8 秒的单人录音，在原始 VG 和谱投影之间选择。网页返回五段可试听的音频及一份参数、身份与处理时间报告。
+\begin{center}\includegraphics[width=.78\linewidth]{results.png}\\
+{\small 图 3\quad 课程平台的实际处理结果，2026 年 12 月 12 日。}\end{center}
+\textbf{试听案例。} 参考录音 p225\_040 的内容为 ``You'd better believe it.''。在谱投影样例中，ECAPA 将原音和保护版都识别为 p225。用相同的内容源 p226\_002 合成新句时，未保护组识别为 p225，保护组识别为 p246。演示稿中保留了这四段音频。
+
+\textbf{在线复现。} 打开\href{https://121.36.97.231/\#/methods/group_a036_voice_guard}{华为云演示页}，使用样例或上传录音。一次独立公网测试中，原始 VG 快速模式的 GPU 处理耗时 26.2 秒。网页使用 20 人注册库检查声纹，离线扩样结果由独立评估程序计算。\href{https://github.com/Abyss-sword/Voice-Guard/tree/codex/huawei-ecs-reproduction}{源码与数据说明}提供了运行方法和逐组评分。
+\section{成员分工}
+石锐杰（组长）：负责华为云部署、课程前端接入、算法复现和实验验证。\\
+张书瑞：负责论文阅读、方法分析、算法复现和结果分析。
+\section{参考资料}
+\small
+Li, J. et al. \href{https://www.ijcai.org/proceedings/2023/535}{Voice Guard: Protecting Voice Privacy with Strong and Imperceptible Adversarial Perturbation in the Time Domain}. IJCAI, 2023, pp. 4812--4820.\\
+\href{https://github.com/WHUB401/Voice-Guard}{Voice Guard 作者代码}；\href{https://github.com/jjery2243542/adaptive_voice_conversion}{AdaIN-VC 实现}；\href{https://doi.org/10.7488/ds/2645}{CSTR VCTK Corpus，CC BY 4.0}。
+\end{document}

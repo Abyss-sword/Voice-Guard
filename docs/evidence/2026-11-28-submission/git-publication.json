@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-28",
+  "algorithm": {
+    "branch": "codex/huawei-ecs-reproduction",
+    "artifact_commit_local": "233c6fdd4215c83f28c7627c49aa22a678255cee",
+    "remote_head_verified": "0f4d412f089ad2f85f4b5e4b7919baeacb29d67c",
+    "push_succeeded": false,
+    "error": "RPC failed; HTTP 403. Retried with HTTP/1.1 and explicit postBuffer; same rejection.",
+    "local_artifacts_available": true
+  },
+  "frontend": {
+    "branch": "group_xx_submission",
+    "artifact_commit_pushed": "31554ab",
+    "push_succeeded": true
+  },
+  "formal_course_pr_submitted": false,
+  "cloud_model_share_uploaded": false
+}

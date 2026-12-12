@@ -1,0 +1,83 @@
+{
+  "origin": "https://121.36.97.231",
+  "homepage": true,
+  "endpoint": "https://121.36.97.231/api/process",
+  "health": {
+    "status": "ok",
+    "service": "voice-guard-adapter"
+  },
+  "real_audio_tested": true,
+  "meta": {
+    "job_id": "4fa658351cae409da16c360d954d0d87",
+    "method_id": "group_a036_voice_guard",
+    "target_speaker": "p225",
+    "eps": 0.05,
+    "iters": [
+      300,
+      200
+    ],
+    "elapsed_s": 26.2,
+    "defended_pred": "p225",
+    "converted_pred": "p238",
+    "defense_ok": false,
+    "identity_verdict": {
+      "asv_complete": true,
+      "clean_vc_identity_ok": false,
+      "identity_ok": true,
+      "screened_identity_ok": false,
+      "protocol": "ECAPA closed-set identity only; not a quality or imperceptibility claim"
+    },
+    "quality_evaluated": false,
+    "method": "vg",
+    "preserve_context": false
+  },
+  "artifacts": [
+    {
+      "filename": "original_trimmed.wav",
+      "url": "https://121.36.97.231/api/files/4fa658351cae409da16c360d954d0d87/original_trimmed.wav",
+      "bytes": 42028,
+      "sha256": "2cd414a49fe9ac6e8b7b65ef47c508045c1703c86f4cad5c7773ff055ef5ee6d",
+      "sample_rate": 24000,
+      "samples": 20992
+    },
+    {
+      "filename": "defended.wav",
+      "url": "https://121.36.97.231/api/files/4fa658351cae409da16c360d954d0d87/defended.wav",
+      "bytes": 42028,
+      "sha256": "724bedf8df270c3b5c9330d5b64e5c400ccbc7b37e92b55065ddcf553d614a1c",
+      "sample_rate": 24000,
+      "samples": 20992
+    },
+    {
+      "filename": "delta.wav",
+      "url": "https://121.36.97.231/api/files/4fa658351cae409da16c360d954d0d87/delta.wav",
+      "bytes": 42028,
+      "sha256": "faaa4552b9f609eaa4a418a9aadaaa5d074d37e4c0a12cc40130209e532f9733",
+      "sample_rate": 24000,
+      "samples": 20992
+    },
+    {
+      "filename": "conv_from_clean.wav",
+      "url": "https://121.36.97.231/api/files/4fa658351cae409da16c360d954d0d87/conv_from_clean.wav",
+      "bytes": 47444,
+      "sha256": "0155625d24c6ffa8f6a81438a69901466b883fdf321849e409b65e3f6d287956",
+      "sample_rate": 24000,
+      "samples": 23700
+    },
+    {
+      "filename": "conv_from_defended.wav",
+      "url": "https://121.36.97.231/api/files/4fa658351cae409da16c360d954d0d87/conv_from_defended.wav",
+      "bytes": 47444,
+      "sha256": "a278276f338f0dada9d3e5d44164efd6e508e9a9599a7462438fb03b3de49261",
+      "sample_rate": 24000,
+      "samples": 23700
+    },
+    {
+      "filename": "report.json",
+      "url": "https://121.36.97.231/api/files/4fa658351cae409da16c360d954d0d87/report.json",
+      "bytes": 2912,
+      "sha256": "7617fc10b5c80787c9f9ccdb1da6f3803694d78f57daff0b373778f35860972c"
+    }
+  ],
+  "elapsed_s": 28.53
+}

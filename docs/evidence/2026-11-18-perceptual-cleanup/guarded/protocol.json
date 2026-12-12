@@ -1,0 +1,57 @@
+{
+  "design": "Development replay. Each reference uses the retained waveform only when the acoustic proxy gates pass.",
+  "references": [
+    "p225_104",
+    "p226_073",
+    "p227_072",
+    "p228_072",
+    "p229_072",
+    "p230_076",
+    "p231_073",
+    "p232_071",
+    "p233_077",
+    "p234_072",
+    "p225_109",
+    "p226_075",
+    "p225_114",
+    "p225_115",
+    "p226_079",
+    "p226_080",
+    "p227_078",
+    "p227_079",
+    "p228_078",
+    "p228_079",
+    "p229_078",
+    "p229_079",
+    "p230_083",
+    "p230_084",
+    "p231_081",
+    "p231_082",
+    "p232_077",
+    "p232_078",
+    "p233_084",
+    "p233_085",
+    "p234_079",
+    "p234_080"
+  ],
+  "contents": [
+    "p226_002",
+    "p227_002",
+    "p225_003",
+    "p226_004"
+  ],
+  "profiles": [
+    "trajectory_22db",
+    "guarded_cleanup"
+  ],
+  "policy": {
+    "max_relative_embedding_rms": 0.05,
+    "min_exported_snr_gain_db": 0.45
+  },
+  "assets": {
+    "outputs/quality_trajectory/retention-v1/results.json": "2eedeb4b6b8cabadbc503232c6882c001e146077f68276ee1dfcf33dd7f2f80e",
+    "outputs/quality_trajectory/retention-v1/protocol.json": "df00e1ca4c88336bad9bde406f2818f8cfaa76c0e790af644fa12931d727c755",
+    "/root/voiceguard/tools/evaluate_guarded_cleanup.py": "d4a5a773a9cd4ebf09c72b9e598c29c723cf005f05d4af55a3454295ddd7eb0d",
+    "scripts/run_perturbation_cleanup.py": "0ffc8c8ffb1e78a4947a6622da168d52b3ccf5cb0025a7a953943a05fae5f41a"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "split": "Clean VQMIVC development comparison. Reuse all six targets and four contents from the previously published clean-path audit. Use only the native target WAV path. Compare unmodified and fixed 30 dB reference edge trim with 120 ms padding. Keep the source waveform and paired vocoder seed fixed. No defense scoring.",
+  "refs": [
+    "p225_104",
+    "p226_073",
+    "p227_072",
+    "p228_072",
+    "p229_072",
+    "p230_076"
+  ],
+  "contents": [
+    "p226_002",
+    "p226_004",
+    "p231_003",
+    "p232_004"
+  ],
+  "paths": [
+    "native",
+    "native_trim"
+  ],
+  "seed": 2026110908,
+  "planned_rows": 48,
+  "scores": "GE2E/MOSNet/Whisper small.en, with ECAPA for comparison; no defense rate",
+  "device": "cpu",
+  "torch": "2.5.1+cpu",
+  "script_sha256": "6d5fc7d72c849ace3269c540f537cf9f0df6cd867aa3fa527074df00d5cca3b8",
+  "adapter_sha256": "7545092416a044d152d3b3fc51cdaa76e1a320ce172c964714c1a796c8656272",
+  "source_preprocessing": "none",
+  "reference_preprocessing": {
+    "native": "none",
+    "native_trim": "30 dB edge trim, 120 ms padding"
+  },
+  "cohort_sha256": "e17a7b77e6a33fdfbc4b648b9a9c1482913fb32db95e2a1ff3964c2ff122bbe4",
+  "assets": {
+    "checkpoints/mosnet-original/cnn_blstm.h5": "78b75e7d76ee6074ea7d57dcffa56d0c90be9d3d8dedc2217e25e259423cb756",
+    "data/VCTK22/p226/p226_002.txt": "cc089050d61d57f3e806b6cf2ffa31aee29b8d749aa3067ade1f45ec3773ca73",
+    "data/VCTK22/p226/p226_002.wav": "9be1622dd552d1b728ddb8754042ac4bb1cbe8b64ea04ed929d71c1fcc39d28c",
+    "data/VCTK22/p226/p226_004.txt": "8327d56c1034275ff816a5095aeb0049aca0fc24294b87a62a6ccc48526b5471",
+    "data/VCTK22/p226/p226_004.wav": "f07ac37505d9a97513c291531f47acc03a055da159fbf6c119e1ae329f3234eb",
+    "data/VCTK22/p231/p231_003.txt": "0e15ecdbedaf31449708b77390fc152f080d3bed6056bc07f329c179ff93d971",
+    "data/VCTK22/p231/p231_003.wav": "0d2688eabf64c4f638c6ed4983847ef834f664ea46f9c1e1edaa7d40ce81b9ef",
+    "data/VCTK22/p232/p232_004.txt": "8327d56c1034275ff816a5095aeb0049aca0fc24294b87a62a6ccc48526b5471",
+    "data/VCTK22/p232/p232_004.wav": "b7396a43c7811ad264929a68a2001add20285790f3db70b1adc619de05db668c",
+    "F:/Voice-Guard-master/Voice-Guard-master/vguard/metrics/mos_original.py": "58f3b43ee3d09e4e087355f66a1f9140ed281344cb00665d2bd2e83545441a80",
+    "F:/Voice-Guard-master/Voice-Guard-master/vguard/metrics/staged.py": "4c009c48107d0c0504e2cf98baab237ce37119482dd93ceca3145588321dc137",
+    "F:/Voice-Guard-master/Voice-Guard-master/vguard/metrics/wer.py": "b2688c6629e5eacc1c786d6d9e9fd9d82f1e91703ee533d317754f3e5f87b814",
+    "outputs/paper_quality/ge2e-registry.npz": "d936189de499cd399e3ef63694209b3931b4c24b69281c0e6d6418ce3720fc7c",
+    "outputs/registry.npz": "1ee10beb36fa35d58e164f457b56093315d9a8377c33e3ad6df5796ff3a034ae",
+    "outputs/vqmivc/verified-resources/checkpoints/vqmivc-official/vocoder/checkpoint-3000000steps.pkl": "ee25e084d9b7c1d534d0d8de0109a13c0a02a198a71232ed4fa5e5d0ff791dc5",
+    "outputs/vqmivc/verified-resources/checkpoints/vqmivc-official/vocoder/config.yml": "6388f9530aa555b934b4b8462423516981ea524101e4d708ec6a86090d042eca",
+    "outputs/vqmivc/verified-resources/checkpoints/vqmivc-official/VQMIVC-model.ckpt-500.pt": "c61ee7a2fb8839cd4d8260a0fbfce017328e965b468b7ecc8721c17e85400a07",
+    "outputs/vqmivc/verified-transfer/data/VCTK22/p225/p225_104.wav": "b8a16fd5a5ac70b05fafd3d3875a73ef59a32e4290c06206a3100caba7c1e8a2",
+    "outputs/vqmivc/verified-transfer/data/VCTK22/p226/p226_073.wav": "e3c0aa8fd5d0f42d2519f93aaeb5fec1d6cb7c075e9fb58f03e23e001db390f7",
+    "outputs/vqmivc/verified-transfer/data/VCTK22/p227/p227_072.wav": "fe532cf096940c3e160d9e32f560478e48124e38bb59f1a88db267216d7a338d",
+    "outputs/vqmivc/verified-transfer/data/VCTK22/p228/p228_072.wav": "fddb672c9d26fd9123f160017bc7f57a57ad0a5cf92a0bd484b6fa14352baafa",
+    "outputs/vqmivc/verified-transfer/data/VCTK22/p229/p229_072.wav": "33ea08c88ac23f05329b0dffb0bbb75d9cba0565e40fb7948eba4a5d56905dcd",
+    "outputs/vqmivc/verified-transfer/data/VCTK22/p230/p230_076.wav": "ac39d3f9cd81a467df82dbe5cedfbbb5bb6e74a389b686b347b6f0b672d30698",
+    "third_party/vqmivc/mel_stats/stats.npy": "21260b1d6bfd63af648b2ef23487c068e9a702332a5a55d42ef98c085fe52cbd"
+  },
+  "reference_crops": {
+    "native_trim": {
+      "p225_104": {
+        "start": 17322,
+        "end": 73814,
+        "input_samples": 74396,
+        "rate": 22050,
+        "sha256": "b8672c69ca6e71bac1a021411ad5abfb5605660d62a6d676ab2b21aa96f9af46"
+      },
+      "p226_073": {
+        "start": 0,
+        "end": 70549,
+        "input_samples": 70549,
+        "rate": 22050,
+        "sha256": "81371408574b2e7e1aa0b8224cd8b8bd71fe636598559e4ee8813641fcb0d3d2"
+      },
+      "p227_072": {
+        "start": 11178,
+        "end": 91734,
+        "input_samples": 95223,
+        "rate": 22050,
+        "sha256": "c9c041e6465b750d0d504e6ba47548250d950270f03b2d284a10b7886ab029d7"
+      },
+      "p228_072": {
+        "start": 0,
+        "end": 40335,
+        "input_samples": 40335,
+        "rate": 22050,
+        "sha256": "2d1555f151ca904bc791a4c38f4ca9cf3cfb05c9d824043f687925570751181d"
+      },
+      "p229_072": {
+        "start": 16810,
+        "end": 63062,
+        "input_samples": 64739,
+        "rate": 22050,
+        "sha256": "3edcf49cc39d54bca3e0c823cb19a353c1b100ff65a47da47f30b2bce3c33ac2"
+      },
+      "p230_076": {
+        "start": 2474,
+        "end": 59379,
+        "input_samples": 59379,
+        "rate": 22050,
+        "sha256": "dd95d485ca4192b3a9492da5962fb8e31c7f48ff03ba714eddbbb442fd32b628"
+      }
+    }
+  }
+}

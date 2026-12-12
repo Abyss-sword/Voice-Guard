@@ -1,0 +1,15 @@
+{
+  "selected": null,
+  "checks": {
+    "guarded_cleanup": {
+      "joint_not_worse": true,
+      "strict_not_worse": true,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "wer_not_worse": true,
+      "cer_not_worse": true,
+      "mean_mos_gain_at_least_0_01": false
+    }
+  },
+  "results_sha256": "4a9faab4d75097cb1aa2a7c3b01c3a5f4da95e739e37c0dd3534e0f666fd1904"
+}

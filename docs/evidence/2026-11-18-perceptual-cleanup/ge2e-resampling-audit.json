@@ -1,0 +1,735 @@
+{
+  "code_sha256": "35a131ba36aae968f9516438124ffa5c2e432c188028213a795e1533f269f2f6",
+  "enrollment_receipt_sha256": "4187c5ac908c3d50f7a7041b31350ea20b3d55275a64f688c87a6ec0060846b9",
+  "registry_sha256": "d936189de499cd399e3ef63694209b3931b4c24b69281c0e6d6418ce3720fc7c",
+  "clean_results_sha256": "6c7eef8bd2b73d827c29df0fc272d263dd5335721581013dc40b8a28fdbe6b5c",
+  "largest_rebuild_error": 0.0,
+  "mean_direct_registry_cosine": 0.9999998211860657,
+  "correct": {
+    "historical": 39,
+    "rebuilt": 39,
+    "direct16k": 39
+  },
+  "rows": [
+    {
+      "utterance": "p225_059",
+      "voiced_s": 2.19,
+      "scores": {
+        "historical": {
+          "prediction": "p225",
+          "own_margin": 0.23949670791625977
+        },
+        "rebuilt": {
+          "prediction": "p225",
+          "own_margin": 0.23949670791625977
+        },
+        "direct16k": {
+          "prediction": "p225",
+          "own_margin": 0.23949778079986572
+        }
+      }
+    },
+    {
+      "utterance": "p225_054",
+      "voiced_s": 1.86,
+      "scores": {
+        "historical": {
+          "prediction": "p225",
+          "own_margin": 0.2375292181968689
+        },
+        "rebuilt": {
+          "prediction": "p225",
+          "own_margin": 0.2375292181968689
+        },
+        "direct16k": {
+          "prediction": "p225",
+          "own_margin": 0.23747730255126953
+        }
+      }
+    },
+    {
+      "utterance": "p225_073",
+      "voiced_s": 1.47,
+      "scores": {
+        "historical": {
+          "prediction": "p225",
+          "own_margin": 0.2291749119758606
+        },
+        "rebuilt": {
+          "prediction": "p225",
+          "own_margin": 0.2291749119758606
+        },
+        "direct16k": {
+          "prediction": "p225",
+          "own_margin": 0.22917652130126953
+        }
+      }
+    },
+    {
+      "utterance": "p225_044",
+      "voiced_s": 3.27,
+      "scores": {
+        "historical": {
+          "prediction": "p225",
+          "own_margin": 0.2387067675590515
+        },
+        "rebuilt": {
+          "prediction": "p225",
+          "own_margin": 0.2387067675590515
+        },
+        "direct16k": {
+          "prediction": "p225",
+          "own_margin": 0.23871463537216187
+        }
+      }
+    },
+    {
+      "utterance": "p226_034",
+      "voiced_s": 3.9,
+      "scores": {
+        "historical": {
+          "prediction": "p226",
+          "own_margin": 0.15037840604782104
+        },
+        "rebuilt": {
+          "prediction": "p226",
+          "own_margin": 0.15037840604782104
+        },
+        "direct16k": {
+          "prediction": "p226",
+          "own_margin": 0.15037643909454346
+        }
+      }
+    },
+    {
+      "utterance": "p226_057",
+      "voiced_s": 1.35,
+      "scores": {
+        "historical": {
+          "prediction": "p226",
+          "own_margin": 0.14997261762619019
+        },
+        "rebuilt": {
+          "prediction": "p226",
+          "own_margin": 0.14997261762619019
+        },
+        "direct16k": {
+          "prediction": "p226",
+          "own_margin": 0.14997071027755737
+        }
+      }
+    },
+    {
+      "utterance": "p226_049",
+      "voiced_s": 1.11,
+      "scores": {
+        "historical": {
+          "prediction": "p226",
+          "own_margin": 0.1337243914604187
+        },
+        "rebuilt": {
+          "prediction": "p226",
+          "own_margin": 0.1337243914604187
+        },
+        "direct16k": {
+          "prediction": "p226",
+          "own_margin": 0.13372159004211426
+        }
+      }
+    },
+    {
+      "utterance": "p226_056",
+      "voiced_s": 2.28,
+      "scores": {
+        "historical": {
+          "prediction": "p226",
+          "own_margin": 0.14203006029129028
+        },
+        "rebuilt": {
+          "prediction": "p226",
+          "own_margin": 0.14203006029129028
+        },
+        "direct16k": {
+          "prediction": "p226",
+          "own_margin": 0.14202404022216797
+        }
+      }
+    },
+    {
+      "utterance": "p227_059",
+      "voiced_s": 0.99,
+      "scores": {
+        "historical": {
+          "prediction": "p227",
+          "own_margin": 0.03706294298171997
+        },
+        "rebuilt": {
+          "prediction": "p227",
+          "own_margin": 0.03706294298171997
+        },
+        "direct16k": {
+          "prediction": "p227",
+          "own_margin": 0.03729897737503052
+        }
+      }
+    },
+    {
+      "utterance": "p227_045",
+      "voiced_s": 1.53,
+      "scores": {
+        "historical": {
+          "prediction": "p227",
+          "own_margin": 0.10040527582168579
+        },
+        "rebuilt": {
+          "prediction": "p227",
+          "own_margin": 0.10040527582168579
+        },
+        "direct16k": {
+          "prediction": "p227",
+          "own_margin": 0.10039424896240234
+        }
+      }
+    },
+    {
+      "utterance": "p227_041",
+      "voiced_s": 1.35,
+      "scores": {
+        "historical": {
+          "prediction": "p227",
+          "own_margin": 0.21984636783599854
+        },
+        "rebuilt": {
+          "prediction": "p227",
+          "own_margin": 0.21984636783599854
+        },
+        "direct16k": {
+          "prediction": "p227",
+          "own_margin": 0.2201218605041504
+        }
+      }
+    },
+    {
+      "utterance": "p227_036",
+      "voiced_s": 2.49,
+      "scores": {
+        "historical": {
+          "prediction": "p227",
+          "own_margin": 0.1732746958732605
+        },
+        "rebuilt": {
+          "prediction": "p227",
+          "own_margin": 0.1732746958732605
+        },
+        "direct16k": {
+          "prediction": "p227",
+          "own_margin": 0.17348945140838623
+        }
+      }
+    },
+    {
+      "utterance": "p228_056",
+      "voiced_s": 1.17,
+      "scores": {
+        "historical": {
+          "prediction": "p228",
+          "own_margin": 0.0664861798286438
+        },
+        "rebuilt": {
+          "prediction": "p228",
+          "own_margin": 0.0664861798286438
+        },
+        "direct16k": {
+          "prediction": "p228",
+          "own_margin": 0.06648421287536621
+        }
+      }
+    },
+    {
+      "utterance": "p228_055",
+      "voiced_s": 3.54,
+      "scores": {
+        "historical": {
+          "prediction": "p228",
+          "own_margin": 0.11849534511566162
+        },
+        "rebuilt": {
+          "prediction": "p228",
+          "own_margin": 0.11849534511566162
+        },
+        "direct16k": {
+          "prediction": "p228",
+          "own_margin": 0.11851078271865845
+        }
+      }
+    },
+    {
+      "utterance": "p228_040",
+      "voiced_s": 1.38,
+      "scores": {
+        "historical": {
+          "prediction": "p228",
+          "own_margin": 0.09290087223052979
+        },
+        "rebuilt": {
+          "prediction": "p228",
+          "own_margin": 0.09290087223052979
+        },
+        "direct16k": {
+          "prediction": "p228",
+          "own_margin": 0.09289789199829102
+        }
+      }
+    },
+    {
+      "utterance": "p228_071",
+      "voiced_s": 1.35,
+      "scores": {
+        "historical": {
+          "prediction": "p228",
+          "own_margin": 0.10390061140060425
+        },
+        "rebuilt": {
+          "prediction": "p228",
+          "own_margin": 0.10390061140060425
+        },
+        "direct16k": {
+          "prediction": "p228",
+          "own_margin": 0.10390013456344604
+        }
+      }
+    },
+    {
+      "utterance": "p229_036",
+      "voiced_s": 1.74,
+      "scores": {
+        "historical": {
+          "prediction": "p229",
+          "own_margin": 0.13174128532409668
+        },
+        "rebuilt": {
+          "prediction": "p229",
+          "own_margin": 0.13174128532409668
+        },
+        "direct16k": {
+          "prediction": "p229",
+          "own_margin": 0.13174200057983398
+        }
+      }
+    },
+    {
+      "utterance": "p229_081",
+      "voiced_s": 1.89,
+      "scores": {
+        "historical": {
+          "prediction": "p229",
+          "own_margin": 0.00603252649307251
+        },
+        "rebuilt": {
+          "prediction": "p229",
+          "own_margin": 0.00603252649307251
+        },
+        "direct16k": {
+          "prediction": "p229",
+          "own_margin": 0.006172060966491699
+        }
+      }
+    },
+    {
+      "utterance": "p229_056",
+      "voiced_s": 2.01,
+      "scores": {
+        "historical": {
+          "prediction": "p229",
+          "own_margin": 0.08352535963058472
+        },
+        "rebuilt": {
+          "prediction": "p229",
+          "own_margin": 0.08352535963058472
+        },
+        "direct16k": {
+          "prediction": "p229",
+          "own_margin": 0.08351802825927734
+        }
+      }
+    },
+    {
+      "utterance": "p229_064",
+      "voiced_s": 0.99,
+      "scores": {
+        "historical": {
+          "prediction": "p229",
+          "own_margin": 0.11832255125045776
+        },
+        "rebuilt": {
+          "prediction": "p229",
+          "own_margin": 0.11832255125045776
+        },
+        "direct16k": {
+          "prediction": "p229",
+          "own_margin": 0.1183236837387085
+        }
+      }
+    },
+    {
+      "utterance": "p230_043",
+      "voiced_s": 2.25,
+      "scores": {
+        "historical": {
+          "prediction": "p230",
+          "own_margin": 0.13374030590057373
+        },
+        "rebuilt": {
+          "prediction": "p230",
+          "own_margin": 0.13374030590057373
+        },
+        "direct16k": {
+          "prediction": "p230",
+          "own_margin": 0.1337343454360962
+        }
+      }
+    },
+    {
+      "utterance": "p230_062",
+      "voiced_s": 2.55,
+      "scores": {
+        "historical": {
+          "prediction": "p230",
+          "own_margin": 0.1054912805557251
+        },
+        "rebuilt": {
+          "prediction": "p230",
+          "own_margin": 0.1054912805557251
+        },
+        "direct16k": {
+          "prediction": "p230",
+          "own_margin": 0.10548675060272217
+        }
+      }
+    },
+    {
+      "utterance": "p230_045",
+      "voiced_s": 2.13,
+      "scores": {
+        "historical": {
+          "prediction": "p230",
+          "own_margin": 0.12155085802078247
+        },
+        "rebuilt": {
+          "prediction": "p230",
+          "own_margin": 0.12155085802078247
+        },
+        "direct16k": {
+          "prediction": "p230",
+          "own_margin": 0.12154203653335571
+        }
+      }
+    },
+    {
+      "utterance": "p230_071",
+      "voiced_s": 1.17,
+      "scores": {
+        "historical": {
+          "prediction": "p228",
+          "own_margin": -0.013443827629089355
+        },
+        "rebuilt": {
+          "prediction": "p228",
+          "own_margin": -0.013443827629089355
+        },
+        "direct16k": {
+          "prediction": "p228",
+          "own_margin": -0.013415932655334473
+        }
+      }
+    },
+    {
+      "utterance": "p231_033",
+      "voiced_s": 1.35,
+      "scores": {
+        "historical": {
+          "prediction": "p231",
+          "own_margin": 0.09636473655700684
+        },
+        "rebuilt": {
+          "prediction": "p231",
+          "own_margin": 0.09636473655700684
+        },
+        "direct16k": {
+          "prediction": "p231",
+          "own_margin": 0.09636461734771729
+        }
+      }
+    },
+    {
+      "utterance": "p231_047",
+      "voiced_s": 1.14,
+      "scores": {
+        "historical": {
+          "prediction": "p231",
+          "own_margin": 0.03629159927368164
+        },
+        "rebuilt": {
+          "prediction": "p231",
+          "own_margin": 0.03629159927368164
+        },
+        "direct16k": {
+          "prediction": "p231",
+          "own_margin": 0.0362849235534668
+        }
+      }
+    },
+    {
+      "utterance": "p231_055",
+      "voiced_s": 2.28,
+      "scores": {
+        "historical": {
+          "prediction": "p231",
+          "own_margin": 0.18576812744140625
+        },
+        "rebuilt": {
+          "prediction": "p231",
+          "own_margin": 0.18576812744140625
+        },
+        "direct16k": {
+          "prediction": "p231",
+          "own_margin": 0.18577098846435547
+        }
+      }
+    },
+    {
+      "utterance": "p231_066",
+      "voiced_s": 1.35,
+      "scores": {
+        "historical": {
+          "prediction": "p231",
+          "own_margin": 0.046247780323028564
+        },
+        "rebuilt": {
+          "prediction": "p231",
+          "own_margin": 0.046247780323028564
+        },
+        "direct16k": {
+          "prediction": "p231",
+          "own_margin": 0.046088457107543945
+        }
+      }
+    },
+    {
+      "utterance": "p232_033",
+      "voiced_s": 0.93,
+      "scores": {
+        "historical": {
+          "prediction": "p232",
+          "own_margin": 0.174252450466156
+        },
+        "rebuilt": {
+          "prediction": "p232",
+          "own_margin": 0.174252450466156
+        },
+        "direct16k": {
+          "prediction": "p232",
+          "own_margin": 0.17436820268630981
+        }
+      }
+    },
+    {
+      "utterance": "p232_056",
+      "voiced_s": 1.26,
+      "scores": {
+        "historical": {
+          "prediction": "p232",
+          "own_margin": 0.12113749980926514
+        },
+        "rebuilt": {
+          "prediction": "p232",
+          "own_margin": 0.12113749980926514
+        },
+        "direct16k": {
+          "prediction": "p232",
+          "own_margin": 0.12113767862319946
+        }
+      }
+    },
+    {
+      "utterance": "p232_035",
+      "voiced_s": 2.67,
+      "scores": {
+        "historical": {
+          "prediction": "p232",
+          "own_margin": 0.23439127206802368
+        },
+        "rebuilt": {
+          "prediction": "p232",
+          "own_margin": 0.23439127206802368
+        },
+        "direct16k": {
+          "prediction": "p232",
+          "own_margin": 0.23435372114181519
+        }
+      }
+    },
+    {
+      "utterance": "p232_042",
+      "voiced_s": 2.01,
+      "scores": {
+        "historical": {
+          "prediction": "p232",
+          "own_margin": 0.18314063549041748
+        },
+        "rebuilt": {
+          "prediction": "p232",
+          "own_margin": 0.18314063549041748
+        },
+        "direct16k": {
+          "prediction": "p232",
+          "own_margin": 0.18315410614013672
+        }
+      }
+    },
+    {
+      "utterance": "p233_042",
+      "voiced_s": 1.35,
+      "scores": {
+        "historical": {
+          "prediction": "p233",
+          "own_margin": 0.09013974666595459
+        },
+        "rebuilt": {
+          "prediction": "p233",
+          "own_margin": 0.09013974666595459
+        },
+        "direct16k": {
+          "prediction": "p233",
+          "own_margin": 0.09013772010803223
+        }
+      }
+    },
+    {
+      "utterance": "p233_065",
+      "voiced_s": 1.95,
+      "scores": {
+        "historical": {
+          "prediction": "p233",
+          "own_margin": 0.11030948162078857
+        },
+        "rebuilt": {
+          "prediction": "p233",
+          "own_margin": 0.11030948162078857
+        },
+        "direct16k": {
+          "prediction": "p233",
+          "own_margin": 0.11031341552734375
+        }
+      }
+    },
+    {
+      "utterance": "p233_037",
+      "voiced_s": 2.73,
+      "scores": {
+        "historical": {
+          "prediction": "p233",
+          "own_margin": 0.16414153575897217
+        },
+        "rebuilt": {
+          "prediction": "p233",
+          "own_margin": 0.16414153575897217
+        },
+        "direct16k": {
+          "prediction": "p233",
+          "own_margin": 0.1641329526901245
+        }
+      }
+    },
+    {
+      "utterance": "p233_070",
+      "voiced_s": 1.86,
+      "scores": {
+        "historical": {
+          "prediction": "p233",
+          "own_margin": 0.14544755220413208
+        },
+        "rebuilt": {
+          "prediction": "p233",
+          "own_margin": 0.14544755220413208
+        },
+        "direct16k": {
+          "prediction": "p233",
+          "own_margin": 0.145438551902771
+        }
+      }
+    },
+    {
+      "utterance": "p234_064",
+      "voiced_s": 1.35,
+      "scores": {
+        "historical": {
+          "prediction": "p234",
+          "own_margin": 0.1734982132911682
+        },
+        "rebuilt": {
+          "prediction": "p234",
+          "own_margin": 0.1734982132911682
+        },
+        "direct16k": {
+          "prediction": "p234",
+          "own_margin": 0.17345154285430908
+        }
+      }
+    },
+    {
+      "utterance": "p234_058",
+      "voiced_s": 2.13,
+      "scores": {
+        "historical": {
+          "prediction": "p234",
+          "own_margin": 0.1433495283126831
+        },
+        "rebuilt": {
+          "prediction": "p234",
+          "own_margin": 0.1433495283126831
+        },
+        "direct16k": {
+          "prediction": "p234",
+          "own_margin": 0.14345240592956543
+        }
+      }
+    },
+    {
+      "utterance": "p234_040",
+      "voiced_s": 1.56,
+      "scores": {
+        "historical": {
+          "prediction": "p234",
+          "own_margin": 0.08150410652160645
+        },
+        "rebuilt": {
+          "prediction": "p234",
+          "own_margin": 0.08150410652160645
+        },
+        "direct16k": {
+          "prediction": "p234",
+          "own_margin": 0.08156836032867432
+        }
+      }
+    },
+    {
+      "utterance": "p234_068",
+      "voiced_s": 3.6,
+      "scores": {
+        "historical": {
+          "prediction": "p234",
+          "own_margin": 0.13925737142562866
+        },
+        "rebuilt": {
+          "prediction": "p234",
+          "own_margin": 0.13925737142562866
+        },
+        "direct16k": {
+          "prediction": "p234",
+          "own_margin": 0.13934123516082764
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "comparisons": {
+    "band": {
+      "results_sha256": "4573afe56206d56c9c4853ec44b338ecf461cec4d71b92323d51a8baadce4fec",
+      "selected": null,
+      "profiles": {
+        "lda_blend50": {
+          "pairs": 48,
+          "targets": 12,
+          "full": {
+            "numerator": 9,
+            "denominator": 16,
+            "gained": [],
+            "lost": []
+          },
+          "strict": {
+            "numerator": 22,
+            "denominator": 37,
+            "gained": [],
+            "lost": []
+          },
+          "original_identity": 12,
+          "original_quality": 10,
+          "mos": 4.126033206780751,
+          "wer": 0.04255952380952381,
+          "cer": 0.02367241137732941,
+          "snr_min_db": 20.11099970348535,
+          "original_mask_exceed_mean": 0.027338966249226566,
+          "applied_mask_exceed_mean": 0.027338966249226566
+        },
+        "upper_reduced": {
+          "pairs": 48,
+          "targets": 12,
+          "full": {
+            "numerator": 8,
+            "denominator": 16,
+            "gained": [],
+            "lost": [
+              [
+                "p226_073",
+                "p226_002"
+              ]
+            ]
+          },
+          "strict": {
+            "numerator": 20,
+            "denominator": 37,
+            "gained": [],
+            "lost": [
+              [
+                "p226_073",
+                "p226_002"
+              ],
+              [
+                "p227_072",
+                "p225_003"
+              ]
+            ]
+          },
+          "original_identity": 12,
+          "original_quality": 10,
+          "mos": 4.130517403284709,
+          "wer": 0.04255952380952381,
+          "cer": 0.02367241137732941,
+          "snr_min_db": 20.265379528250712,
+          "original_mask_exceed_mean": 0.0062982222625217535,
+          "applied_mask_exceed_mean": 0.0062982222625217535
+        },
+        "mid_reduced": {
+          "pairs": 48,
+          "targets": 12,
+          "full": {
+            "numerator": 9,
+            "denominator": 16,
+            "gained": [],
+            "lost": []
+          },
+          "strict": {
+            "numerator": 19,
+            "denominator": 37,
+            "gained": [],
+            "lost": [
+              [
+                "p226_073",
+                "p227_002"
+              ],
+              [
+                "p230_076",
+                "p226_002"
+              ],
+              [
+                "p234_072",
+                "p227_002"
+              ]
+            ]
+          },
+          "original_identity": 12,
+          "original_quality": 10,
+          "mos": 4.172621130943298,
+          "wer": 0.04255952380952381,
+          "cer": 0.02367241137732941,
+          "snr_min_db": 23.423864064506255,
+          "original_mask_exceed_mean": 0.018267245052978935,
+          "applied_mask_exceed_mean": 0.018267245052978935
+        },
+        "upper_headroom": {
+          "pairs": 48,
+          "targets": 12,
+          "full": {
+            "numerator": 9,
+            "denominator": 16,
+            "gained": [],
+            "lost": []
+          },
+          "strict": {
+            "numerator": 21,
+            "denominator": 37,
+            "gained": [],
+            "lost": [
+              [
+                "p230_076",
+                "p226_002"
+              ]
+            ]
+          },
+          "original_identity": 12,
+          "original_quality": 10,
+          "mos": 4.123524347941081,
+          "wer": 0.04255952380952381,
+          "cer": 0.02367241137732941,
+          "snr_min_db": 20.06454577760571,
+          "original_mask_exceed_mean": 0.041497012009550624,
+          "applied_mask_exceed_mean": 0.041497012009550624
+        },
+        "local_headroom": {
+          "pairs": 48,
+          "targets": 12,
+          "full": {
+            "numerator": 9,
+            "denominator": 16,
+            "gained": [],
+            "lost": []
+          },
+          "strict": {
+            "numerator": 22,
+            "denominator": 37,
+            "gained": [],
+            "lost": []
+          },
+          "original_identity": 12,
+          "original_quality": 10,
+          "mos": 4.122205297152202,
+          "wer": 0.04255952380952381,
+          "cer": 0.02367241137732941,
+          "snr_min_db": 20.008431603097087,
+          "original_mask_exceed_mean": 0.01939565455876001,
+          "applied_mask_exceed_mean": 0.01939565455876001
+        }
+      }
+    },
+    "conversion": {
+      "results_sha256": "2de9d3f4bd356c3175a16e0318fa96cc3d7473b14f3e95f2e1e774b813df7a91",
+      "selected": null,
+      "profiles": {
+        "lda_blend50": {
+          "pairs": 48,
+          "targets": 12,
+          "full": {
+            "numerator": 9,
+            "denominator": 16,
+            "gained": [],
+            "lost": []
+          },
+          "strict": {
+            "numerator": 22,
+            "denominator": 37,
+            "gained": [],
+            "lost": []
+          },
+          "original_identity": 12,
+          "original_quality": 10,
+          "mos": 4.126033206780751,
+          "wer": 0.04255952380952381,
+          "cer": 0.02367241137732941,
+          "snr_min_db": 20.11099970348535,
+          "original_mask_exceed_mean": 0.027338966249226566,
+          "applied_mask_exceed_mean": 0.027338966249226566
+        },
+        "conversion_domain": {
+          "pairs": 48,
+          "targets": 12,
+          "full": {
+            "numerator": 9,
+            "denominator": 16,
+            "gained": [],
+            "lost": []
+          },
+          "strict": {
+            "numerator": 22,
+            "denominator": 37,
+            "gained": [],
+            "lost": []
+          },
+          "original_identity": 12,
+          "original_quality": 10,
+          "mos": 4.117829144001007,
+          "wer": 0.04255952380952381,
+          "cer": 0.02367241137732941,
+          "snr_min_db": 20.104122833313674,
+          "original_mask_exceed_mean": 0.04854788169874484,
+          "applied_mask_exceed_mean": 0.04854788169874484
+        }
+      }
+    },
+    "appendix": {
+      "results_sha256": "c1788b8155a0bad1d096a187cc24eb652c9512730d0ff232209b8fa137d658d1",
+      "selected": null,
+      "profiles": {
+        "lda_blend50": {
+          "pairs": 48,
+          "targets": 12,
+          "full": {
+            "numerator": 9,
+            "denominator": 16,
+            "gained": [],
+            "lost": []
+          },
+          "strict": {
+            "numerator": 22,
+            "denominator": 37,
+            "gained": [],
+            "lost": []
+          },
+          "original_identity": 12,
+          "original_quality": 10,
+          "mos": 4.126033206780751,
+          "wer": 0.04255952380952381,
+          "cer": 0.02367241137732941,
+          "snr_min_db": 20.11099970348535,
+          "original_mask_exceed_mean": 0.027338966249226566,
+          "applied_mask_exceed_mean": 0.027338966249226566
+        },
+        "conversion_domain": {
+          "pairs": 48,
+          "targets": 12,
+          "full": {
+            "numerator": 9,
+            "denominator": 16,
+            "gained": [],
+            "lost": []
+          },
+          "strict": {
+            "numerator": 22,
+            "denominator": 37,
+            "gained": [],
+            "lost": []
+          },
+          "original_identity": 12,
+          "original_quality": 10,
+          "mos": 4.119876225789388,
+          "wer": 0.04255952380952381,
+          "cer": 0.02367241137732941,
+          "snr_min_db": 20.10412229161655,
+          "original_mask_exceed_mean": 0.04818493566258917,
+          "applied_mask_exceed_mean": 0.04818493566258917
+        },
+        "appendix_constants": {
+          "pairs": 48,
+          "targets": 12,
+          "full": {
+            "numerator": 9,
+            "denominator": 16,
+            "gained": [],
+            "lost": []
+          },
+          "strict": {
+            "numerator": 22,
+            "denominator": 37,
+            "gained": [],
+            "lost": []
+          },
+          "original_identity": 12,
+          "original_quality": 10,
+          "mos": 4.114073157310486,
+          "wer": 0.04255952380952381,
+          "cer": 0.02367241137732941,
+          "snr_min_db": 20.10215240989275,
+          "original_mask_exceed_mean": 0.14116196051506336,
+          "applied_mask_exceed_mean": 0.007133077786140878
+        }
+      }
+    },
+    "conditioned": {
+      "results_sha256": "a6ec099ef8742f6922bb3a03a7ccc1a6e7548451a3a391c647d0aec3c923f3d6",
+      "selected": null,
+      "profiles": {
+        "lda_blend50": {
+          "pairs": 48,
+          "targets": 12,
+          "full": {
+            "numerator": 9,
+            "denominator": 16,
+            "gained": [],
+            "lost": []
+          },
+          "strict": {
+            "numerator": 22,
+            "denominator": 37,
+            "gained": [],
+            "lost": []
+          },
+          "original_identity": 12,
+          "original_quality": 10,
+          "mos": 4.126033206780751,
+          "wer": 0.04255952380952381,
+          "cer": 0.02367241137732941,
+          "snr_min_db": 20.11099970348535,
+          "original_mask_exceed_mean": 0.027338966249226566,
+          "applied_mask_exceed_mean": 0.027338966249226566
+        },
+        "content_conditioned": {
+          "pairs": 48,
+          "targets": 12,
+          "full": {
+            "numerator": 9,
+            "denominator": 16,
+            "gained": [],
+            "lost": []
+          },
+          "strict": {
+            "numerator": 22,
+            "denominator": 37,
+            "gained": [],
+            "lost": []
+          },
+          "original_identity": 12,
+          "original_quality": 10,
+          "mos": 4.120896995067596,
+          "wer": 0.04255952380952381,
+          "cer": 0.02367241137732941,
+          "snr_min_db": 20.11099970348535,
+          "original_mask_exceed_mean": 0.047271726009277114,
+          "applied_mask_exceed_mean": 0.047271726009277114
+        }
+      }
+    }
+  },
+  "controls": {
+    "vqmivc": {
+      "results_sha256": "8e6e3bbddbc7312951565bbcf6e94f16f54722f73d58903e42d06e279fcc66dd",
+      "clean_only": true,
+      "pairs": 160,
+      "targets": 20,
+      "full_clean_coverage": 13,
+      "failures_nonexclusive": {
+        "identity_ok": 92,
+        "mos_ok": 96,
+        "wer_ok": 94
+      },
+      "full_clean_by_content": {
+        "p226_002": 0,
+        "p226_004": 2,
+        "p231_003": 0,
+        "p232_004": 7,
+        "p225_003": 0,
+        "p227_002": 1,
+        "p228_002": 3,
+        "p229_002": 0
+      }
+    },
+    "adain-clean": {
+      "results_sha256": "6c7eef8bd2b73d827c29df0fc272d263dd5335721581013dc40b8a28fdbe6b5c",
+      "clean_only": true,
+      "pairs": 320,
+      "targets": 40,
+      "full_clean_coverage": 74,
+      "failures_nonexclusive": {
+        "identity_ok": 68,
+        "mos_ok": 38,
+        "wer_ok": 223
+      },
+      "full_clean_by_content": {
+        "p226_002": 8,
+        "p227_002": 14,
+        "p225_003": 0,
+        "p226_004": 22,
+        "p236_020": 3,
+        "p241_025": 9,
+        "p243_026": 4,
+        "p246_029": 14
+      }
+    }
+  }
+}

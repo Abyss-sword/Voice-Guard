@@ -1,0 +1,43 @@
+{
+  "checked_utc": "2026-11-28T10:31:07.363274+00:00",
+  "origin": "http://121.36.97.231",
+  "browser": "Microsoft Edge",
+  "job_id": "b4dddeda713e4bfd960120acbb73faba",
+  "artifacts": 6,
+  "playable_audio": [
+    {
+      "src": "http://121.36.97.231/api/files/b4dddeda713e4bfd960120acbb73faba/original_trimmed.wav",
+      "duration": 0.874667,
+      "error": null,
+      "currentTime": 0.013757
+    },
+    {
+      "src": "http://121.36.97.231/api/files/b4dddeda713e4bfd960120acbb73faba/defended.wav",
+      "duration": 0.874667,
+      "error": null,
+      "currentTime": 0.24853
+    },
+    {
+      "src": "http://121.36.97.231/api/files/b4dddeda713e4bfd960120acbb73faba/delta.wav",
+      "duration": 0.874667,
+      "error": null,
+      "currentTime": 0.25567
+    },
+    {
+      "src": "http://121.36.97.231/api/files/b4dddeda713e4bfd960120acbb73faba/conv_from_clean.wav",
+      "duration": 0.9875,
+      "error": null,
+      "currentTime": 0.25673
+    },
+    {
+      "src": "http://121.36.97.231/api/files/b4dddeda713e4bfd960120acbb73faba/conv_from_defended.wav",
+      "duration": 0.9875,
+      "error": null,
+      "currentTime": 0.264067
+    }
+  ],
+  "downloaded": "defended.wav",
+  "download_sha256": "da27a4cc8e9a14ba90a31d1279cee488967755799a1b4ca4ce18b333712fb364",
+  "page_errors": [],
+  "elapsed_s": 32.66
+}

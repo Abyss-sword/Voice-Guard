@@ -1,0 +1,18 @@
+{
+  "selected": "trajectory_22db",
+  "checks": {
+    "trajectory_22db": {
+      "joint_improved": true,
+      "strict_not_worse": true,
+      "identity_not_worse": true,
+      "preserve_passing_refs": true,
+      "mos_within_0_05": true,
+      "wer_within_0_005": true
+    }
+  },
+  "results_sha256": "eae75ed2aa212c509e60f101c567fa74854d2604eb9973a8dfe67931c5b3c580",
+  "mean_snr_db": {
+    "lda_blend50": 20.72823017835617,
+    "trajectory_22db": 22.87582017481327
+  }
+}

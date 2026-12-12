@@ -11,7 +11,7 @@ from ..run_state import file_sha256, write_json
 
 
 class StagedEvaluator:
-    def __init__(self, cache_path, device='cuda'):
+    def __init__(self, cache_path, device='cuda', *, asr_models=('base', 'small.en')):
         from resemblyzer import VoiceEncoder, preprocess_wav
         from whisper.normalizers import EnglishTextNormalizer
         self.device = device
@@ -22,7 +22,7 @@ class StagedEvaluator:
         self.ge2e = VoiceEncoder(device=device, verbose=False)
         self.preprocess = preprocess_wav
         self.english = EnglishTextNormalizer()
-        self.asr = {name: load_whisper(name, device) for name in ('base', 'small.en')}
+        self.asr = {name: load_whisper(name, device) for name in asr_models}
         self.registries = {}
         for label, path in [('ecapa', 'outputs/registry.npz'), ('ge2e', 'outputs/paper_quality/ge2e-registry.npz')]:
             with np.load(path) as package:
@@ -32,7 +32,9 @@ class StagedEvaluator:
     def score(self, path, reference):
         digest = file_sha256(path)
         key = digest + ':' + reference
-        if key in self.cache: return self.cache[key]
+        cached = self.cache.get(key)
+        if cached is not None and all('wer_' + name.replace('.', '_') in cached for name in self.asr):
+            return cached
         wave, sr = sf.read(path, dtype='float32')
         embeddings = {'ecapa': embed_wav(self.ecapa, wave, sr),
                       'ge2e': self.ge2e.embed_utterance(self.preprocess(wave, source_sr=sr))}
