@@ -1,6 +1,6 @@
 # A036 · Voice Guard 语音隐私保护
 
-[在线体验](https://121.36.97.231/#/methods/group_a036_voice_guard) · [下载 PPT（内嵌音频）](https://raw.githubusercontent.com/Abyss-sword/Voice-Guard/codex/huawei-ecs-reproduction/deliverables/A036-Voice-Guard.pptx) · [实验报告](deliverables/石锐杰2665_张书瑞1984_Voice%20Guard.pdf) · [模型下载（120 MB）](https://121.36.97.231/downloads/VoiceGuard-A036.zip) · [课程前端](https://github.com/Abyss-sword/algorithm_research_frontend/tree/group_a036_submission)
+[在线体验](https://121.36.97.231/#/methods/group_a036_voice_guard) · [下载 WPS 答辩 PPT（内嵌音频）](https://raw.githubusercontent.com/Abyss-sword/Voice-Guard/codex/huawei-ecs-reproduction/deliverables/A036-Voice-Guard-WPS.pptx) · [实验报告](deliverables/石锐杰2665_张书瑞1984_Voice%20Guard.pdf) · [模型下载（120 MB）](https://121.36.97.231/downloads/VoiceGuard-A036.zip) · [课程前端](https://github.com/Abyss-sword/algorithm_research_frontend/tree/group_a036_submission)
 
 我们复现了 [Voice Guard（IJCAI 2023）](https://www.ijcai.org/proceedings/2023/535)，在发布录音前加入扰动，使语音转换模型更难模仿说话人的声音。石锐杰（2665，组长）负责部署、接入和实验验证，张书瑞（1984）负责论文分析和实验设计，两人共同实现算法。
 
