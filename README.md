@@ -1,12 +1,12 @@
 # A036 · Voice Guard 语音隐私保护
 
-[在线体验](https://121.36.97.231/#/methods/group_a036_voice_guard) · [下载 WPS 答辩 PPT（内嵌音频）](https://raw.githubusercontent.com/Abyss-sword/Voice-Guard/codex/huawei-ecs-reproduction/deliverables/A036-Voice-Guard-WPS.pptx) · [实验报告](deliverables/石锐杰2665_张书瑞1984_Voice%20Guard.pdf) · [模型下载（120 MB）](https://121.36.97.231/downloads/VoiceGuard-A036.zip) · [课程前端](https://github.com/Abyss-sword/algorithm_research_frontend/tree/group_a036_submission)
+[在线体验](https://miruikediyikeai.github.io/voice-guard-a036/) · [下载 WPS 答辩 PPT（内嵌音频）](https://raw.githubusercontent.com/Abyss-sword/Voice-Guard/codex/huawei-ecs-reproduction/deliverables/A036-Voice-Guard-WPS.pptx) · [实验报告](deliverables/石锐杰2665_张书瑞1984_Voice%20Guard.pdf) · [模型下载（120 MB，需云主机在线）](https://121.36.97.231/downloads/VoiceGuard-A036.zip) · [课程前端](https://github.com/Abyss-sword/algorithm_research_frontend/tree/group_a036_submission)
 
 我们复现了 [Voice Guard（IJCAI 2023）](https://www.ijcai.org/proceedings/2023/535)，在发布录音前加入扰动，使语音转换模型更难模仿说话人的声音。石锐杰（2665，组长）负责部署、接入和实验验证，张书瑞（1984）负责论文分析和实验设计，两人共同实现算法。
 
 ## 先听一次
 
-在线页面的「本人录音」和「模仿结果」来自同一次自适应实验。p245 本人录音在保护前后都匹配本人，用它模仿同一句话时，匹配从 p245 变为 p246。
+GitHub Pages 托管网页和样例，华为云关机时仍可试听。实时处理和模型直链需要云主机在线。页面的「本人录音」和「模仿结果」来自同一次自适应实验。p245 本人录音在保护前后都匹配本人，用它模仿同一句话时，匹配从 p245 变为 p246。
 
 在线试跑请选择「谱投影 · p225」，点「用样例试一试」，选择「原始 VG」和「快速模式」，再点「开始处理」。可下载五段音频和 JSON 报告。自带录音限 0.25 至 8 秒、单文件 30 MiB 以内。
 
