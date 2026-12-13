@@ -68,7 +68,7 @@ def compute(args):
     out=OUT/args.split/args.profile/f'part-{args.part}'
     out.mkdir(parents=True,exist_ok=True)
     evaluator=StagedEvaluator(out/'cache.json',asr_models=('small.en',))
-    fresh=args.split in ('fresh','confirm')
+    fresh=args.split in ('fresh','confirm','blind')
     folder=(OUT if fresh else DATA)/args.split/f'part-{args.part}'
     if fresh:
         refs=read(OUT/(args.split+'.json'))['references'][args.part::4]
