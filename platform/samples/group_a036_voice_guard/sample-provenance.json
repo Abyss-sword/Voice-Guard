@@ -34,13 +34,34 @@
     "output_converted.wav": "c840fc3697d2ac28409578b7201d129a3153650f7e148f491d9ef3fb93c37421"
   },
   "offline": {
-    "examples": ["本人录音 · p245", "模仿结果 · p245"],
+    "examples": [
+      "本人录音 · p245",
+      "模仿结果 · p245"
+    ],
     "utterance": "p245_098",
     "content_source": "p227_002",
     "experiment": "adaptive2",
     "evidence": "docs/evidence/2026-12-13-blind/results.json",
     "processing": "VCTK waveform resampled to 24 kHz, saved as PCM16. AdaIN-VC before and after adaptive protection.",
-    "ge2e": {"reference": "p245", "defended": "p245", "clean_vc": "p245", "protected_vc": "p246"}
+    "ge2e": {
+      "reference": "p245",
+      "defended": "p245",
+      "clean_vc": "p245",
+      "protected_vc": "p246"
+    }
   },
-  "note": "The top-level parameters belong to the p225 example. Offline p245 examples illustrate the recorded experiment only."
+  "note": "The top-level parameters belong to the p225 example. Offline p245 examples illustrate the recorded experiment only.",
+  "online_parameters": {
+    "本人录音 · p245": {
+      "target_speaker": "p245",
+      "method": "vg-adaptive"
+    },
+    "谱投影 · p225": {
+      "eps": 0.05,
+      "fast_mode": true,
+      "target_speaker": "p225",
+      "method": "vg-fast",
+      "preserve_context": true
+    }
+  }
 }

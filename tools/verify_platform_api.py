@@ -22,7 +22,7 @@ def main():
     parser.add_argument('--base',default='http://127.0.0.1:8020')
     parser.add_argument('--audio',type=Path,default=Path('data/VCTK22/p225/p225_040.wav'))
     parser.add_argument('--out',type=Path,default=Path('outputs/course/platform-live'))
-    parser.add_argument('--method',choices=['vg','vg-projected'],default='vg-projected')
+    parser.add_argument('--method',choices=['vg','vg-projected','vg-fast','vg-feedback','vg-adaptive'],default='vg-fast')
     parser.add_argument('--full',action='store_true')
     parser.add_argument('--native-upload',action='store_true',help='Use input bytes; default verifies stereo 22050-Hz upload')
     args=parser.parse_args()
@@ -41,7 +41,7 @@ def main():
         wave=librosa.resample(wave,orig_sr=sr,target_sr=22050)
         upload=args.out/'stereo-22050.wav'
         sf.write(upload,np.stack((wave,wave),axis=1),22050,subtype='PCM_16')
-    parameters={'eps':.05,'fast_mode':not args.full,'target_speaker':'','method':args.method,'preserve_context':False}
+    parameters={'eps':.05,'fast_mode':not args.full,'target_speaker':'','method':args.method,'preserve_context':True}
     def send():
         with upload.open('rb') as stream:
             return requests.post(args.base+'/process',data={'parameters':json.dumps(parameters),'method_id':'group_a036_voice_guard'},

@@ -71,3 +71,6 @@ deliverables/**/latex/*.blg
 deliverables/**/latex/*.bbl
 deliverables/**/latex/*.fls
 deliverables/**/latex/*.fdb_latexmk
+
+# Five fixed VCTK phrases used by the feedback service.
+!vguard/feedback_assets/*.wav
