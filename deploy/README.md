@@ -1,6 +1,6 @@
 # 华为云部署
 
-本页说明原始 VG 和谱投影的网页服务。T4 上另行运行的[合成反馈实验](../docs/37_稀疏谱投影与试合成筛选.md)使用独立的评分数据与运行目录。
+部署到新机器请先看[云端部署指南](https://github.com/Abyss-sword/algorithm_research_frontend/blob/group_a036_submission/docs/A036-cloud.md)。以下保留原华为云实例的部署示例。网页提供四种方法，原始 VG 有快速和完整步数两种设置，见[五组对照](../docs/40_VG完整步数对照.md)。
 
 Ubuntu 22.04、Tesla T4、PyTorch 2.5.1。按[首页](../README.md)准备 GPU 环境，运行 `python scripts/demo.py --device cuda`，检查 `http://127.0.0.1:8020/health`。后台服务名为 `voiceguard-platform`。
 

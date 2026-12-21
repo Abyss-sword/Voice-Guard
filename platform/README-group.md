@@ -14,6 +14,8 @@
 | `target_speaker` | 空 | 空值用上传原音作临时参考，已注册样例可填 p245 |
 | `preserve_context` | false | 保留裁剪区间外的原音 |
 
+[五组对照](../docs/40_VG完整步数对照.md)包含两种原始 VG 设置。传 `method=vg`，分别将 `fast_mode` 设为 `true` 或 `false`，即可切换快速和完整步数。单次在线声纹相似度与离线完整防护率的统计方式不同。
+
 `adv_audio` 同时提供扰动方向和两次语音转换的内容。响应的 `artifacts` 包含原音、保护音、扰动、两份转换音和处理报告。下载地址相对于请求地址解析。[配置文件](methods/group_a036_voice_guard.json) · [试听样例](samples/group_a036_voice_guard/)
 
 表单可附带 32 位小写十六进制随机值 `progress_token`，提交期间用 `GET /progress/{token}` 查询当前阶段，任务结束即清除进度。报告里的 `stage_seconds` 是各阶段耗时，`protection.selected` 是复核后实际采用的方案，`decisions` 说明采用、跳过或回退原因。信噪比按处理区间计算。空编号时仅报告相对原音的 ECAPA 余弦相似度，身份判定为空。
