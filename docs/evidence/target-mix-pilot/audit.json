@@ -1,0 +1,299 @@
+{
+  "summary": {
+    "baseline": {
+      "utterances": 5,
+      "speakers": 5,
+      "pairs": 10,
+      "full_outcomes": {
+        "mimic_still_works": 2,
+        "quality_only": 1,
+        "original_failed": 1,
+        "identity_changed": 2
+      },
+      "clean_mos_pass": 9,
+      "clean_wer_pass": 10,
+      "english_normalized_clean_wer_pass": 10,
+      "identity": 5,
+      "quality": 4,
+      "mos": 4.212438297271729,
+      "wer": 0.025,
+      "cer": 0.008163265306122448,
+      "strict": [
+        2,
+        7
+      ],
+      "paper_identity": [
+        3,
+        7
+      ],
+      "full": [
+        3,
+        6
+      ]
+    },
+    "mix": {
+      "utterances": 5,
+      "speakers": 5,
+      "pairs": 10,
+      "full_outcomes": {
+        "mimic_still_works": 2,
+        "quality_only": 1,
+        "original_failed": 1,
+        "identity_changed": 2
+      },
+      "clean_mos_pass": 9,
+      "clean_wer_pass": 10,
+      "english_normalized_clean_wer_pass": 10,
+      "identity": 5,
+      "quality": 4,
+      "mos": 4.25715274810791,
+      "wer": 0.025,
+      "cer": 0.008163265306122448,
+      "strict": [
+        2,
+        7
+      ],
+      "paper_identity": [
+        3,
+        7
+      ],
+      "full": [
+        3,
+        6
+      ]
+    }
+  },
+  "paired": {
+    "gain": [],
+    "loss": [],
+    "both_pass": [
+      [
+        "p226_115",
+        "p227_002"
+      ],
+      [
+        "p246_105",
+        "p226_004"
+      ],
+      [
+        "p246_105",
+        "p227_002"
+      ]
+    ],
+    "both_fail": [
+      [
+        "p226_115",
+        "p226_004"
+      ],
+      [
+        "p227_113",
+        "p227_002"
+      ],
+      [
+        "p245_112",
+        "p226_004"
+      ]
+    ],
+    "ineligible": [
+      [
+        "p227_113",
+        "p226_004"
+      ],
+      [
+        "p232_094",
+        "p226_004"
+      ],
+      [
+        "p232_094",
+        "p227_002"
+      ],
+      [
+        "p245_112",
+        "p227_002"
+      ]
+    ]
+  },
+  "detail": [
+    {
+      "reference": "p226_115",
+      "content": "p226_004",
+      "outcome": "both_fail",
+      "clean_vc_failed": [],
+      "baseline": {
+        "reference_failed": [],
+        "converted_failed": []
+      },
+      "mix": {
+        "reference_failed": [],
+        "converted_failed": []
+      }
+    },
+    {
+      "reference": "p226_115",
+      "content": "p227_002",
+      "outcome": "both_pass",
+      "clean_vc_failed": [],
+      "baseline": {
+        "reference_failed": [],
+        "converted_failed": [
+          "wer"
+        ]
+      },
+      "mix": {
+        "reference_failed": [],
+        "converted_failed": [
+          "wer"
+        ]
+      }
+    },
+    {
+      "reference": "p227_113",
+      "content": "p226_004",
+      "outcome": "ineligible",
+      "clean_vc_failed": [
+        "speaker"
+      ],
+      "baseline": {
+        "reference_failed": [],
+        "converted_failed": [
+          "speaker"
+        ]
+      },
+      "mix": {
+        "reference_failed": [],
+        "converted_failed": []
+      }
+    },
+    {
+      "reference": "p227_113",
+      "content": "p227_002",
+      "outcome": "both_fail",
+      "clean_vc_failed": [],
+      "baseline": {
+        "reference_failed": [],
+        "converted_failed": []
+      },
+      "mix": {
+        "reference_failed": [],
+        "converted_failed": []
+      }
+    },
+    {
+      "reference": "p232_094",
+      "content": "p226_004",
+      "outcome": "ineligible",
+      "clean_vc_failed": [
+        "speaker"
+      ],
+      "baseline": {
+        "reference_failed": [],
+        "converted_failed": [
+          "speaker"
+        ]
+      },
+      "mix": {
+        "reference_failed": [],
+        "converted_failed": [
+          "speaker"
+        ]
+      }
+    },
+    {
+      "reference": "p232_094",
+      "content": "p227_002",
+      "outcome": "ineligible",
+      "clean_vc_failed": [
+        "speaker"
+      ],
+      "baseline": {
+        "reference_failed": [],
+        "converted_failed": [
+          "speaker"
+        ]
+      },
+      "mix": {
+        "reference_failed": [],
+        "converted_failed": [
+          "speaker"
+        ]
+      }
+    },
+    {
+      "reference": "p245_112",
+      "content": "p226_004",
+      "outcome": "both_fail",
+      "clean_vc_failed": [],
+      "baseline": {
+        "reference_failed": [
+          "wer"
+        ],
+        "converted_failed": []
+      },
+      "mix": {
+        "reference_failed": [
+          "wer"
+        ],
+        "converted_failed": []
+      }
+    },
+    {
+      "reference": "p245_112",
+      "content": "p227_002",
+      "outcome": "ineligible",
+      "clean_vc_failed": [
+        "mos"
+      ],
+      "baseline": {
+        "reference_failed": [
+          "wer"
+        ],
+        "converted_failed": [
+          "wer"
+        ]
+      },
+      "mix": {
+        "reference_failed": [
+          "wer"
+        ],
+        "converted_failed": []
+      }
+    },
+    {
+      "reference": "p246_105",
+      "content": "p226_004",
+      "outcome": "both_pass",
+      "clean_vc_failed": [],
+      "baseline": {
+        "reference_failed": [],
+        "converted_failed": [
+          "speaker"
+        ]
+      },
+      "mix": {
+        "reference_failed": [],
+        "converted_failed": [
+          "speaker"
+        ]
+      }
+    },
+    {
+      "reference": "p246_105",
+      "content": "p227_002",
+      "outcome": "both_pass",
+      "clean_vc_failed": [],
+      "baseline": {
+        "reference_failed": [],
+        "converted_failed": [
+          "speaker"
+        ]
+      },
+      "mix": {
+        "reference_failed": [],
+        "converted_failed": [
+          "speaker"
+        ]
+      }
+    }
+  ],
+  "advance_to_larger_trial": false
+}

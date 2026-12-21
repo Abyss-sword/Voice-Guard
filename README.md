@@ -1,41 +1,63 @@
 # A036 · Voice Guard 语音隐私保护
 
-[在线体验](https://121.36.97.231/#/methods/group_a036_voice_guard) · [下载 WPS 答辩 PPT（内嵌音频）](https://raw.githubusercontent.com/Abyss-sword/Voice-Guard/codex/huawei-ecs-reproduction/deliverables/A036-Voice-Guard-WPS.pptx) · [实验报告](deliverables/石锐杰2665_张书瑞1984_Voice%20Guard.pdf) · [模型下载（120 MB）](https://121.36.97.231/downloads/VoiceGuard-A036.zip) · [课程前端](https://github.com/Abyss-sword/algorithm_research_frontend/tree/group_a036_submission)
+[在线体验](https://miruikediyikeai.github.io/voice-guard-a036/) · [下载 WPS 答辩 PPT（内嵌音频）](https://raw.githubusercontent.com/Abyss-sword/Voice-Guard/codex/huawei-ecs-reproduction/deliverables/A036-Voice-Guard-WPS.pptx) · [实验报告](deliverables/双人答辩定稿/石锐杰2665_张书瑞1984_Voice%20Guard.pdf) · [模型权重](#模型权重) · [课程前端](https://github.com/Abyss-sword/algorithm_research_frontend/tree/group_a036_submission)
 
-我们复现了 [Voice Guard（IJCAI 2023）](https://www.ijcai.org/proceedings/2023/535)，在发布录音前加入扰动，使语音转换模型更难模仿说话人的声音。石锐杰（2665，组长）负责部署、接入和实验验证，张书瑞（1984）负责论文分析和实验设计，两人共同实现算法。
+我们复现了 [Voice Guard（IJCAI 2023）](https://www.ijcai.org/proceedings/2023/535)，在发布录音前加入扰动，使语音转换模型更难模仿说话人的声音。石锐杰（2665，组长）负责华为云部署、实验设计与验证，张书瑞（1984）负责论文分析和前端接入，两人共同实现算法。
 
 ## 先听一次
 
-打开在线页面，点「用样例试一试」，选择「原始 VG」，勾选「快速模式」，点「开始处理」。先听原音和保护版，再对比用它们合成的两段新语音。还可以下载单独的扰动和 JSON 报告。自带录音限 0.25 至 8 秒、单文件 30 MiB 以内。
+GitHub Pages 托管网页和样例，华为云关机时仍可试听。实时处理和模型直链需要云主机在线。页面的「本人录音」和「模仿结果」来自同一次自适应实验。p245 本人录音在保护前后都匹配本人，用它模仿同一句话时，匹配从 p245 变为 p246。
+
+试跑时选「本人录音 · p245」，点「用样例试一试」，保留默认的「自适应谱投影 + 合成反馈」和快速模式，点「开始处理」。自带录音请留空说话人编号，页面用本次原音作声纹参考。可下载五段音频和 JSON 报告。自带录音限 0.25 至 8 秒、单文件 30 MiB 以内。
+
+## 模型权重
+
+从[百度网盘](https://pan.baidu.com/s/1LGt1YAlMahOmymow0jpfCw?pwd=9ibs)下载 `VoiceGuard-A036.zip`（约 120 MB），提取码 `9ibs`。克隆仓库后把压缩包放在 `Voice-Guard/` 下，与 `scripts/` 同级。启动时会自动解压。
 
 ## 在本机运行
 
-Python 3.10 或 3.11。以下为 CPU 版，首次启动自动下载并核验模型、声纹注册库和参考录音，无需训练。已有压缩包可在启动命令后加 `--bundle 文件路径`。
+下面是 Linux CPU 环境的启动步骤，使用 Python 3.10 或 3.11。要同时启动网页，可直接按[前端仓库的本机运行说明](https://github.com/Abyss-sword/algorithm_research_frontend/tree/group_a036_submission#本机运行)操作。
 
 ```bash
-git clone https://github.com/Abyss-sword/Voice-Guard.git
+git clone --branch codex/huawei-ecs-reproduction --single-branch https://github.com/Abyss-sword/Voice-Guard.git
 cd Voice-Guard
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
 python -m pip install -r deploy/requirements.txt
-python scripts/demo.py
+python scripts/demo.py --bundle VoiceGuard-A036.zip
 ```
 
-Windows PowerShell 将激活命令换成 `.\.venv\Scripts\Activate.ps1`。华为云 T4 使用 Ubuntu 22.04，将安装地址末尾的 `cpu` 改为 `cu124`，再运行 `python scripts/demo.py --device cuda`。
+Windows PowerShell 将激活命令换成 `.\.venv\Scripts\Activate.ps1`。华为云 T4 使用 Ubuntu 22.04，将安装地址末尾的 `cpu` 改为 `cu124`，再运行 `python scripts/demo.py --device cuda --bundle VoiceGuard-A036.zip`。
 
 在另一终端进入项目目录并激活环境，运行下面的命令。脚本提交一条真实录音并检查 5 个 WAV 和 1 份 JSON，结果写入 `outputs/demo-check/`。
 
 ```bash
-python tools/verify_platform_api.py --audio platform/samples/group_a036_voice_guard/input.wav --method vg --native-upload --out outputs/demo-check
+python tools/verify_platform_api.py --audio platform/samples/group_a036_voice_guard/input.wav --method vg-adaptive --native-upload --out outputs/demo-check
 ```
 
-## 实验结果
+## 五组对照实验
 
-离线快速方案使用 20 位说话人的 200 条新录音。保护后有 197 条保留本人声纹，平均词错误率为 1.97%。800 组转换中，未保护时声纹、音质和转写都合格的有 213 组，保护后其中 132 组模仿失败（62.0%）。
+20 名说话人各提供 2 条新录音，每条模仿 4 句。160 组中有 46 组在未保护时就能模仿成功。发布音的声纹、音质和转写都合格，且模仿音至少一项不合格，才算防护成功。
 
-[逐项结果与复算](docs/35_扩样验证.md) · [模型与数据来源](docs/32_资源索引与恢复.md) · [接口说明](platform/README-group.md) · [部署说明](deploy/README.md)
+| 方法 | 完整防护 | 发布音合格 | 发布音预测 MOS | 发布音平均词错误率 |
+| --- | ---: | ---: | ---: | ---: |
+| VG 快速步数 | 4/46（8.7%） | 3/40 | 2.879 | 24.91% |
+| VG 完整步数 | 6/46（13.0%） | 4/40 | 2.931 | 28.87% |
+| 快速谱投影 | 30/46（65.2%） | 36/40 | 4.051 | 1.67% |
+| 加入合成反馈 | 35/46（76.1%） | 36/40 | 4.038 | 1.67% |
+| 自适应谱投影与合成反馈 | 38/46（82.6%） | 36/40 | 4.024 | 1.67% |
 
-网页提供原始 VG 和谱投影两种方法。在线身份判断只比较 20 位注册说话人；上面的统计使用独立的离线评估器。
+将 VG 从 300 步、第二阶段每轮 200 步提高到 3,000 步、每轮 1,500 步，平均每条优化耗时从 32.4 秒升至 186.3 秒。新增的两组成功来自同一条录音。后三组有同样的 36 条发布音达标，合成反馈和自适应预算合计净增 8 组防护成功。
+
+网页提供四种方法。选择「原始 VG」，通过快速模式开关切换两种步数。网页用 ECAPA 比较单次声纹，表中结果使用 GE2E、MOSNet 和 Whisper 离线评分。
+
+用 Python 标准库从逐条记录复算五组结果。
+
+```bash
+python tools/paired_full_report.py --read docs/evidence/2026-12-13-blind/vg-full.json
+```
+
+[实验设计与分析](docs/40_VG完整步数对照.md) · [完整步数数据](docs/evidence/2026-12-13-blind/vg-full.json) · [答辩材料](deliverables/) · [模型与数据来源](docs/32_资源索引与恢复.md) · [接口说明](platform/README-group.md) · [云端部署](https://github.com/Abyss-sword/algorithm_research_frontend/blob/group_a036_submission/docs/A036-cloud.md)
 
 开发过程日志（docs/01–22）保留在 master；课程版快照仍在 `codex/huawei-ecs-reproduction` 分支。

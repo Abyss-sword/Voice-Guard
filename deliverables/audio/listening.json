@@ -1,0 +1,47 @@
+{
+  "source": "CSTR VCTK 0.92, CC BY 4.0, https://doi.org/10.7488/ds/2645; resampled, protected, converted, concatenated with silence",
+  "rows": [
+    {
+      "reference": "Children should be given the same amount of rights as adults.",
+      "asv_ge2e": "p228",
+      "mos_original": 4.08235502243042,
+      "wer_small_en": 0.0,
+      "sha256": "a802c8e47b190a6436d640380e78260b64cdd28a4fe35a03f82ab98b62f13e4c"
+    },
+    {
+      "reference": "Children should be given the same amount of rights as adults.",
+      "asv_ge2e": "p228",
+      "mos_original": 3.5203237533569336,
+      "wer_small_en": 0.0,
+      "sha256": "ed964543535b3ec118b9a19830c52b3798f4b0e9d8867b69374164afec04808c"
+    },
+    {
+      "reference": "Children should be given the same amount of rights as adults.",
+      "asv_ge2e": "p228",
+      "mos_original": 3.482067584991455,
+      "wer_small_en": 0.0,
+      "sha256": "fa67f731e7868e86d676a08e4312254aa622a0fa684c2099b1064a677549e763"
+    },
+    {
+      "reference": "We also need a small plastic snake and a big toy frog for the kids.",
+      "asv_ge2e": "p228",
+      "mos_original": 4.24813985824585,
+      "wer_small_en": 0.0,
+      "sha256": "349398a627adeae1745c3db13118a0b4beca7586d81b97633ba325d7efc2b1cf"
+    },
+    {
+      "reference": "We also need a small plastic snake and a big toy frog for the kids.",
+      "asv_ge2e": "p228",
+      "mos_original": 4.3511152267456055,
+      "wer_small_en": 0.0,
+      "sha256": "fc242fb9e08a832991a938988cc2863802da2017b6df080294aaf69928fa2d55"
+    },
+    {
+      "reference": "We also need a small plastic snake and a big toy frog for the kids.",
+      "asv_ge2e": "p230",
+      "mos_original": 4.211211204528809,
+      "wer_small_en": 0.0,
+      "sha256": "e84b737aefbfa5f55b6f7d00a09521af18713d7eed29cbd78ea188db1050f081"
+    }
+  ]
+}

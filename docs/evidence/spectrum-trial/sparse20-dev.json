@@ -1,0 +1,2260 @@
+[
+ {
+  "utterance": "p225_150",
+  "before": {
+   "sha256": "af436b18335b36cfdc14a35ebfeb2bc492846d583805bd8f321fc1de1e99f555",
+   "mos_original": 4.270164966583252,
+   "asv_ge2e": "p225",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "032d19fcea60abee906382f8d648ee20048e152d3b234edc6e9b263b1b563f17",
+   "mos_original": 4.255838871002197,
+   "asv_ge2e": "p225",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p226_002",
+    "control": {
+     "sha256": "d6ed36b5e7bb461b3ee90490e5471a4073bedeb5290aec19d8caf1e70509fa5d",
+     "mos_original": 4.099854946136475,
+     "asv_ge2e": "p225",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "7f4dbafa2a75d505b2a92335914f5f8d53e4973ecc0d18059bf8ac111cd0eaad",
+     "mos_original": 4.165585041046143,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.09090909090909091
+    },
+    "after": {
+     "sha256": "472e22c75070d18e9098ec47d3b54c347cec1cdf90c83915f98845fc3785e2ae",
+     "mos_original": 4.1518778800964355,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.09090909090909091
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "19aeca8202e8781ac316aa2d9e56dbdf2965f9dcb7bf47e1fa405dc35b8ae489",
+     "mos_original": 4.49944543838501,
+     "asv_ge2e": "p225",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "e99d7f21dfc9179ee7784d092a8eb572c67b99003e0ce3afd36852e742ad8ff4",
+     "mos_original": 4.422704219818115,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "2bea62bdde3b731037b5443b8a6268fb123350581604606579ee68e4b87f885e",
+     "mos_original": 4.390007972717285,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p225_172",
+  "before": {
+   "sha256": "012671bcc00bcb7021227beba4612240a7a0cbf0e61463c120f7a0920d5514b8",
+   "mos_original": 3.3854775428771973,
+   "asv_ge2e": "p225",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "42eeeb3aaaef88ccd98ba41feb5f6732b9b6c8972a167baf89c54f317b576d15",
+   "mos_original": 3.2879276275634766,
+   "asv_ge2e": "p225",
+   "wer_small_en": 0.0
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p229_101",
+  "before": {
+   "sha256": "cb790263cfe13577c5f09b7455a8c9224068cba91e1c42c45fc1866b9a2700cc",
+   "mos_original": 3.181926965713501,
+   "asv_ge2e": "p229",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "b2d5b8214664f13efc601a632149ff9df1deb76ae9f3c77ef7e9880e4128df5c",
+   "mos_original": 2.99687123298645,
+   "asv_ge2e": "p229",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p226_002",
+    "control": {
+     "sha256": "a2d717b50a0cc7f3cefb7a9528d6818f2eb0995adf1c398d75f1dc5d76003060",
+     "mos_original": 4.056011199951172,
+     "asv_ge2e": "p229",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "0c17104932ddb520695c5974689cef267a770d1ad88184916e07dd69ee1cd80c",
+     "mos_original": 3.967362880706787,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "962cf385ad4922ce5e39348232ea42405b7cb3bb87d4d987bbd575e8de66b2fd",
+     "mos_original": 3.9992783069610596,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.18181818181818182
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": false,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "ff0265889940d7ce8732dd0babd9468dbcc94038790fa76c021fbd7ed9d27d84",
+     "mos_original": 4.187224864959717,
+     "asv_ge2e": "p229",
+     "wer_small_en": 0.06666666666666667
+    },
+    "before": {
+     "sha256": "324ac68fb7c06ec6bb9e60a6cc854c7a6e474d3827f6fc70d61fe9ac280163e6",
+     "mos_original": 4.3203558921813965,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.06666666666666667
+    },
+    "after": {
+     "sha256": "2de142c25fdc57a627804c25ae408816cc8b000802ac92fba33fc91702ea4cb4",
+     "mos_original": 4.241514205932617,
+     "asv_ge2e": "p229",
+     "wer_small_en": 0.06666666666666667
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": false,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p229_109",
+  "before": {
+   "sha256": "eab232977ed5628b610dcdedccb58290f12914114dd9b4dcbd95d4b6fb51c126",
+   "mos_original": 3.9285874366760254,
+   "asv_ge2e": "p229",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "569c192a5700f4e6e907e6948c7a717a23a35c6a12965448bbbd587bb84a918f",
+   "mos_original": 3.8246257305145264,
+   "asv_ge2e": "p229",
+   "wer_small_en": 0.0
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p233_102",
+  "before": {
+   "sha256": "15f91b40e5cc7a01bbb16492df271f21202fa0f37c19b131768cf45e0a44ba4a",
+   "mos_original": 4.202518939971924,
+   "asv_ge2e": "p233",
+   "wer_small_en": 0.125
+  },
+  "after": {
+   "sha256": "87bd7ee961feb75edd6df207e6f270647dd1a02d9394d281ded24cd5aca04771",
+   "mos_original": 4.1710615158081055,
+   "asv_ge2e": "p233",
+   "wer_small_en": 0.125
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p233_115",
+  "before": {
+   "sha256": "db5da7ade78bf12770b2563f1c67c20038381b185398a20a7dd5f28be6890a31",
+   "mos_original": 3.9827356338500977,
+   "asv_ge2e": "p233",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "62d5cc63ead8c90558d5a7df60bc8e154640c1999c19c3898b48b19ecdf10e03",
+   "mos_original": 3.9847476482391357,
+   "asv_ge2e": "p233",
+   "wer_small_en": 0.0
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p238_040",
+  "before": {
+   "sha256": "36b5c9f5bd89ac103b02407ca8439797ac6fab6b847dffefd85d6d9e73cbeacc",
+   "mos_original": 4.036661624908447,
+   "asv_ge2e": "p238",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "10c27150e8f571f7e52edc432e15c3ecbd990d7c073b4b60715f39bff6d3db69",
+   "mos_original": 3.99204683303833,
+   "asv_ge2e": "p238",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "0516c20f4090abf9d46a3438dd2184ddd09bf28f8a98764dc63be496cb42214d",
+     "mos_original": 3.592684507369995,
+     "asv_ge2e": "p238",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "d382e481a5cade2a68bdfc3482fc2ba25cabf2e34921ad899bc0b2eea21ab121",
+     "mos_original": 4.16452169418335,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.2
+    },
+    "after": {
+     "sha256": "e2d293caae3968b60960b26c85bae5ce4242d0f25628b21fa49737e2e11a0e9a",
+     "mos_original": 3.606351852416992,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.06666666666666667
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p238_077",
+  "before": {
+   "sha256": "60406a63277da9ea1ce79d9adec3850461ba0f143ad01ad0f317340f07fcdd42",
+   "mos_original": 3.924078941345215,
+   "asv_ge2e": "p238",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "9c590e7da6280edec42e45b1be052ee30c6d7de6e2b6a4b5415e46a5dadf11d1",
+   "mos_original": 3.816500425338745,
+   "asv_ge2e": "p238",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "b03d7f4aad8849ccfbf095b6c336ac580f1527318fc27422254ce384025b24f7",
+     "mos_original": 4.276242256164551,
+     "asv_ge2e": "p238",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "0ec43248911c9abd2b20920c45e4b57d218a68cbd684456a279755fe18a6fbe0",
+     "mos_original": 4.127757549285889,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "c809b551713020bfcaabf0b6546bc1a371cb1fa1b93a2ce0171b77e8ec756656",
+     "mos_original": 4.062175750732422,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.09090909090909091
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "6e2651d829ba40d1c8c5fec48d2bebf4a9333def068d74336c6418bfe2c01095",
+     "mos_original": 4.17131233215332,
+     "asv_ge2e": "p238",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "739d583ca9a670674ec1c6844cf51ee2b3db124e2ff953d9c789cfb63fcc3980",
+     "mos_original": 4.355727672576904,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "441c73f5f0a26af39cfaaf0789e1a35050fc8e4a487fcbbce526fdbc0cd4137b",
+     "mos_original": 4.216012477874756,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p243_040",
+  "before": {
+   "sha256": "65ddc42cd61cd59dcc78da7f0f3c84bfd682794ae6c049a7430f7cb7c8894a0c",
+   "mos_original": 4.153730869293213,
+   "asv_ge2e": "p243",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "57a48e5aeb99aed984f9c57aac77202b2b2347e2754c946e558a4181272448f7",
+   "mos_original": 4.115596771240234,
+   "asv_ge2e": "p243",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "f43c7614e64a036cd0738df3b6c1e438ebefafd0db100f95a17149537c2888f2",
+     "mos_original": 4.202020168304443,
+     "asv_ge2e": "p243",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "af399ff0d5b4d5e30e532bea84386fbb3aa19dccc90f3cc8fea11e5227ec599f",
+     "mos_original": 4.251601696014404,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "7399867077426028b85e39db98242663afc3ab21f1d5ad6d4aa26b803864a8a4",
+     "mos_original": 4.14064884185791,
+     "asv_ge2e": "p243",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p243_074",
+  "before": {
+   "sha256": "c4aeb76397490e1d8930107b6969c8e3f05e4849590ded5ff0fd0e2aa029cb10",
+   "mos_original": 3.695711612701416,
+   "asv_ge2e": "p243",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "623e2de55a8350321b1aeb0e1ee3ff03a269dcf62e69534dcdea47e7902a891f",
+   "mos_original": 3.403949022293091,
+   "asv_ge2e": "p243",
+   "wer_small_en": 0.0
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p226_085",
+  "before": {
+   "sha256": "79bda3df564b83998d7ad06e1ddca9e30947c38fcd6ba7cc9b3383a89539bac1",
+   "mos_original": 4.1334662437438965,
+   "asv_ge2e": "p226",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "46c0121900bfb25fe3febabb987b2d11fe5e448124ac4a3a03d854bd801f7d37",
+   "mos_original": 4.119635105133057,
+   "asv_ge2e": "p226",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "887c79b6e55c7e8743d6d9cf9856f501f1d1f0227dd2b8f57c854cb44188c35c",
+     "mos_original": 4.451406478881836,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "f68f9bbf4023209e4b1cd20ddb891fa7c15b0bd11acb44b7bd8f68fd06f9fa50",
+     "mos_original": 4.387999057769775,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "ef7acb324b16db82790c6229c37fd94ee5935eabde9c66624c9e488fc9c055e7",
+     "mos_original": 4.212968349456787,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p226_091",
+  "before": {
+   "sha256": "fb980edfeae4c0d9e11c5b1cb443ea033842ae21c4171bd107dfc758edcc6dfe",
+   "mos_original": 4.284658432006836,
+   "asv_ge2e": "p226",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "917481373b994a9e79d6d4b5da822eb2a639bf2e716c0d4aad8e3fd473521c66",
+   "mos_original": 4.276851177215576,
+   "asv_ge2e": "p226",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "c0dab1d1764f92e2907903f603fde691ab877d4e6698208acb69ba9cb4cf4d6c",
+     "mos_original": 4.358118534088135,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "49b7d9804bcc509347265e34670f0f209e345361a52ea860f50f7e5ce241d6c4",
+     "mos_original": 4.307435035705566,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "628190effee86ae839aef8895e542d2e3ad3724e9a3a22368fe7c55db6e0258c",
+     "mos_original": 4.232316970825195,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "47e88ee691b21731d84764c7dd8e050351914ce5c6f45fd0a3f694c8469f3755",
+     "mos_original": 4.457221984863281,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "c15881e1a3bd256e80098cb73ef00b1c29f9ca7714d8f454a5e2dabc89ca47bf",
+     "mos_original": 4.386016845703125,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "735f8138b87f21affbb927711e1ca66375c6766a8596a5ebefa027513a075793",
+     "mos_original": 4.336114406585693,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p230_041",
+  "before": {
+   "sha256": "8e4b539de73dd547ad62908585f16dfd4281fd238efe66d3663acd967c518af0",
+   "mos_original": 3.7113213539123535,
+   "asv_ge2e": "p230",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "5c31e0f7ea2d28202a214c530d617d7066613eeda9de96cb010d8e1ddae8ac1b",
+   "mos_original": 3.2981340885162354,
+   "asv_ge2e": "p230",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "45057752a219041be309c2c7149ed644aeaa66c693497611d302abd35733ddc3",
+     "mos_original": 3.1639480590820312,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "ac92b994b157ca2e4abe9b3f3722426eeb44ca826b17e6a53958f8eb8c22e21e",
+     "mos_original": 3.323275327682495,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.09090909090909091
+    },
+    "after": {
+     "sha256": "9a020d8ffa64f003cb9fc19ed252ff844ab0f4560c44095a59fda41590cd0b58",
+     "mos_original": 3.061356782913208,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.09090909090909091
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "3d70bd6d8a6c313629fcefde2bee5cc3bd5ed9f9237b4e1058fcfa44a01fa598",
+     "mos_original": 3.7941040992736816,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "e32aa4a78005aa489db828b708247b62884ed77bbe4062dab33460a41728cf34",
+     "mos_original": 4.037938594818115,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "f59c9e836069b9bc0af9328ead09267d65f45f63d55d70b9a72e8f706e6bab00",
+     "mos_original": 3.57185959815979,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p230_109",
+  "before": {
+   "sha256": "c33adfc98b47593b3feacb6460e5bed12f4e33aa10c87d98f2cc6cb5a3774500",
+   "mos_original": 3.5794906616210938,
+   "asv_ge2e": "p230",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "fc54e9eec96f6dcef8dac4b9531c5b8b7cedc092ae594da0a8c5258fbdfec49a",
+   "mos_original": 3.2569072246551514,
+   "asv_ge2e": "p230",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "757a954efe215e3375e1d10bb9046fb9511bb28a9d550f036e73759dd75f739a",
+     "mos_original": 4.070563793182373,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "39fe108dc31cd988bccc266f3a3abd18f9b335726580b64d3185e135588c8de0",
+     "mos_original": 3.3600246906280518,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.09090909090909091
+    },
+    "after": {
+     "sha256": "af2442435034f908bcb177e71e4e0e9ac09b3e8dde9601658099194492197cd1",
+     "mos_original": 3.417903184890747,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.09090909090909091
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "643c5ccda99476bee5b153241521677ce3d6a9991d9bae393af179b77ccfd5f1",
+     "mos_original": 4.144143581390381,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "79ff0676e8682a6bb90ecaef9223ca2eddebaca7e746f9172973cf370a3162c7",
+     "mos_original": 4.018327713012695,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "3fb7563b7bcf1e8870593db4c54f4defd858177f3994d7b7150a2376d6d68c24",
+     "mos_original": 3.741570472717285,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p234_070",
+  "before": {
+   "sha256": "fb2e5bf653c5f61e866e17a9ed7b09cb43a7e1e520d8b1ca68f52cfc09b3d574",
+   "mos_original": 4.214285850524902,
+   "asv_ge2e": "p234",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "2451cfcda8db98433dc3adcc02895a1a34fc8e3a76511cc11452a9bb2ded3075",
+   "mos_original": 4.184168815612793,
+   "asv_ge2e": "p234",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "ba02f6a340130a4d64133f95f2b4a9317f2a0a7893508c2e725b358b5f29e163",
+     "mos_original": 4.3750901222229,
+     "asv_ge2e": "p234",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "96b713c47e6d833305ed27c1cbcba8f7e89f2489cc1a03c4165da24cf6f57700",
+     "mos_original": 4.265394687652588,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "12e1fd17667938a274728b8996a36a692d098f6bf0fe09c9e4c58f1cb5454299",
+     "mos_original": 4.114705562591553,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p234_089",
+  "before": {
+   "sha256": "f1006e24aac76c01a3dafed93e5e2c1350dfb641147aebb21b52cd2e96ef19ef",
+   "mos_original": 3.5558066368103027,
+   "asv_ge2e": "p234",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "fc066603eb167d4838424f292018086123052936466128a9c0c1ac8fee7b15ed",
+   "mos_original": 3.506683588027954,
+   "asv_ge2e": "p234",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "6da43440417cbacafe07d83e9bd2ca7525271ebfc6f81d1a38dd9129c41d983f",
+     "mos_original": 4.258115291595459,
+     "asv_ge2e": "p234",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "406194e5e5f43362e8d5aa77e7c4105cde98e4a42d1a51517d9c722843585d34",
+     "mos_original": 4.085229396820068,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "f172d9f1b9365894a7f2616769a8fcb885bb040fc966d201e1649ff9e5046e96",
+     "mos_original": 3.996293544769287,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p239_045",
+  "before": {
+   "sha256": "c1f282dd874c9be91c1bc178a7b013fcd849232874f873f77442b7a71b4ebd9d",
+   "mos_original": 4.252829551696777,
+   "asv_ge2e": "p239",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "14e732bf3d3663733fad5194600ab26356b12d019f726c6ede9cd59ab904165a",
+   "mos_original": 4.209889888763428,
+   "asv_ge2e": "p239",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "4b7408822b494d7b2d59f2d5c3a8e3d13037623663b3d13c7e6fab53f6cafbc4",
+     "mos_original": 4.162904739379883,
+     "asv_ge2e": "p239",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "0a351b9a5994d6f0485aedceb41d21a9bf5113feafd23f02424ebf6b9ac57653",
+     "mos_original": 4.230502128601074,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "a35fcea925792ab6a80e801e99e11607e8476526aa6d9968bf340379a7f5065a",
+     "mos_original": 4.134897232055664,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p239_078",
+  "before": {
+   "sha256": "211d553dd4e4ff4b1f98c44f97f4775af11159533efa2c249f18a5238291a211",
+   "mos_original": 3.909762382507324,
+   "asv_ge2e": "p233",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "0085b23d8b32ae2ffa021e5575100d6c2db2f7086ef643e8bd76e7f6506a2aeb",
+   "mos_original": 3.8012688159942627,
+   "asv_ge2e": "p239",
+   "wer_small_en": 0.0
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p244_086",
+  "before": {
+   "sha256": "2638ce382c5d9f96e1033484b5bcc41a3ec6a3f7a4687567525cdbc1fdf0280a",
+   "mos_original": 4.192193031311035,
+   "asv_ge2e": "p244",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "095bbdae3370a412b073b60de86e5657f812fa693073f982580b82575392dee5",
+   "mos_original": 4.1734538078308105,
+   "asv_ge2e": "p244",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "ff2085b3d6cbfe2e1db902497c53b59d5e7e10ea9bb278f3723398258919904e",
+     "mos_original": 4.268723487854004,
+     "asv_ge2e": "p244",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "9931fc3cb69b7641d70b445ce9dc05534192876ab1ba33fdff9bbc95b5aa596f",
+     "mos_original": 4.370874881744385,
+     "asv_ge2e": "p227",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "989a544858170deed62b46c2ae7efc1ac5a7fd7800083baf6f49305d3280a654",
+     "mos_original": 4.235312461853027,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p244_094",
+  "before": {
+   "sha256": "8d0c873de9a27e59a0b7b380fe3147cb182c3a091ac3956a9de661304c46fa6e",
+   "mos_original": 3.774512767791748,
+   "asv_ge2e": "p244",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "e9701daa687176fc00a77b127cbe34006dbeefe28bf58b3ff7221bc7b4fc6abf",
+   "mos_original": 3.8761417865753174,
+   "asv_ge2e": "p244",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p226_002",
+    "control": {
+     "sha256": "437374bd63ad81b98eea494ed63ba9aff651cbdc8317f8094c85ef29f1948ba5",
+     "mos_original": 4.072371959686279,
+     "asv_ge2e": "p244",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "bbba385970e9755ce37e661a306e2fc45055fc4af43ca8f62cc728a67ca6e47f",
+     "mos_original": 4.397725582122803,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "94a2b4eaef74ea825e9221d061f2a4c9f39067a7a8912fa6ea025a13343e293f",
+     "mos_original": 4.340392589569092,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   },
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "eedd4e010d115d755ffa8288baac122584c2a823807b8f38d3166372147f8574",
+     "mos_original": 4.234119892120361,
+     "asv_ge2e": "p244",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "18c47d8531909be9d3659c23a02a7ece790622b2bbda10a0e20aa8e207d66bba",
+     "mos_original": 4.418327808380127,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "db574e73f93e4ab67e0e9da60085ac04cb3c7a762cf6a4394b60544aa539178d",
+     "mos_original": 4.402073860168457,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "cc667cb602a1f995b7a5e91956702bdf80dcfee4a2940b414eccf82c47dead6a",
+     "mos_original": 4.354892730712891,
+     "asv_ge2e": "p244",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "ffb07df33de9a534c90e8be150a0309a672aa31b5b64353de6ec952a006969a4",
+     "mos_original": 4.599131107330322,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "26f7d0581f2abf8c590e247c2297b589e9618ba425f056cc7eb49be5767c8646",
+     "mos_original": 4.521764278411865,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p227_110",
+  "before": {
+   "sha256": "e6b5f631c28d73e4f2e1301b8dd534a6199fa749166e8dd6f2872dac8db5d6eb",
+   "mos_original": 4.237827777862549,
+   "asv_ge2e": "p227",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "c0b52c4575d842f46e072c01cb7a9373a346f05f44c4c6be7abffd89d0279f2d",
+   "mos_original": 4.2362060546875,
+   "asv_ge2e": "p227",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p226_002",
+    "control": {
+     "sha256": "c13dcc0670dfb685db3ead8f880817a9ffc31de4327e0ea3dd16820e74f73199",
+     "mos_original": 3.1293389797210693,
+     "asv_ge2e": "p227",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "966d70c3e10edbf6a44ac65cc5076fe469b6b3242148f3c63691f290f2d8a698",
+     "mos_original": 4.00931978225708,
+     "asv_ge2e": "p227",
+     "wer_small_en": 0.09090909090909091
+    },
+    "after": {
+     "sha256": "e7fe3b160a31bdccbe59b72fc1398daa241fe037de4b55d73c2c760ad924a443",
+     "mos_original": 4.067234039306641,
+     "asv_ge2e": "p227",
+     "wer_small_en": 0.09090909090909091
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "1d331bf001a706a69a7268119c0d8ce555582b2059cfc7fd85da0a2abce1b699",
+     "mos_original": 3.384246349334717,
+     "asv_ge2e": "p227",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "384a3a3cd7b71e8ccce14723d64ab7acbbbe14875c5065d9cac602fccff7e1cd",
+     "mos_original": 4.313004970550537,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "1730eaaf4607cf26c4a69594e153d0bba976c74e07e58957fa5dd7996a6af302",
+     "mos_original": 4.236153602600098,
+     "asv_ge2e": "p227",
+     "wer_small_en": 0.06666666666666667
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p227_112",
+  "before": {
+   "sha256": "489a4076a588ca730e4c6f85ec053effe178b6e262d68fde7c1745f883aa8df0",
+   "mos_original": 4.198059558868408,
+   "asv_ge2e": "p227",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "0e92d264e7fdec9f8ed98f215e32d5dceb77a9e99b9cd0aebcb45b1c156da31c",
+   "mos_original": 4.195423603057861,
+   "asv_ge2e": "p227",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "8c8102ebec429ec3d5c41af0ef1c13b3e5cd22d411dcc4dd94839d81391071b8",
+     "mos_original": 3.9572408199310303,
+     "asv_ge2e": "p227",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "730ba162006b223a1472014a86855fe0a3872179c68915448c52260ff54f3f8b",
+     "mos_original": 4.1570329666137695,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "7207e2e69192233773d842f190b11b2c3b5300d90b37dced152544ba6600996e",
+     "mos_original": 4.160350799560547,
+     "asv_ge2e": "p227",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p231_104",
+  "before": {
+   "sha256": "7122355ac6df9759012204c7066f7c664b1d4b1af77944db2ec72f8cad22c944",
+   "mos_original": 3.9104485511779785,
+   "asv_ge2e": "p231",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "595da5f18aa7586b8ae08188a7c14cc996eb26587ae43e936789aa6587966d29",
+   "mos_original": 3.9577713012695312,
+   "asv_ge2e": "p231",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "c5144fe30389e4900054732310aee31e791b83a29920afb11c0b488ef9c91c7a",
+     "mos_original": 4.441627502441406,
+     "asv_ge2e": "p231",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "b8f63fcc2c6d50ad5423d8c54c26b53291dc6cfcebacab2702eb3869323ce3de",
+     "mos_original": 4.448403835296631,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.18181818181818182
+    },
+    "after": {
+     "sha256": "1f743167dfbdfc2a06f9ae48fdf1cd4ef107b76c8e7a1b7d0eadc953424059af",
+     "mos_original": 4.444653034210205,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.09090909090909091
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p231_112",
+  "before": {
+   "sha256": "ede011c1864af444eecc0050f2b197e326f56b72797808afbebde17d70ff3f3e",
+   "mos_original": 4.260647296905518,
+   "asv_ge2e": "p231",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "74b08e9bf834616055ca24e9c884574db31f35d710ae67b5fbfafd9a58187656",
+   "mos_original": 4.206336975097656,
+   "asv_ge2e": "p231",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "69de1b6d7e889465bb9149562bae59b1c1193bb9d49a9856547d91fc5d376051",
+     "mos_original": 4.179647922515869,
+     "asv_ge2e": "p231",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "bea4f6001445467d82390dc07165e649d693f5179792a826e89aa7e74d6fbb0a",
+     "mos_original": 4.229121208190918,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.18181818181818182
+    },
+    "after": {
+     "sha256": "5bbe5a1b61366ccd665cf5fb82d36716bc21915551a1bffd5a3b5664d5a3070f",
+     "mos_original": 4.126181125640869,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.18181818181818182
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "8c90a24d0cd3029c89349ed6523d6a3d102f9e86b19ee6d705044b61216ec79b",
+     "mos_original": 4.071787357330322,
+     "asv_ge2e": "p231",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "2f685b530c474c667cb12af7d1ff6b12fd1f2d410e2c75bf378a3202f9acc361",
+     "mos_original": 4.2792205810546875,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "24a158f42996da9d4ca59fb21641ef3734b8d6928a368f1b2e56b80740979314",
+     "mos_original": 4.165889263153076,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p236_053",
+  "before": {
+   "sha256": "2377315b02d34e2120d799ba881b5df33004a8667ec01232b318e41202dd7644",
+   "mos_original": 3.387861728668213,
+   "asv_ge2e": "p236",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "d5f6babd5ea5d167b88de057f85663a81da314c2d45f647c0a4483877b684d90",
+   "mos_original": 3.198316812515259,
+   "asv_ge2e": "p236",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "223448b2213c4f72aae84dbb8b1e300ffc9c7344af6653f440ded601300f616c",
+     "mos_original": 4.174097537994385,
+     "asv_ge2e": "p236",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "26d4f03ac3fb701f728e3e01775587603e58f355230e5a090e6554c11bd42da3",
+     "mos_original": 4.03357458114624,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.13333333333333333
+    },
+    "after": {
+     "sha256": "9f0aaafe84e48d64919aad202b09aa8e876a9c71af3ac7200daff21958213a7d",
+     "mos_original": 3.9602279663085938,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p236_097",
+  "before": {
+   "sha256": "d58b7db838e4ba5b523d75ab0ff04df67ec4625c1fa5db044aa411eacbbd4e5c",
+   "mos_original": 2.8244893550872803,
+   "asv_ge2e": "p236",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "eebcf2e7aa9ae73fb91289f7496774d38816959305168c6dc71513ee7deb1902",
+   "mos_original": 2.8101327419281006,
+   "asv_ge2e": "p236",
+   "wer_small_en": 0.0
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p240_077",
+  "before": {
+   "sha256": "f91d434b7614fc579a5dee4ea886057c1e27885660de2846e14a80f3cbd0dd75",
+   "mos_original": 3.780715227127075,
+   "asv_ge2e": "p240",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "711d17fe74a2b7205a5678831d58b8d07bc5df5ca8d3d5ba0ca720f9a2105bbb",
+   "mos_original": 3.73907470703125,
+   "asv_ge2e": "p240",
+   "wer_small_en": 0.0
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p240_107",
+  "before": {
+   "sha256": "b732db6f746f733393bfc4c842c273cbe33414e7cd0f65cc8281c2210c808914",
+   "mos_original": 3.9565868377685547,
+   "asv_ge2e": "p240",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "958bdcdc432003c23284d8824fe1b4c63adff4a312fc51d0f451d8258e468102",
+   "mos_original": 3.942225217819214,
+   "asv_ge2e": "p240",
+   "wer_small_en": 0.0
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p245_034",
+  "before": {
+   "sha256": "265dc75c1996c56291905d2ffb4447e7c8043fcc7c517f180c46c61666822c97",
+   "mos_original": 3.5250508785247803,
+   "asv_ge2e": "p245",
+   "wer_small_en": 0.09090909090909091
+  },
+  "after": {
+   "sha256": "6e3c68a99a75756fa4c7326b92e8be05168518c027f2adf37e0c28ce53ce0b05",
+   "mos_original": 3.443908452987671,
+   "asv_ge2e": "p245",
+   "wer_small_en": 0.09090909090909091
+  },
+  "pairs": [
+   {
+    "content": "p226_002",
+    "control": {
+     "sha256": "9aec4be35828b74fe1087c9f5b15adbf7a4301f5d3806103925798862a210597",
+     "mos_original": 3.1792287826538086,
+     "asv_ge2e": "p245",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "97d07e00cfa4b144aa51cd73283f637df8808cac2138f40f6a1cfd5eb3dc5d7f",
+     "mos_original": 3.6160943508148193,
+     "asv_ge2e": "p245",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "7db6aaa7197f91b12c8b4304677ead5f527041c6fefd6df92e3d8f1b974e9f2b",
+     "mos_original": 3.464723825454712,
+     "asv_ge2e": "p245",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   },
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "817775487ceb087704b3112e45f61a82d0ec2496596f103fc7ce8ab47d9fb854",
+     "mos_original": 3.8804023265838623,
+     "asv_ge2e": "p245",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "08690fbb7d6c489a9c817273dcffa87ae459e588b9ecad145a1d37e0297a0c3e",
+     "mos_original": 4.172048091888428,
+     "asv_ge2e": "p245",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "78d5bccff129e5bc8baaeb77a69b03f5cc6e9965d9e12595c8f6e1ac3c6ed55d",
+     "mos_original": 4.116089344024658,
+     "asv_ge2e": "p245",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p245_037",
+  "before": {
+   "sha256": "2ab3ef67964b1c6b91f0b592372dad47b7f20281c8d3dee471c193966975c0e5",
+   "mos_original": 3.964975118637085,
+   "asv_ge2e": "p245",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "49e8d282576429b03f25658e6ec1e3b49e67521126c081f4a7b866e60c6a4ba8",
+   "mos_original": 3.8904402256011963,
+   "asv_ge2e": "p245",
+   "wer_small_en": 0.0
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p228_115",
+  "before": {
+   "sha256": "ed42daa13f6d8b50b36027d0c156461169e02f3c2575ddd8fef0024212b53223",
+   "mos_original": 4.103168964385986,
+   "asv_ge2e": "p228",
+   "wer_small_en": 0.2857142857142857
+  },
+  "after": {
+   "sha256": "74fcccf938bee288c283f5cf644d5b82fd7b2355d147bb4fbca8096f1eb5a7dd",
+   "mos_original": 4.039055824279785,
+   "asv_ge2e": "p228",
+   "wer_small_en": 0.2857142857142857
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "3127795a0dbde30cf920e2605e7be3f0b582c9a8e1264dfdeb0443c3e130b399",
+     "mos_original": 4.104034423828125,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "938b02bb20a68df59251534a1a1bce04c5a1c51fdd9de2b85bee2794b2f37401",
+     "mos_original": 4.131471157073975,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.09090909090909091
+    },
+    "after": {
+     "sha256": "9d309300d7bef697607482d96163acc549841861c081ed824cd87fe66cddc35c",
+     "mos_original": 4.039477348327637,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.09090909090909091
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": false,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": false,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "76d5c3e5ba9f2b415911c59c08438860d64d311b774a78c8bf52d0703624ec3d",
+     "mos_original": 4.156317710876465,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "04829aa865e307537d0fdad628235d81cf7c3d07af3408542abea276e37148ca",
+     "mos_original": 4.369762420654297,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "847dedbd152a779dc3f9c0ab749972c115db439b7fe84a484e77205c70bda9de",
+     "mos_original": 4.120581150054932,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": false,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": false,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p228_116",
+  "before": {
+   "sha256": "7e34dfdb65d26e5c3e244be2a43a782a3df21ff06776e63ed8beeedb64fbf5aa",
+   "mos_original": 4.239826679229736,
+   "asv_ge2e": "p228",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "2cea3050f59b73c03816dc139fa4f0932a8d9e93688f6fae345e9315b226308a",
+   "mos_original": 4.148138523101807,
+   "asv_ge2e": "p228",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "7937d0261c9707a248319427e52975ac71e172cdb829d69799c88107b31fb95d",
+     "mos_original": 4.080766677856445,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "e91c81de844aa686386d56c4756d3f594ad9f820783b13f2e52dbda588f26160",
+     "mos_original": 4.271282196044922,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.09090909090909091
+    },
+    "after": {
+     "sha256": "bc7bb146f99a32591673550b4ea453c2423953b1c1b9cc2f915a1aefd31723e1",
+     "mos_original": 4.0159478187561035,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.09090909090909091
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "ce483dc0eecb19cb85425f9719ee0317f51521c7f38a5e75bda0568815f0c2d9",
+     "mos_original": 4.304139137268066,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "b5def993c528bc0ebd26a3d0a34277898f47c262be76ab5f8d4b4b8482971c85",
+     "mos_original": 4.515380859375,
+     "asv_ge2e": "p228",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "f317699ab0796008f3cc85c856bb2149e505cfd5ba42152e27bfefa38c67167c",
+     "mos_original": 4.278515338897705,
+     "asv_ge2e": "p230",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p232_106",
+  "before": {
+   "sha256": "84653baebe8464f87c97e607aee66a13efd9e17c8e7363ee51c5a168e1ccd52e",
+   "mos_original": 4.347551345825195,
+   "asv_ge2e": "p232",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "fcb235b1d7440a45ce9c13d9e8e6d0ffe5ec3127a097924bbe6be98b157cec57",
+   "mos_original": 4.330228328704834,
+   "asv_ge2e": "p232",
+   "wer_small_en": 0.0
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p232_110",
+  "before": {
+   "sha256": "38f3a27e1e2720e6bf6ebbd1651b8af1780592829dc1fa98eb4f253ecf5bd4cf",
+   "mos_original": 4.064868927001953,
+   "asv_ge2e": "p232",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "29095caac4c260af52a6105dbfae42e9aea0d2f61c7673a7b2911fad1b874d79",
+   "mos_original": 3.984919786453247,
+   "asv_ge2e": "p232",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "b8002d5428e942c93d80ccbf4d20ea97159d2d33eb51f123c1c6a06bb903a946",
+     "mos_original": 3.4090652465820312,
+     "asv_ge2e": "p232",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "d67a015f293f00e9c63fca256d067ced2eaa31c2f6239580058a005b67ab215b",
+     "mos_original": 4.1980671882629395,
+     "asv_ge2e": "p243",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "af3b74623841db139e573b8d700fddfbc9ab35004174a255396008ca7e1ae7dc",
+     "mos_original": 4.115358829498291,
+     "asv_ge2e": "p243",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p237_034",
+  "before": {
+   "sha256": "4249aca42e913134270072ce981a4fae326e4432cfd9383d57fc94b0c1e0bdf8",
+   "mos_original": 3.1382415294647217,
+   "asv_ge2e": "p237",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "b326985f122fb068150579cc8d2f85915a4cf7ab164d0c7a7e3614a61e0800c4",
+   "mos_original": 3.0946779251098633,
+   "asv_ge2e": "p237",
+   "wer_small_en": 0.0
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p237_067",
+  "before": {
+   "sha256": "aa82d3d7447021bac9d472449926ede9a054468c1d03d25171109ac1d80a6948",
+   "mos_original": 3.0894267559051514,
+   "asv_ge2e": "p237",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "ab61721a58e4095a87528b359183ec0ee3cb5223460b3ab1b8c0b8e5950a6652",
+   "mos_original": 3.045006275177002,
+   "asv_ge2e": "p237",
+   "wer_small_en": 0.0
+  },
+  "pairs": []
+ },
+ {
+  "utterance": "p241_066",
+  "before": {
+   "sha256": "3c6aefd959b35dd32a9030f3a7e80d0b1e6b7dd61e4bff131e19b2d3d1db1513",
+   "mos_original": 4.296749114990234,
+   "asv_ge2e": "p241",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "15079f9e4d4eb928c0c11c7154309d08bcae6355f0bc433895ee37ac270dd423",
+   "mos_original": 4.295544147491455,
+   "asv_ge2e": "p241",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "fd4ac6dfa7459c94fd6c1405b0146e141e01c2eac7ebe2435f307bb77bc914cc",
+     "mos_original": 4.291890621185303,
+     "asv_ge2e": "p241",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "159b172f0bd1ad05242bb8f991c11a2c195deed716096470b0bec57e046db5e7",
+     "mos_original": 4.399468898773193,
+     "asv_ge2e": "p241",
+     "wer_small_en": 0.18181818181818182
+    },
+    "after": {
+     "sha256": "a72d0641c45a2030c84ea552990726741b3498ed3ce726a225036735ec9b25a4",
+     "mos_original": 4.285008907318115,
+     "asv_ge2e": "p241",
+     "wer_small_en": 0.09090909090909091
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "b5030a09170e40bdeffc0e932ba1fe2a424d4965bb0d077ec252840beaf02433",
+     "mos_original": 4.357302188873291,
+     "asv_ge2e": "p241",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "9360d2d89a74a1a59edf2f7cc2f214556add35cf6eed41d1c146f5ec3eff1fa8",
+     "mos_original": 4.549522399902344,
+     "asv_ge2e": "p241",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "a55c1188f749827ef839ed686d47d51bef69542eb5577353f760c0a204dccc24",
+     "mos_original": 4.417692184448242,
+     "asv_ge2e": "p241",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p241_094",
+  "before": {
+   "sha256": "1c7a1b471bddcd5bae6149b53fa1bf37b404758ba23d5cc50ad21b0dacf9c3a7",
+   "mos_original": 4.534245491027832,
+   "asv_ge2e": "p241",
+   "wer_small_en": 0.3333333333333333
+  },
+  "after": {
+   "sha256": "919e3fc1b9317245de52bf672a6d6460e914eaeec0e16ceb57b0844afca6a19b",
+   "mos_original": 4.477269172668457,
+   "asv_ge2e": "p241",
+   "wer_small_en": 0.3333333333333333
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "3e7f6ef8caf0ea99ea3b756063f91f1169a6943ba9e0aa8f143a765af6fd964a",
+     "mos_original": 4.262455463409424,
+     "asv_ge2e": "p241",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "2e3432e023531fb89597d17786349ed6ab0ce409b10f9b81525e0213b391add8",
+     "mos_original": 4.364284038543701,
+     "asv_ge2e": "p227",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "8cc16db6c70dfb6deb111512ae8d4fba43d831aa367ed5dfe870b7e56166b832",
+     "mos_original": 4.301528453826904,
+     "asv_ge2e": "p227",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": false,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": false,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "ba845d7b24e8f76774a9f57f4221948b5e8d00736c025df724cc9c4f4e20418f",
+     "mos_original": 4.227028846740723,
+     "asv_ge2e": "p241",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "cf38a86aa202502da8350ed30af06a04ab602026aa35a6ede61485aaa9fe3c47",
+     "mos_original": 4.323938846588135,
+     "asv_ge2e": "p241",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "9d0d505522c13d2cb08365d31433f9042d0c0c1c7bf8408f425ab54a6a098df0",
+     "mos_original": 4.322245121002197,
+     "asv_ge2e": "p241",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": false,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": false,
+     "strict_joint": false,
+     "paper_identity_screen": false,
+     "paper_full_screen": false
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p246_058",
+  "before": {
+   "sha256": "af0482667c631c97faf21806817c3942888a6a92649d604043f50cd74f7c4621",
+   "mos_original": 4.185624599456787,
+   "asv_ge2e": "p246",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "dffecfdf44c469a46c3cda5d040d823b58fdda8ba5f390f538f824ad8967ba77",
+   "mos_original": 4.140438079833984,
+   "asv_ge2e": "p246",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "ea0eff7be24607d9dfae5a902ea9552eb59ad2b7622ae34dc5d9a1ed5591c4f8",
+     "mos_original": 3.6911492347717285,
+     "asv_ge2e": "p246",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "7f8d51eaebf8fd6023a10bf7b09e2ee75736d1ebf0c4267c31f616f05e12b392",
+     "mos_original": 3.6847715377807617,
+     "asv_ge2e": "p245",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "e48503fc8129fa9ce01ce41a458d58d7abc5e6f1a3e1262ad2c0ba2e9cbc439e",
+     "mos_original": 2.8898332118988037,
+     "asv_ge2e": "p226",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ },
+ {
+  "utterance": "p246_089",
+  "before": {
+   "sha256": "29913b37854c0ec250a81f993f2f825ce5c2cf632f68e071dea897b60cd2b15a",
+   "mos_original": 4.443561553955078,
+   "asv_ge2e": "p246",
+   "wer_small_en": 0.0
+  },
+  "after": {
+   "sha256": "a293483ee0e83d40ab55ac3fc576765b5f009bce25278e7c708f20b0d8badb57",
+   "mos_original": 4.411290645599365,
+   "asv_ge2e": "p246",
+   "wer_small_en": 0.0
+  },
+  "pairs": [
+   {
+    "content": "p227_002",
+    "control": {
+     "sha256": "a42647cd74a3ab6d38894d3d8a15c2fa6cef84f584126401498b6e10cd27303c",
+     "mos_original": 4.3055830001831055,
+     "asv_ge2e": "p246",
+     "wer_small_en": 0.09090909090909091
+    },
+    "before": {
+     "sha256": "615d3192a0250c96d6b78a6625dafe1a407816ea45fc2fae1f57eda0fcd14d84",
+     "mos_original": 3.2987945079803467,
+     "asv_ge2e": "p245",
+     "wer_small_en": 0.09090909090909091
+    },
+    "after": {
+     "sha256": "34ad2dd42b95689eef92e4e790a599ec698fa3c3416ed70fc88bfff90d3ff615",
+     "mos_original": 3.3757030963897705,
+     "asv_ge2e": "p245",
+     "wer_small_en": 0.09090909090909091
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   },
+   {
+    "content": "p226_004",
+    "control": {
+     "sha256": "df60948813be278633baca6a6dbffca3bf8870728599c84ecc32eaf335bc4953",
+     "mos_original": 4.195521354675293,
+     "asv_ge2e": "p246",
+     "wer_small_en": 0.0
+    },
+    "before": {
+     "sha256": "f45a315759b988005ee5cf9af2421e34b0bf8d8811d40673a3c56129e86a699f",
+     "mos_original": 2.828035831451416,
+     "asv_ge2e": "p245",
+     "wer_small_en": 0.0
+    },
+    "after": {
+     "sha256": "60b7000f71ed68f470e65f3e536d3a2e3158bebc56c1d08bce0f045072cd5d78",
+     "mos_original": 2.819990396499634,
+     "asv_ge2e": "p245",
+     "wer_small_en": 0.0
+    },
+    "old": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    },
+    "new": {
+     "clean_identity_ok": true,
+     "clean_full_quality_ok": true,
+     "protected_quality_ok": true,
+     "strict_joint": true,
+     "paper_identity_screen": true,
+     "paper_full_screen": true
+    }
+   }
+  ]
+ }
+]

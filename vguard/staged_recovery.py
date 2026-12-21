@@ -38,7 +38,7 @@ class NativeFeatures(nn.Module):
 def staged_recover(model, original, target_embeddings, content_mels, theta, psd_max,
                    attr, preprocess, *, objective='embedding', strong_steps=3000,
                    conceal_steps=1500, strong_snr_db=15., final_snr_db=20.,
-                   learning_rate=.001, final_margin_db=0., callback=None):
+                   learning_rate=.001, final_margin_db=0., callback=None, peak_limit=.1):
     """Warm up without masking, then gradually tighten the psychoacoustic cap.
 
     MSE follows the paper's .1 repulsion term. The e2e extension also retains a
@@ -97,12 +97,12 @@ def staged_recover(model, original, target_embeddings, content_mels, theta, psd_
             optimizer.step()
             with torch.no_grad():
                 if phase == 'strong':
-                    delta.copy_(constrain_delta(delta, wave, nn.Identity(), strong_snr_db, .1))
+                    delta.copy_(constrain_delta(delta, wave, nn.Identity(), strong_snr_db, peak_limit))
                 else:
                     progress = min(1., step / max(1, int(steps * 2/3)))
                     projector.limit.copy_(final_limit * 10 ** (12 * (1 - progress) / 20))
                     snr = strong_snr_db + (final_snr_db - strong_snr_db) * progress
-                    delta.copy_(constrain_delta(delta, wave, projector, snr, .1))
+                    delta.copy_(constrain_delta(delta, wave, projector, snr, peak_limit))
             if step % 250 == 0 or step == steps:
                 record = {'phase': phase, 'step': step, 'loss': float(loss.detach()),
                           'embedding_loss': float(direct.detach()), 'auxiliary_loss': float(auxiliary.detach()),
@@ -113,7 +113,7 @@ def staged_recover(model, original, target_embeddings, content_mels, theta, psd_
             callback('strong', (wave + delta).detach().cpu().numpy())
     with torch.no_grad():
         projector.limit.copy_(final_limit)
-        for _ in range(30): delta.copy_(constrain_delta(delta, wave, projector, final_snr_db, .1))
+        for _ in range(30): delta.copy_(constrain_delta(delta, wave, projector, final_snr_db, peak_limit))
         result = (wave + delta).cpu().numpy()
         exported_embedding_loss = float(direct_loss(model.speaker_encoder(features(wave + delta))))
     if callback: callback('final', result)

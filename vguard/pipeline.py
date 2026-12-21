@@ -64,13 +64,30 @@ class Pipeline:
                 eps: float = 0.1, iters1: int = 3000, iters2: int = 1500,
                 out_dir: str = "outputs/web", progress: bool = True,
                 refine_steps: int = 0, preserve_context: bool = False,
+                method=None, custom_reference=False, on_stage=None,
                 progress_cb=None) -> Dict:
         """执行保护并保存产物，返回报告 dict。
 
-        progress_cb: 可选 fn(frac 0..1, desc)，供前端/CLI 实时进度。
+        progress_cb: 可选 fn(frac 0..1, desc)，供前端实时进度。
         """
         os.makedirs(out_dir, exist_ok=True)
-        t0 = time.time()
+        from .online import PROJECTED, project
+        method = method or ('vg-projected' if refine_steps else 'vg')
+        t0 = time.monotonic()
+        timings = {}
+        phase = None
+        started = t0
+
+        def stage(name):
+            nonlocal phase, started
+            now = time.monotonic()
+            if phase:
+                timings[phase] = round(now - started, 3)
+            phase, started = name, now
+            if on_stage and name:
+                on_stage(name)
+
+        stage('录音预处理')
         if target_speaker not in self.speakers:
             raise ValueError("Target speaker is not enrolled")
         if not np.isfinite(eps) or not 0 < eps <= .5:
@@ -80,34 +97,49 @@ class Pipeline:
 
         if adv_path is None:
             adv_path = os.path.join(out_dir, "_adv_tmp.wav")
+            y = self.least_likely(target_speaker)
             raise NotImplementedError("需要提供 least-likely 音频路径（adv_path）")
 
         wav, theta, psd_max = file2wav_mask(
             defend_path, sample_rate=self.pp["sample_rate"], n_fft=self.pp["n_fft"],
             hop_length=self.pp["hop_length"], win_length=self.pp["win_length"],
             top_db=self.pp["top_db"])
-        adv_wav = load_audio(adv_path, self.pp["sample_rate"])
-
-        res = voice_guard_attack(
-            self.model, torch.from_numpy(wav), vc_tgt_mask=theta,
-            vc_tgt_psd_max=float(psd_max), adv_tgt=torch.from_numpy(adv_wav),
-            registry=self.attack_registry, vc_tgt_speaker=target_speaker, eps=eps,
-            n_iters1=iters1, n_iters2=iters2, c_init=1.0, attr=self.attr,
-            progress=progress, progress_cb=progress_cb, **self.feature_kwargs)
-        adv_np = res["adv_wav"].numpy().astype(np.float32)
-        sr = self.pp["sample_rate"]
-        refinement_trace = []
-        if refine_steps:
-            adv_np, refinement_trace = refine_masked(
-                self.model, wav, adv_np-wav, adv_wav, theta, psd_max,
-                self.attr, self.feature_kwargs, steps=refine_steps, eps=eps)
+        sr = self.pp['sample_rate']
+        if len(wav) <= self.pp['n_fft'] // 2:
+            raise ValueError('有效语音太短，请上传连续讲话的录音')
         crop_interval = None
+        full = wav
+        interval = (0, len(wav))
         if preserve_context:
             import librosa
             full = load_audio(defend_path, sr)
-            _, interval = librosa.effects.trim(full, top_db=self.pp["top_db"])
-            crop_interval = list(map(int, interval))
-            adv_np = restore_protected_crop(full, wav, adv_np, *crop_interval)
+            _, boundaries = librosa.effects.trim(full, top_db=self.pp['top_db'])
+            interval = crop_interval = list(map(int, boundaries))
+        protection = {'selected': method, 'decisions': {}}
+        if method in PROJECTED:
+            adv_np, protection, refinement_trace = project(
+                self, target_speaker, adv_path, custom_reference, wav, full, interval,
+                theta, psd_max, method, iters1, iters2, eps, stage)
+            res = {'c': None, 'flag': None, 'stage': None}
+        else:
+            stage('原始 VG 优化')
+            adv_wav = load_audio(adv_path, self.pp["sample_rate"])
+
+            res = voice_guard_attack(
+                self.model, torch.from_numpy(wav), vc_tgt_mask=theta,
+                vc_tgt_psd_max=float(psd_max), adv_tgt=torch.from_numpy(adv_wav),
+                registry=self.attack_registry, vc_tgt_speaker=target_speaker, eps=eps,
+                n_iters1=iters1, n_iters2=iters2, c_init=1.0, attr=self.attr,
+                progress=progress, progress_cb=progress_cb, **self.feature_kwargs)
+            adv_np = res["adv_wav"].numpy().astype(np.float32)
+            refinement_trace = []
+            if refine_steps:
+                stage('谱投影细化')
+                adv_np, refinement_trace = refine_masked(
+                    self.model, wav, adv_np-wav, adv_wav, theta, psd_max,
+                    self.attr, self.feature_kwargs, steps=refine_steps, eps=eps)
+        if preserve_context:
+            adv_np = restore_protected_crop(full, wav, adv_np, *interval)
             wav = full
         if not np.isfinite(adv_np).all() or np.max(np.abs(adv_np)) > 1:
             raise ValueError("Protected waveform is invalid or would clip")
@@ -124,9 +156,11 @@ class Pipeline:
         # 转换对比（内容源 = least-likely 音频）
         conv_clean = os.path.join(out_dir, "conv_from_clean.wav")
         conv_def = os.path.join(out_dir, "conv_from_defended.wav")
+        stage('合成对照音频')
         vc_convert(self.model, self.config, self.attr, adv_path, original, conv_clean, self.device)
         vc_convert(self.model, self.config, self.attr, adv_path, defended, conv_def, self.device)
 
+        stage('声纹对比')
         asv = {}
         try:
             exported_original, _ = sf.read(original, dtype="float32")
@@ -139,15 +173,22 @@ class Pipeline:
         except Exception as e:  # noqa: BLE001
             asv["error"] = str(e)[:200]
 
+        if method in PROJECTED:
+            a, b = interval
+            exported, _ = sf.read(original, dtype='float32')
+            power = float(np.mean(exported[a:b] ** 2))
+            noise = float(np.mean((adv_np[a:b] - exported[a:b]) ** 2))
+            protection['measured_snr_db'] = round(10*np.log10(power/noise), 2) if power and noise else None
+        stage(None)
         report = {
             "target_speaker": target_speaker,
             "eps": eps, "iters1": iters1, "iters2": iters2,
             "c_final": res["c"], "defense_flag": res["flag"], "stage": res["stage"],
             "duration_s": round(len(wav) / sr, 2),
-            "elapsed_s": round(time.time() - t0, 1),
+            "elapsed_s": round(time.monotonic() - t0, 1),
             "asv": asv,
             "identity_verdict": identity_verdict(asv, target_speaker),
-            "method": "vg-projected" if refine_steps else "vg",
+            "method": method, "protection": protection, "stage_seconds": timings,
             "refine_steps": refine_steps, "refinement_trace": refinement_trace,
             "preserve_context": preserve_context, "original_crop_interval": crop_interval,
             "quality_evaluated": False,
