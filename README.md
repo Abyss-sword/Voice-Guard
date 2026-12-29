@@ -36,6 +36,14 @@ Windows PowerShell 将激活命令换成 `.\.venv\Scripts\Activate.ps1`。华为
 python tools/verify_platform_api.py --audio platform/samples/group_a036_voice_guard/input.wav --method vg-adaptive --native-upload --out outputs/demo-check
 ```
 
+## 核心代码
+
+从 [`Pipeline.protect`](vguard/pipeline.py) 看完整流程：读取录音、生成保护音，再用同一句话分别合成两段模仿音。
+
+- [原论文两阶段优化](vguard/attack.py)：先干扰声纹，再用听觉掩蔽约束扰动。
+- [谱投影](vguard/masking.py)与[迭代优化](vguard/staged_recovery.py)：限制各时频位置的扰动幅度。
+- [合成反馈](vguard/feedback.py)与[自适应决策](vguard/online.py)：用试合成结果判断是否需要继续优化，以及是否保留新候选。
+
 ## 五组对照实验
 
 20 名说话人各提供 2 条新录音，每条模仿 4 句。160 组中有 46 组在未保护时就能模仿成功。发布音的声纹、音质和转写都合格，且模仿音至少一项不合格，才算防护成功。

@@ -1,14 +1,14 @@
 # 质量实验文本证据
 
 来自华为云 `/root/voiceguard/outputs/quality` 和 `outputs/cloud/main_vg`，2026-11-04 实际运行。
-说明与协议见 [质量改进实验](../../../12_质量改进实验.md)。
+说明与协议见 [五句对照](comparison.md)。
 
 `comparison.json` / `.md` 由 `python tools/build_quality_report.py` 从 PCM16 的两份 `summary.json`
 及原始 VG 的 MOS/WER CSV 重建，包含来源 SHA256、全部 5 句、开发/固定参数验证分组。
 `frozen_refinement_profile.json` 是开发后、验证前保存的参数；不是注册在外部平台的预注册协议。
 
 目录保留缩放、仅投影、投影后优化、FLOAT/PCM16 评估、完整上下文诊断的全部文本结果。
-`baseline_main_vg/` 是本轮主实验原始 VG，而非先前单句 benchmark。
+`baseline_main_vg/` 保留本地复算用的 CSV，逐条 JSON 和参数见[主实验原始 VG](../../2026-11-09/cloud/cloud/main_vg/)。
 `refine_dev/`、`refine_validation/` 的 `optimization.json` 含优化轨迹与波形摘要；
 评分、转录和身份结果在对应 `*_eval` 目录，筛选后的统计在 `summary.json/results.csv`。
 历史 manifest 的代码摘要对应运行当时版本；本轮后续增加了导出验证、余弦分数记录及续跑检查。

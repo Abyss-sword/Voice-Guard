@@ -15,8 +15,8 @@ env/
 *.npy
 *.npz
 *.zip
-!deliverables/VoiceGuard-20261212-扩样复核.zip
-!deliverables/四段试听.wav
+!deliverables/VoiceGuard-A036-五组复核.zip
+/deliverables/石锐杰2665_张书瑞1984_Voice Guard.pdf
 *.tar.gz
 data/
 checkpoints/
@@ -25,7 +25,6 @@ weights/
 # Outputs (defended audio, reports, figures)
 outputs/
 *.wav
-!deliverables/四段试听.wav
 *.mp3
 *.flac
 !platform/samples/**
