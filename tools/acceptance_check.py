@@ -21,17 +21,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 REQUIRED_DOCS = [
     "README.md",
-    "docs/04_报告.md",
-    "docs/05_验收PPT大纲.md",
+    "docs/40_VG完整步数对照.md",
     "docs/08_验收自查.md",
     "docs/13_课程要求与交付清单.md",
     "deliverables/README.md",
-    "deliverables/提交信息模板.md",
-    "deliverables/Voice_Guard_课程报告.pdf",
-    "deliverables/Voice_Guard_9分钟汇报.pptx",
+    "deliverables/双人答辩定稿/石锐杰2665_张书瑞1984_Voice Guard.pdf",
+    "deliverables/A036-Voice-Guard-WPS.pptx",
+    "deliverables/A036-Voice-Guard-答疑.pptx",
+    "deliverables/VoiceGuard-A036-五组复核.zip",
 ]
 REQUIRED_CODE = [
     "vguard/attack.py", "vguard/masking.py", "vguard/features.py",
+    "vguard/feedback.py", "vguard/online.py", "vguard/staged_recovery.py",
     "vguard/pipeline.py", "frontend/app.py", "platform/service/adapter.py",
     "scripts/reproduce.py", "requirements.txt",
 ]

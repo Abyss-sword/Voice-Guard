@@ -25,36 +25,30 @@
     "asv_converted": "p246"
   },
   "audio_sha256": {
-    "p245-input.wav": "591c74f39b2153fb2713e0e658f84690ac200f0e22a88de2158deb703a2ac294",
-    "p245-defended.wav": "aeaee4d1740eefccba0707b2a92cdb49ef273842102acfbf9e86a0b35478b146",
-    "p245-clean-vc.wav": "57d618b8838629f21765dc5f67d4111731c330775fdb53422014e7d06d79d0b3",
-    "p245-protected-vc.wav": "b3110794d5a2e0a87f252b3e027df039be3bab1879686eb50240110d0c963b5d",
     "input.wav": "2cd414a49fe9ac6e8b7b65ef47c508045c1703c86f4cad5c7773ff055ef5ee6d",
+    "output_converted.wav": "c840fc3697d2ac28409578b7201d129a3153650f7e148f491d9ef3fb93c37421",
     "output_defended.wav": "3eefad037999abb88f7d37553ca1d5adef1b7cdc932c02e65ed1bfa4ab024ec6",
-    "output_converted.wav": "c840fc3697d2ac28409578b7201d129a3153650f7e148f491d9ef3fb93c37421"
+    "p226-content.wav": "f07ac37505d9a97513c291531f47acc03a055da159fbf6c119e1ae329f3234eb",
+    "p234-clean-vc.wav": "88cd655051f753cae7b61371f5fc3187a1927f2cd8fc86b9668818960ee03c5b",
+    "p234-defended.wav": "6c5f25d2a8d356d331c00004c00348805722d7a19367e3fbf5190a8e6a1254d2",
+    "p234-input.wav": "c71f942272f4d2eb2a7c2feed1f736ddb28858081bc38a9e532d91e8bbf1dadc",
+    "p234-protected-vc.wav": "2fbd105d5d7102fb6e664cfcc6728582da2b4879eadc45b41e7557c54c4c3cb8"
   },
-  "offline": {
-    "examples": [
-      "本人录音 · p245",
-      "模仿结果 · p245"
-    ],
-    "utterance": "p245_098",
-    "content_source": "p227_002",
-    "experiment": "adaptive2",
-    "evidence": "docs/evidence/2026-12-13-blind/results.json",
-    "processing": "VCTK waveform resampled to 24 kHz, saved as PCM16. AdaIN-VC before and after adaptive protection.",
-    "ge2e": {
-      "reference": "p245",
-      "defended": "p245",
-      "clean_vc": "p245",
-      "protected_vc": "p246"
-    }
-  },
-  "note": "The top-level parameters belong to the p225 example. Offline p245 examples illustrate the recorded experiment only.",
+  "note": "The top-level parameters belong to p225. The p234 web demo uses the same two inputs for both tabs.",
   "online_parameters": {
-    "本人录音 · p245": {
-      "target_speaker": "p245",
-      "method": "vg-adaptive"
+    "模仿结果 · p234": {
+      "target_speaker": "p234",
+      "method": "vg-adaptive",
+      "fast_mode": true,
+      "preserve_context": true,
+      "eps": 0.05
+    },
+    "本人录音 · p234": {
+      "target_speaker": "p234",
+      "method": "vg-adaptive",
+      "fast_mode": true,
+      "preserve_context": true,
+      "eps": 0.05
     },
     "谱投影 · p225": {
       "eps": 0.05,
@@ -63,5 +57,28 @@
       "method": "vg-fast",
       "preserve_context": true
     }
+  },
+  "demo": {
+    "utterance": "p234_116",
+    "content_source": "p226_004",
+    "source": "Voice Guard /process (T4), two uploaded VCTK WAV files; outputs copied without post-processing",
+    "selected": "vg-adaptive",
+    "decisions": {
+      "vg-feedback": "accepted",
+      "vg-adaptive": "accepted"
+    },
+    "ecapa": {
+      "original": "p234",
+      "defended": "p234",
+      "conv_clean": "p234",
+      "conv_def": "p231"
+    },
+    "similarities": {
+      "original": 0.823,
+      "defended": 0.8,
+      "conv_clean": 0.579,
+      "conv_def": 0.065
+    },
+    "whisper_small_en_both_conversions": "We also need a small plastic snake and a big toy frog for the kids."
   }
 }

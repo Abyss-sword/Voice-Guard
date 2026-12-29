@@ -4,7 +4,8 @@ from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 
 root=Path(__file__).resolve().parents[1]
-target=root/'deliverables/VoiceGuard-20261213-四组复核.zip'
+target=root/'outputs/VoiceGuard-20261213-四组复核.zip'
+target.parent.mkdir(parents=True, exist_ok=True)
 files=[root/'tools'/name for name in ('paired_report.py','adaptive_report.py','spectrum_report.py')]
 for key in ('37','38','39'):
     files.extend((root/'docs').glob(key+'_*.md'))

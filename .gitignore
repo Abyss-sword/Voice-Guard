@@ -15,6 +15,8 @@ env/
 *.npy
 *.npz
 *.zip
+!deliverables/VoiceGuard-A036-五组复核.zip
+/deliverables/石锐杰2665_张书瑞1984_Voice Guard.pdf
 *.tar.gz
 data/
 checkpoints/

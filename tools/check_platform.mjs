@@ -43,6 +43,11 @@ for (const [filename, expected] of Object.entries(provenance.audio_sha256)) {
 }
 for (const example of method.examples) {
   assert.deepEqual(validateParameters(method, {...defaultsFor(method),...example.parameters}),{});
+  if (example.run_inputs) {
+    for (const field of ['defend_audio','adv_audio']) {
+      assert(assets.some(asset => asset.path === example.run_inputs[field]), field);
+    }
+  }
   if (example.parameters) assert.deepEqual(example.parameters,provenance.online_parameters[example.title]);
   else assert(provenance.offline.examples.includes(example.title),example.title);
   for (const asset of [example.input,example.output]) assert(assets.some(item => item.path === asset.src), asset.src);

@@ -60,6 +60,11 @@ def main():
         for source in sorted((destination/folder).rglob('*')):
             if not source.is_file() or source.suffix not in {'.json','.csv','.md','.log','.txt'}:continue
             relative=source.relative_to(destination/'outputs')
+            # The November export includes a second copy of the first quality trial.
+            original = ROOT/'docs/evidence/2026-11-04'/relative
+            if (relative.parts[0] == 'quality' and args.evidence == ROOT/'docs/evidence/2026-11-09/cloud'
+                    and original.is_file() and sha256(original) == sha256(source)):
+                continue
             target=args.evidence/relative
             target.parent.mkdir(parents=True,exist_ok=True)
             shutil.copy2(source,target)

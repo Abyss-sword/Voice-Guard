@@ -6,9 +6,9 @@
 
 ## 先听一次
 
-GitHub Pages 托管网页和样例，华为云关机时仍可试听。实时处理和模型直链需要云主机在线。页面的「本人录音」和「模仿结果」来自同一次自适应实验。p245 本人录音在保护前后都匹配本人，用它模仿同一句话时，匹配从 p245 变为 p246。
+GitHub Pages 托管网页和样例，华为云关机时仍可试听。实时处理和模型直链需要云主机在线。首页样例来自同一次网页实跑。p234 的录音在保护前后都匹配本人；用它模仿同一句话，后半句的音高明显降低，与本人的声纹相似度从 0.579 降到 0.065。
 
-试跑时选「本人录音 · p245」，点「用样例试一试」，保留默认的「自适应谱投影 + 合成反馈」和快速模式，点「开始处理」。自带录音请留空说话人编号，页面用本次原音作声纹参考。可下载五段音频和 JSON 报告。自带录音限 0.25 至 8 秒、单文件 30 MiB 以内。
+试跑时选「模仿结果 · p234」，点「用样例试一试」载入原音和参考句，保留默认的「自适应谱投影 + 合成反馈」和快速模式，点「开始处理」。自带录音请留空说话人编号，页面用本次原音作声纹参考。可下载五段音频和 JSON 报告。自带录音限 0.25 至 8 秒、单文件 30 MiB 以内。
 
 ## 模型权重
 
@@ -35,6 +35,14 @@ Windows PowerShell 将激活命令换成 `.\.venv\Scripts\Activate.ps1`。华为
 ```bash
 python tools/verify_platform_api.py --audio platform/samples/group_a036_voice_guard/input.wav --method vg-adaptive --native-upload --out outputs/demo-check
 ```
+
+## 核心代码
+
+从 [`Pipeline.protect`](vguard/pipeline.py) 看完整流程：读取录音、生成保护音，再用同一句话分别合成两段模仿音。
+
+- [原论文两阶段优化](vguard/attack.py)：先干扰声纹，再用听觉掩蔽约束扰动。
+- [谱投影](vguard/masking.py)与[迭代优化](vguard/staged_recovery.py)：限制各时频位置的扰动幅度。
+- [合成反馈](vguard/feedback.py)与[自适应决策](vguard/online.py)：用试合成结果判断是否需要继续优化，以及是否保留新候选。
 
 ## 五组对照实验
 
